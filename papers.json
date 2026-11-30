@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:38+00:00",
+ "updated": "2026-11-30T00:21+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -448,7 +448,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-11-29",
+ "crossref_created": "2026-11-30",
  "crossref_version": 2,
  "papers": [
   {
@@ -30203,59 +30203,6 @@
    "graph": true,
    "date_checked": true,
    "date_q": 2
-  },
-  {
-   "id": "10.1038/s41467-026-77212-w",
-   "title": "Multi-modal learning with incomplete data",
-   "authors": [
-    "A. Lopez",
-    "John Zobolas",
-    "Tanguy Dumontier",
-    "Tero A. Aittokallio"
-   ],
-   "abstract": "Multi-modal learning, in which diverse data types are integrated and analyzed together, has become a central area of research in artificial intelligence, driving major advances in a wide range of domains. However, in many practical situations, certain modalities or variables may be missing for part of the samples, leading to a limited performance or failure of conventional methods. This has given a rise to the field of multi-modal learning with incomplete data, an area that has grown rapidly due to its broad real-world applications. Despite this, the community still lacks standardized tools to effectively handle incomplete multi-modal data. To fill this gap, we developed iMML, a unified, user-friendly Python package with versatile methods designed for integrating, processing, and analyzing incomplete multi-modal data. Successful use cases in biomedicine, text analysis, and computer vision for diverse machine learning tasks show the potency of iMML for making the best use of modern datasets in complex real-world applications. The iMML package is available at https://github.com/ocbe-uio/imml with an extensive documentation at https://imml.readthedocs.io/. Incomplete multi-modal datasets pose a major challenge for real-world machine learning applications. Here, authors present iMML, a unified open-source Python package designed to analyze and integrate incomplete multi-modal datasets for diverse machine learning tasks.",
-   "published": "2026-08-31",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77212-w"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77212-w",
-    "PDF": "https://www.nature.com/articles/s41467-026-77212-w_reference.pdf"
-   },
-   "score": 6,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77250-4",
-   "title": "An interpretable learning framework for exploring superelastic degradation of NiTi shape memory alloys using multimodal data",
-   "authors": [
-    "Yuejie Hu",
-    "Chuanjie Wang",
-    "Ming Chen",
-    "Gang Chen",
-    "Chuanjie Wang",
-    "Bin Qiang Guo",
-    "Mingwang Fu"
-   ],
-   "abstract": "Abstract Superelastic degradation (SED), a progressive loss of functionality in NiTi shape memory alloys under cyclic loading, remains challenging to characterize precisely, thereby constraining their engineering applications and broader adoption. In this study, an interpretable learning framework was proposed to predict the SED of NiTi alloys and uncover the degradation mechanisms using interpretability analysis methods. The framework incorporates multi-source microstructure and loading conditions through a multi-branch architecture that effectively decouples and integrates heterogeneous features, achieving an R 2 of 0.981. The competition between slip and transformation was identified: at high amplitudes, SED is dominated by transformation regions with high Schmid factors, whereas at low amplitudes, dislocation slip on the {011}\u2329001\u232a and {011}\u2329111\u232a systems prevails. Subsequently, the influence of Ni 4 Ti 3 precipitates was quantified, revealing a loading-dependent and non-uniformly beneficial role. The results highlight the potential of interpretable machine learning in exploring the cyclic deformation process and pave the way for AI-driven research on smart materials.",
-   "published": "2026-08-31",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77250-4"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77250-4",
-    "PDF": "https://www.nature.com/articles/s41467-026-77250-4_reference.pdf"
-   },
-   "score": 9,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
   },
   {
    "id": "10.1109/tpds.2026.3729156",
