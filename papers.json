@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:21+00:00",
+ "updated": "2026-12-01T08:34+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -333,7 +333,14 @@
   "10.1109/tifs.2026.3757634": "2026-11-27",
   "10.1109/tc.2026.3758371": "2026-11-28",
   "10.1109/tits.2026.3724947": "2026-11-28",
-  "10.1109/tai.2026.3758161": "2026-11-28"
+  "10.1109/tai.2026.3758161": "2026-11-28",
+  "10.1109/tpds.2026.3758654": "2026-12-01",
+  "10.1109/ton.2026.3758674": "2026-12-01",
+  "10.1109/tnsm.2026.3758480": "2026-12-01",
+  "10.1109/tcomm.2026.3758627": "2026-12-01",
+  "10.1109/tmc.2026.3758573": "2026-12-01",
+  "10.1109/ton.2026.3759018": "2026-12-01",
+  "10.1109/tetci.2026.3752759": "2026-12-01"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -448,9 +455,416 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-11-30",
+ "crossref_created": "2026-12-01",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2611.41732",
+   "title": "FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning",
+   "authors": [
+    "Haotian Xiang",
+    "Heng Zhang",
+    "Ping Xu",
+    "Qin Lu"
+   ],
+   "abstract": "Personalized federated fine-tuning of large language models calls for adaptation to heterogeneous client tasks together with reliable uncertainty estimates under limited local data. Existing personalized federated low-rank adaptation (LoRA) methods expose only a single level of cross-client locality, average the LoRA factors $A$ and $B$ identically despite their structural asymmetry, and return point estimate adapters whose predictions remain poorly calibrated. To address these limitations, we propose FLAME, a Federated Laplace-Aligned Mixture of Experts whose three design choices are each grounded in the geometry of the learned parameter space. To capture hierarchical locality across client adaptations, FLAME jointly routes among self, intra-cluster, and cross-cluster experts, with the trainable individual expert active in every forward pass. To resolve the LoRA basis ambiguity that Euclidean aggregation introduces, FLAME aligns the input-side factor $A$ on the Grassmann manifold and keeps the output-side factor $B$ in Euclidean space, where the entry-level task-specific signals live. For calibrated per-client predictive distributions, FLAME fits a local post-hoc Kronecker-factored Laplace posterior over each client's individual expert, leaving training and communication untouched. We further establish a non-asymptotic convergence guarantee for FLAME and show that the Grassmannian aggregator tightens the aggregation-drift more than Euclidean averaging. Experimental results across $12$-client MCQA classification benchmark and $8$-client FLAN NLG benchmarks spanning IID, cross-dataset, and label-skew heterogeneity show that FLAME consistently improves both accuracy and calibration (ECE, NLL) over all baselines.",
+   "published": "2026-11-30",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.41732"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.41732v1",
+    "PDF": "https://arxiv.org/pdf/2611.41732v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.41279",
+   "title": "Monotonicity Under Federated Aggregation: Measuring, Enforcing and Auditing Domain Constraints",
+   "authors": [
+    "Md. Ashraful Kabir Alif",
+    "Sadia Afrin"
+   ],
+   "abstract": "Models for credit, health and criminal-justice decisions are often required to move in a known direction with key features: a larger loan should not raise the chance of a \"good\" credit rating, and more prior offences should not lower predicted risk. We study how such monotonicity rules fare under federated learning (FL), where no party can pool the data, and how to enforce and audit them. In 1,320 runs on six tabular tasks, two of them with natural client splits (hospitals and US states), unconstrained FedAvg models violate standard domain rules on 7-87% of the input domain. Because monotonicity is a property of the function rather than of the data, a penalty can be evaluated on points that no client owns. On the data distribution, gradient penalties on client examples and on samples from the shared input box perform comparably. Over the whole domain, the box samples leave fewer violations at every penalty strength on every task (30 of 30 settings) at equal AUC, and ablations show that the location of the points drives this gain rather than their number. A counterexample-guided variant, CEGIS-FL, keeps the violated volume below 0.2% per model at 95% confidence. Penalties make violations rare but do not remove them: in our experiments only monotone-by-construction networks, which FedAvg preserves exactly, could be certified, and they matched unconstrained accuracy. We also show that a widely used random-pair violation rate is not a monotonicity measure. Code, data pipelines and run logs are released.",
+   "published": "2026-11-30",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.41279"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.41279v1",
+    "PDF": "https://arxiv.org/pdf/2611.41279v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.40811",
+   "title": "CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation",
+   "authors": [
+    "Daewon Gwak",
+    "Jaehyun Park",
+    "Hanvit Lee",
+    "Gyuwon Je",
+    "Jinhong Jung"
+   ],
+   "abstract": "Federated recommendation aims to build personalized recommendation models across distributed clients without collecting their raw interaction data on a central server. Effective federated collaboration requires sharing useful knowledge across heterogeneous clients. However, existing methods combine collaborative knowledge across clients without explicitly separating distinct behavioral patterns, potentially transferring irrelevant information while overlooking useful signals for a target client. Moreover, most learn such knowledge through iterative federated optimization, requiring repeated client-server rounds to update shared states. In this work, we propose CollabBank (Collaborative Memory Bank), a novel memory-based method that casts federated collaboration as retrieval over compact server-side memories. On the server, CollabBank first uses semantically rich item embeddings from a pretrained language model to construct a small shared basis of semantic item groups and distills collaborative evidence from client groups sharing similar semantic patterns into separate memories stored in a memory bank. Afterwards, when a target client sends a compact query, the server retrieves and combines query-relevant memories from the bank and returns a client-specific memory that complements local recommendation. Once the memory bank is constructed, each client retrieves its memory through a single round. Through extensive experiments, we show that CollabBank achieves strong accuracy against its competitors and validate the effectiveness of our collaborative memory design.",
+   "published": "2026-11-30",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.40811"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.40811v1",
+    "PDF": "https://arxiv.org/pdf/2611.40811v1"
+   },
+   "note": "Accepted as a Findings paper at WSDM 2027",
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.40390",
+   "title": "A Second Opinion for Every Label: Federated Learning under Client-Specific Label Noise",
+   "authors": [
+    "Jiankang Peng",
+    "Bixiao Zeng",
+    "Yiqiang Chen",
+    "Xiaoke Deng",
+    "Hanlin Gu",
+    "Xu Guo",
+    "Yingwei Zhang",
+    "Yang Gu"
+   ],
+   "abstract": "In federated learning with noisy labels, clients differ in class composition and labeling errors, so the same prediction and observed label can warrant different trust across clients. Existing methods typically assess label reliability using models trained on the labels they judge, but these in-sample signals can reflect memorization rather than correctness. We propose Federated Second Opinion (FedSO), which combines out-of-fold predictions with each client's labeling signature to estimate the posterior probability that an observed label is correct. The signature pairs the client's class prior and noise transition matrix to infer trust from a prediction by Bayes' rule. Because the signature scales the predictive odds, the prediction source decides what this inference does, restoring trust in ambiguous but clean labels on out-of-fold predictions while reinforcing memorized errors on in-sample ones. Cross-fitted federated teachers provide these second opinions without training on the labels they score. Each client infers frozen trust weights through its fitted signature, and a federated student trains on all original labels with these weights. On a synthetic noise spectrum from concentrated to dispersed flips (CIFAR-10/100, intracranial hemorrhage CT) and on real-world noise (CIFAR-10N/100N), FedSO outperforms the strongest of fifteen baselines by 2.8 to 6.2 points and stays ahead from 10 to 100 clients.",
+   "published": "2026-11-30",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.40390"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.40390v1",
+    "PDF": "https://arxiv.org/pdf/2611.40390v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.40336",
+   "title": "A Unified View of Distribution Shift in Machine Learning: From Classical Foundations to Foundation Models",
+   "authors": [
+    "Behraj Khan",
+    "Tahir Qasim Syed"
+   ],
+   "abstract": "Distribution shift occurs when the data distribution changes between training and deployment. This survey unifies the terminology used to study distribution shift across classical machine learning, federated learning, foundation models, and world models. We connect a taxonomy of changes in the joint distribution of inputs and labels to causal assumptions that determine which shifts can be identified. We review methods for shift detection, correction, and performance estimation without target labels, and organize adaptation methods by what target information is available and when. We synthesize evidence that changes in the label distribution conditional on inputs dominate on the tabular benchmarks reviewed, and connect the taxonomy to anomaly, open-set, and out-of-distribution detection. For foundation models, we examine effective robustness, robust fine-tuning, and test-time adaptation. For world models, where an agent's actions shape the data it encounters, we bound model-based decision error in terms of a policy-induced density ratio and a horizon-dependent model error, and identify conditions under which interaction reveals dynamics shifts on the visited support. We summarize benchmarks and metrics, compare the scope of 27 existing surveys, and outline open research problems.",
+   "published": "2026-11-30",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.40336"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.40336v1",
+    "PDF": "https://arxiv.org/pdf/2611.40336v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.40276",
+   "title": "FedBARE: Server-Side Recalibration for Federated Open-Set Semi-Supervised Learning",
+   "authors": [
+    "You Rim Choi",
+    "Seojun Heo",
+    "Subeom Park",
+    "Hyung-Sin Kim"
+   ],
+   "abstract": "In federated learning, obtaining reliable client labels is costly. A practical semi-supervised configuration therefore combines a small labeled server set with unlabeled client data, which may contain classes absent from the server labels. This federated open-set semi-supervised learning (FOSSL) setting faces class-biased pseudo-labeling of out-of-distribution (OOD) samples and limited coverage of labeled negatives for OOD rejection. We propose FedBARE (Federated Balancing and Reference Supervision), which recalibrates a closed-set classifier and a one-vs-all (OVA) detector after each aggregation using only the server's labeled data. Competitive-Response Balancing (CRB) penalizes imbalance across classifier outputs in their mean response to labeled samples of competing known classes. Geometric Reference Supervision (GRS) constructs positive and negative feature references for each OVA head from the geometry of labeled features, with the negative-reference radius set by the nearest competing class. Both losses update only their respective heads, require no external OOD data, and add no client computation or communication; clients use confidence-based pseudo-labeling and soft detector consistency. Across 12 CIFAR-10/100 settings with IID and non-IID clients, FedBARE improves accuracy and AUROC over our reproduction of FedOpenMatch by 6.1 and 22.0 percentage points on average. On SVHN it improves AUROC over the strongest baseline at comparable accuracy. Ablations and pseudo-label analyses support the complementary benefits of CRB and GRS.",
+   "published": "2026-11-30",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.40276"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.40276v1",
+    "PDF": "https://arxiv.org/pdf/2611.40276v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.40268",
+   "title": "Rewarding the Heroes: Hierarchical Gradient-Based Shapley for Fair Federated Valuation",
+   "authors": [
+    "Zehua Cheng",
+    "Wei Dai",
+    "Zhipeng Wang",
+    "Jiahao Sun"
+   ],
+   "abstract": "Federated Learning (FL) enables collaborative model training across decentralized data silos, yet remains structurally fragile because no scalable mechanism exists to weigh each participant's true contribution-an essential prerequisite for fairness, robustness, and data-quality assurance. The Shapley Value (SV) is the canonical answer in cooperative game theory, but its exact computation is prohibitive ($\\mathcal{O}(2^N)$), and existing approximations all collapse one of two ways: sampling-based methods buy fidelity at the price of thousands of forward passes, while heuristic methods buy speed at the price of misranking the very \"Hero\" clients FL most needs to retain. We propose Hierarchical Gradient-based Shapley (HGS- Shapley), a framework that breaks this dichotomy by decoupling the valuation problem into a divide-and-conquer pipeline. HGS- Shapley projects high-dimensional gradients into a compact subspace via Johnson-Lindenstrauss transforms, clusters clients into meta-agents by gradient affinity, computes a coarse-grained Shapley value over these clusters via stratified permutation sampling, and redistributes each cluster's budget to its members through a magnitude-aware Gated Softmax allocation that exponentially amplifies aligned Heroes while strictly nullifying adversaries. The hierarchical design provably reduces per-round complexity from $\\mathcal{O}(2^N)$ to $\\mathcal{O}(Nd + N^{1.5})$, dominated in practice by the linear projection term. Across four cross-modal benchmarks (CIFAR-10, FEMNIST, CheXpert, StackOverflow), HGS-Shapley matches the fidelity of expensive Monte Carlo oracles ($\u03c1>0.93$) at up to three orders of magnitude lower wall-clock cost-a 1200X speedup on CheXpert-and reliably identifies free-riders, label-flipping attackers, backdoors, and white-box adaptive adversaries (Adversary AUROC $\\geq$ 0.92) where standard robust aggregation fails.",
+   "published": "2026-11-30",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.40268"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.40268v1",
+    "PDF": "https://arxiv.org/pdf/2611.40268v1"
+   },
+   "note": "Published in In Proceedings of International Conference on Distributed Artificial Intelligence 2026",
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tpds.2026.3758654",
+   "title": "AutoEdge: Predictive Autoscaling for Hierarchical Federated Learning on Public Edge Platforms",
+   "authors": [
+    "Chenyu Wang",
+    "Mingliao Zhao",
+    "Kongyange Zhao",
+    "Zhi Zhou",
+    "Zhanglu Yan",
+    "Mingyue Cui",
+    "Deke Guo",
+    "Xu Chen"
+   ],
+   "abstract": "",
+   "published": "2026-11-30",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Parallel and Distributed Systems",
+   "dois": [
+    "10.1109/tpds.2026.3758654"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tpds.2026.3758654"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/ton.2026.3758674",
+   "title": "Enabling Zero-Local-Sample Learning in Fully Decentralized Federated Networks through Prototype Collaboration",
+   "authors": [
+    "Xianbo Wang",
+    "Shan Chang",
+    "Minghui Dai",
+    "Ding Zhao",
+    "Hongzi Zhu",
+    "Bo Li"
+   ],
+   "abstract": "",
+   "published": "2026-11-30",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Networking",
+   "dois": [
+    "10.1109/ton.2026.3758674"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/ton.2026.3758674"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tnsm.2026.3758480",
+   "title": "Federated Learning for the Adversarial Multi-Armed Bandit in Cognitive Radio Networks",
+   "authors": [
+    "Stephane Durand",
+    "Farah Yassine",
+    "Kinda Khawam",
+    "Samer Lahoud",
+    "Dominique Quadri",
+    "Steven Martin"
+   ],
+   "abstract": "",
+   "published": "2026-11-30",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Network and Service Management",
+   "dois": [
+    "10.1109/tnsm.2026.3758480"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tnsm.2026.3758480"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tcomm.2026.3758627",
+   "title": "Adaptive Split Federated Learning in Resource-Constrained Space-Ground Integrated IoT Networks",
+   "authors": [
+    "Zihao Zhang",
+    "Haixia Peng",
+    "Zhou Su",
+    "Qiang Ye",
+    "Tom H. Luan"
+   ],
+   "abstract": "",
+   "published": "2026-11-30",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Communications",
+   "dois": [
+    "10.1109/tcomm.2026.3758627"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tcomm.2026.3758627"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3758573",
+   "title": "Distilling Knowledge in Decentralized Federated Learning With Enhanced Personalization",
+   "authors": [
+    "Yan Gou",
+    "Shangyin Weng",
+    "Dongzhu Liu",
+    "Lei Zhang",
+    "Muhammad Ali Imran"
+   ],
+   "abstract": "",
+   "published": "2026-11-30",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3758573"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3758573"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/ton.2026.3759018",
+   "title": "Developing a Transferable Federated Network Intrusion Detection System",
+   "authors": [
+    "Abu Shafin Mohammad Mahdee Jameel",
+    "Shreya Ghosh",
+    "Aly El Gamal"
+   ],
+   "abstract": "",
+   "published": "2026-11-30",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Networking",
+   "dois": [
+    "10.1109/ton.2026.3759018"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/ton.2026.3759018"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tetci.2026.3752759",
+   "title": "Federated Semi-Supervised Medical Image Diagnosis via Soft Pseudo Contrastive Self-Ensembling and Prototype Consistency",
+   "authors": [
+    "Wenlong Hang",
+    "Yuan Wu",
+    "Shuang Liang",
+    "Kui Bai",
+    "Qingfeng Zhang",
+    "Qiang Wu",
+    "Yukun Jin",
+    "Baiying Lei",
+    "Qiong Wang",
+    "Jing Qin"
+   ],
+   "abstract": "",
+   "published": "2026-11-30",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+   "dois": [
+    "10.1109/tetci.2026.3752759"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tetci.2026.3752759"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.39510",
+   "title": "A Consistency Principle for Federated Learning",
+   "authors": [
+    "Yan Sun",
+    "Dacheng Tao"
+   ],
+   "abstract": "Two clients can start from the same model and still contribute updates that, once averaged, point away from a stationary point of the global loss. This observation motivates a broader view of consistency in federated learning. We call a local computation consistent with a specified global operation to the extent that it preserves the update, objective or constraint that the operation is meant to implement. Drawing on the related literature, we use this principle to examine client trajectories, adaptive directions, sharpness perturbations, primal--dual updates and decentralized mixing. A common notation distinguishes bias in an aggregated direction from sampling variance, and relates each case to the stationarity, stability or margin bound available for it. A controlled quadratic experiment isolates the bias introduced by local scaling. Published vision experiments illustrate both improvements and settings in which a smaller discrepancy accompanies lower accuracy. These examples suggest which client states to retain, which deviations to measure and how to weigh a correction against its communication cost.",
+   "published": "2026-11-29",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.39510"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.39510v1",
+    "PDF": "https://arxiv.org/pdf/2611.39510v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.39302",
+   "title": "Federated Optimization under Averaged Strong Convexity Assumption",
+   "authors": [
+    "Sirong Dai",
+    "Ming Yan"
+   ],
+   "abstract": "This work studies federated optimization under the averaged strong convexity assumption, which allows the global objective to be strongly convex even when the individual local objectives are only convex. Under this assumption, we establish new convergence guarantees for the federated optimization algorithms FedDyn and SCAFFOLD under partial client participation. For FedDyn, we derive the communication complexity for both exact and inexact subproblem solutions and further establish the expected parallel gradient complexity for the inexact case. For SCAFFOLD, we strengthen the original convergence analysis by establishing a last-iterate error bound that holds from the first communication round, and we derive the corresponding communication complexity. Our analysis establishes almost sure convergence of the iterates and linear convergence of the last iterate in mean square for FedDyn with exact subproblem solutions and for SCAFFOLD with exact local gradients. Finally, we illustrate the theoretical results through numerical experiments on distributed least squares and binary logistic regression.",
+   "published": "2026-11-29",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.39302"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.39302v1",
+    "PDF": "https://arxiv.org/pdf/2611.39302v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
   {
    "id": "10.1038/s41467-026-79640-0",
    "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
@@ -478,6 +892,78 @@
    "added": "2026-11-29T15:38+00:00",
    "fl": false,
    "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.38917",
+   "title": "Conflict Management in Autonomous Radio Access Networks: A Lifecycle Perspective from SON to AI-Native 6G",
+   "authors": [
+    "Abdul Wadud",
+    "Rashmi Sharan Sinha",
+    "Ali Deylamy",
+    "Fatemeh Golpayegani",
+    "Nima Afraz"
+   ],
+   "abstract": "Autonomous Radio Access Networks (RANs) rely on control applications to tune shared parameters and resources. Conflicts arise when these applications make competing decisions, degrading network performance. This survey reviews 106 papers on conflict management in Self-Organising Networks (SON), Cognitive Autonomous Networks (CAN), and Open RAN (O-RAN). It provides a unified classification of direct, indirect, and implicit conflicts and organises the literature into seven lifecycle stages: design-time avoidance, conflict model construction, runtime detection and classification, resolution and arbitration, enforcement, verification and feedback, and application governance. For O-RAN, it distinguishes horizontal conflicts within and between RAN Intelligent Controllers from vertical conflicts across control layers. The reviewed methods include rule-based, graph-based, game-theoretic, reinforcement learning, federated learning, and intent-driven approaches. Simulation dominates SON and CAN evaluations, while O-RAN studies also use testbeds and operational data. The review identifies gaps in labelled conflict datasets, cross-layer coordination, post-resolution verification, and end-to-end evaluation of implicit conflicts. These findings highlight the need for reproducible benchmarks and conflict-management systems that verify both enforcement and network recovery.",
+   "published": "2026-11-28",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.38917"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.38917v1",
+    "PDF": "https://arxiv.org/pdf/2611.38917v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.38884",
+   "title": "Improved FedProx-TinyViT Model for Low-Voltage Distribution Area Topology Identification Under Smart Meter Voltage-Related Data",
+   "authors": [
+    "Jinlu Zhang"
+   ],
+   "abstract": "This work presents an improved FedProx TinyViT model for low voltage distribution-area topology identification using smart-meter voltage related data under asynchronous sampling, missing meter packets, partial feeder records, and privacy constraints. The simulated dataset includes 126 transformer regions, 18,400 smart meters, 12 months of voltage, current, power factor, outage, and event records, and 42 controlled topology-change scenarios. Voltage correlation matrices, fluctuation response patches, missingness masks, and feeder event descriptors are constructed as topology-sensitive inputs. A TinyViT branch learns compact local relation patterns, while FedProx aggregation limits client drift across none independent transformer areas without centralizing raw customer curves. Compared with centralized graph learning, local only TinyViT, FedAvg TinyViT, and voltage correlation baselines, the proposed model reaches 94.6% topology identification accuracy, a branch user F1 of 0.927, a 1.4 day topology change detection delay, and a 28.5% reduction in cross-area false association. The findings suggest that proximal federated optimization and lightweight voltage relation patches can support privacy-preserving topology governance, while final topology-file updates still require operator review and field evidence.",
+   "published": "2026-11-28",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.38884"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.38884v1",
+    "PDF": "https://arxiv.org/pdf/2611.38884v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": true
+  },
+  {
+   "id": "arxiv:2611.38641",
+   "title": "FedGEM: Federated Gradient-Energy Guided Multi-metric Aggregation for Federated Few-Shot Learning",
+   "authors": [
+    "Ramesh Naidu Laveti",
+    "Jaya Sreevalsan-Nair",
+    "T. K. Srikanth"
+   ],
+   "abstract": "Federated Few-Shot Learning (FFSL) enables collaborative model training under data scarcity and strict privacy constraints. However, standard FFSL frameworks suffer from client drift, unstable convergence, and suboptimal aggregation under severe data heterogeneity. To address these challenges, we propose FedGEM, a semantic behaviour-guided aggregation framework that identifies reliable, informative client updates prior to global model fusion. FedGEM introduces six complementary semantic indicators: Gradient Energy, Representation Geometry, Prediction Stability, Alignment, Validation Gain, and Diversity. Together, they evaluate learning effectiveness, feature discriminability, prediction consistency, client-global update coherence, generalisation gain, and cross-client complementarity. At the server, these indicators are normalised and fused via a gradient-based adaptive weighting module that dynamically learns each metric's importance during federated optimisation. The resulting semantic quality scores are transformed into confidence-aware aggregation weights via softmax and stabilised with exponential moving average smoothing. Layer-wise trust estimation further refines aggregation by weighting network layers according to their reliability and contribution. Experiments on WSI, MRI brain tumour classification, and CIFAR-10 show that FedGEM outperforms FedAvg, FedProx, FedNova, FCSA, and FedAPA across IID and non-IID settings. FedGEM achieves accuracies of 93.80% (WSI), 96.40% (MRI), and 97.22% (CIFAR-10) under IID distributions, and 91.50%, 95.60%, and 96.55% under non-IID conditions, demonstrating its effectiveness for data-scarce, heterogeneous biomedical analysis.",
+   "published": "2026-11-28",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.38641"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.38641v1",
+    "PDF": "https://arxiv.org/pdf/2611.38641v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
    "graph": false
   },
   {
@@ -703,6 +1189,56 @@
    "graph": false
   },
   {
+   "id": "arxiv:2611.37101",
+   "title": "FedRCA: Rank-Conjugate Adaptation for Heterogeneous-Rank Federated LoRA",
+   "authors": [
+    "Yiming Chen",
+    "Zheng Jiang",
+    "Lifeng Sun"
+   ],
+   "abstract": "Federated low-rank adaptation enables practical fine-tuning of large models without sharing private data or communicating full model updates. In real deployments, clients may be assigned different LoRA ranks, but existing heterogeneous-rank methods largely treat this variation as a tensor-shape problem. Their rank-specific projections or reconstructions can quietly break a premise of federated averaging: clients should begin each round from the same effective function. Different ranks may instead induce different starting functions and incomparable adaptation coordinates, entangling rank artifacts and leading to uncontrolled parameter updates. We therefore propose FedRCA, a rank-conjugate adaptation protocol that restores a common function-space origin while preserving each client's assigned rank. A fixed spectral atom bank provides deterministic nested coordinates for heterogeneous clients. {For each client, we initialize the rank-specific LoRA adapter from its spectral anchor and subtract the same anchor from the frozen base, so their sum preserves the shared effective model before local training. After training, the server averages the clients' effective-weight displacements from this common origin and broadcasts a compressed low-rank update for merging.} The method requires no additional local training pass, leaves client ranks and uplink shapes unchanged, {and controls the downlink payload through low-rank compression}. Experiments across multiple models and datasets, data partitions, and heterogeneous-rank profiles demonstrate that FedRCA yields consistent gains over strong federated LoRA baselines.",
+   "published": "2026-11-27",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.37101"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.37101v1",
+    "PDF": "https://arxiv.org/pdf/2611.37101v1"
+   },
+   "note": "Accepted to WSDM 2027 Findings",
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.37057",
+   "title": "Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models",
+   "authors": [
+    "Tianle Cao",
+    "Anran Li",
+    "Hua Xu",
+    "Qingyu Chen"
+   ],
+   "abstract": "Clinical information extraction (IE) converts unstructured clinical narratives into structured patient information. Adapting large language models (LLMs) for IE requires task-specific annotations that are difficult to pool across institutions. Federated learning enables collaborative LLM adaptation without sharing raw clinical records. Existing approaches typically start with task-naive adapters and rely on local annotations to learn extraction. Pub2FedIE prepares reusable low-rank adaptation (LoRA) adapters on public biomedical named-entity recognition (NER) and relation extraction (RE) datasets. It uses supervised fine-tuning (SFT) or aggregation-aware meta-learning before federated adaptation on private clinical data. We evaluated NER and RE across local training budgets on MIMIC-III, MTSamples, and UT Physicians with Qwen3.5-9B and Llama-3.1-8B-Instruct. We used i2b2 as an independent external test set. Public preparation provided the largest benefit when local training was limited. At 30 steps per client, SFT followed by direct continuation improved mean source NER F1 over training without public preparation by 14.8 points for Qwen3.5 and 18.7 points for Llama3.1, with corresponding RE gains of 10.6 and 8.9 points. These gains progressively narrowed as local training increased. Direct continuation also consistently outperformed freezing the public adapter and learning a separate residual adapter. In addition, one-round SFT continuation with 30 private training steps per client outperformed one- and two-round baselines trained with 60 steps per client, requiring half as many private training steps and one fewer communication round than the two-round schedules. Public biomedical supervision can provide reusable starting points for federated LLM adaptation and reduce reliance on institution-specific training, particularly when local clinical training is constrained.",
+   "published": "2026-11-27",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.37057"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.37057v1",
+    "PDF": "https://arxiv.org/pdf/2611.37057v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
    "id": "10.1109/tvt.2026.3757761",
    "title": "FM-FCLF: A Feature-Memory-Based Federated Continual Learning Framework for Edge-Cloud Collaboration in Connected Autonomous Underwater Vehicle Networks",
    "authors": [
@@ -884,6 +1420,56 @@
    "date_q": 2,
    "fl": true,
    "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.36249",
+   "title": "Partition-Invariant Federated Class-Incremental Learning via Closed-Form Aggregation of Sufficient Statistics",
+   "authors": [
+    "Alejandro Dopico-Castro",
+    "Oscar Fontenla-Romero",
+    "Bertha Guijarro-Berdi\u00f1as",
+    "Amparo Alonso-Betanzos"
+   ],
+   "abstract": "Federated Class-Incremental Learning (FedCIL) requires a model to recognize an expanding set of visual categories while its training data remain distributed across clients that cannot share them. Most existing methods treat this as an iterative optimization problem, repeatedly fine-tuning the network and averaging updates whenever new classes appear, which is costly and makes the global model sensitive to the client data distribution. Strong pretrained visual representations raise a more basic question: if such a representation is kept fixed, does learning the classifier still require iterative federated optimization? We show that it does not. With fixed features, classifier learning becomes a closed-form statistical estimation problem: clients share compact summaries of their data instead of gradients, and the server combines them into the same classifier that centralized training on that data would produce. A separate difficulty is specific to the incremental setting: classifiers of newly introduced classes receive no evidence from previously learned ones. We address it with a replay of stored feature embeddings coordinated across clients, without storing or transmitting raw images. We instantiate both ideas in FedIAL, a Federated and Incremental Analytic class Learning algorithm. On CIFAR-100 and TinyImageNet, FedIAL improves final accuracy by 5.6 and 13.8 points over the strongest baseline, with a single synchronization cycle per task and over 90% less energy than generative-replay methods. On the domain-shifted ImageNet-R, a single, bounded adaptation of the representation before incremental learning recovers nearly all the accuracy of continuous adaptation (72.00 vs. 72.20) at a quarter of the energy.",
+   "published": "2026-11-26",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.36249"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.36249v1",
+    "PDF": "https://arxiv.org/pdf/2611.36249v1"
+   },
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2611.35495",
+   "title": "Device-Tier Heterogeneity in Federated Health-Risk Scoring: A Measured Study on Consumer Edge Nodes",
+   "authors": [
+    "Eli Yune",
+    "Umer Majeed",
+    "Mahesh Balan"
+   ],
+   "abstract": "Consumer health platforms increasingly run federated learning on home edge nodes so that raw clinical data never leaves the household. In any real deployment, however, households own different sensing hardware (a basic home owns a scale and a blood-pressure cuff, a premium home adds body-composition and continuous-glucose sensing), so different clients can physically measure different features. This device-tier feature heterogeneity violates the shared-feature-space assumption of federated averaging, yet it is largely unstudied next to the usual label/quantity non-IID setting. Using only real, public survey data (U.S. NHANES, n approx. 9,360) and a CPU-only consumer machine, we show that the common workaround of training on the features every home shares discards 15.6 AUROC points for diabetes-risk scoring. A simple tier-aware federated averaging rule, which averages each weight only over the homes whose devices observe that feature, recovers 13.9 of those points, lands within 1.6 points of a centralized upper bound, and converges in 2 rounds instead of 26, although only one quarter of homes own the top-tier sensor. We report the on-device cost (wall-clock, package energy, uplink bytes) measured on the node itself, and show that the per-tier marginal contribution forms a monotone reward ladder suitable for an on-chain incentive layer. Code and data scripts are public.",
+   "published": "2026-11-26",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.35495"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.35495v1",
+    "PDF": "https://arxiv.org/pdf/2611.35495v1"
+   },
+   "note": "Published in Proc. 2026 IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings)",
+   "added": "2026-12-01T08:34+00:00",
+   "fl": true,
+   "tab": "preprint",
    "graph": false
   },
   {
@@ -13527,6 +14113,39 @@
    "date_q": 2
   },
   {
+   "id": "arxiv:2610.35212",
+   "title": "One-Shot Federated Model Editing for Device Dynamics at the Edge",
+   "authors": [
+    "Youming Tao",
+    "Weijun Yin",
+    "Huanyi Xie",
+    "Yanqing Yao",
+    "Dongxiao Yu",
+    "Xiuzhen Cheng",
+    "Di Wang",
+    "Falko Dressler"
+   ],
+   "abstract": "Standard federated learning (FL) requires persistent device connectivity across multiple communication rounds, making it unsuitable for dynamic environments such as vehicular networks, where devices frequently join and leave. One-shot FL offers a promising alternative by completing training in a single communication round. However, one-shot FL suffers from model solidification and cannot readily adapt to subsequent client dynamics, including new client contributions and the withdrawal of previous contributions. We therefore consider exact model editing, which removes withdrawn contributions through unlearning or incorporates newly contributed ones through incremental learning without retraining from scratch. We identify that efficient editing fundamentally hinges on learning stability. To this end, we propose F-SOSA, the first stable one-shot FL algorithm that enables rapid and exact model editing. F-SOSA leverages sub-sampling of local models with carefully tuned rate for stable aggregation and performs curvature-aware model fusion to preserve utility. We prove that F-SOSA achieves vanishing training error and reasonably small generalization error bounds. Building on this stability, we further develop two single-round editing algorithms: F-SOSA-U for unlearning and F-SOSA-I for incremental learning. They ensure that the edited model, along with all intermediate algorithmic states, is statistically indistinguishable from retraining while incurring only an expected $O(\u03c1)$ fraction of its cost, where $\u03c1$ quantifies stability. Experiments demonstrate that our approach matches retraining performance while reducing cumulative time and communication overhead by at least 36% and 22%, respectively, under realistic urban mobility simulations.",
+   "published": "2026-10-22",
+   "venue": "IEEE Transactions on Networking",
+   "dois": [
+    "10.1109/ton.2026.3745736",
+    "10.48550/arxiv.2610.35212"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2610.35212v1",
+    "PDF": "https://arxiv.org/pdf/2610.35212v1",
+    "Publisher": "https://doi.org/10.1109/ton.2026.3745736"
+   },
+   "added": "2026-10-26",
+   "note": "Accepted at IEEE Transactions on Networking",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false,
+   "date_checked": true,
+   "date_q": 2
+  },
+  {
    "id": "arxiv:2610.30075",
    "title": "From Classifier Heads to Encoder Prototypes: Personalized Federated Learning with Head-Derived Clustering",
    "authors": [
@@ -13793,6 +14412,33 @@
    "fl": true,
    "tab": "ieee-tx",
    "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "arxiv:2610.34701",
+   "title": "Movable-Element Multi-Functional RIS-Assisted Hybrid RSMA-NOMA: A Constrained Hybrid Reinforcement Learning Approach",
+   "authors": [
+    "Li-Hsiang Shen",
+    "Chi-Te Kuo"
+   ],
+   "abstract": "In this work, we propose a movable-element (ME) multi-functional reconfigurable intelligent surface (MF-RIS) architecture, termed MM-RIS, which integrates element mobility with adaptive signal reflection, transmission, amplification, and energy harvesting (EH) to enhance communication flexibility and energy self-sustainability. A hybrid rate-splitting multiple access (RSMA) and non-orthogonal multiple access (NOMA) transmission scheme is further designed to improve spectral efficiency. We formulate an energy efficiency (EE) maximization problem by jointly optimizing transmit beamforming, power and rate allocation, MM-RIS configurations, panel deployment, and ME positions. To address the resulting non-convex mixed continuous-discrete optimization problem, we propose constrained hybrid deep reinforcement learning with federated transformer and parametrized sharing (CRAFTS). CRAFTS integrates multi-agent proximal policy optimization (MAPPO) and multi-agent deep Q-networks (MADQN) through bi-directional parametrized sharing to handle continuous and discrete actions, respectively. Moreover, a transformer-based architecture and federated learning (FL) are incorporated to enhance state representation and distributed knowledge sharing, whilst a Lagrangian-based adaptive penalty mechanism facilitates the constraint satisfaction. Simulation results have demonstrated that the proposed MM-RIS architecture and CRAFTS framework substantially improve EE and constraint satisfaction compared to the benchmarks in the open literature. Moreover, the results validate the benefits of spatially reconfigurable MM-RIS, hybrid RSMA-NOMA transmissions, and intelligent collaborative learning, highlighting the potential of the proposed framework for energy-efficient and adaptive next-generation wireless networks.",
+   "published": "2026-10-21",
+   "venue": "IEEE Transactions on Communications",
+   "dois": [
+    "10.1109/tcomm.2026.3745136",
+    "10.48550/arxiv.2610.34701"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2610.34701v1",
+    "PDF": "https://arxiv.org/pdf/2610.34701v1",
+    "Publisher": "https://doi.org/10.1109/tcomm.2026.3745136"
+   },
+   "added": "2026-10-26",
+   "note": "Accepted by IEEE TCOM",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false,
+   "date_checked": true,
    "date_q": 2
   },
   {
@@ -29895,28 +30541,6 @@
    "date_q": 2
   },
   {
-   "id": "arxiv:2609.00572",
-   "title": "A Mathematical Framework for Legacy, Governance, and Decision Integrity in Enterprise AI",
-   "authors": [
-    "Shorab Sarker"
-   ],
-   "abstract": "Enterprise artificial intelligence is increasingly embedded in decisions that must remain lawful, explainable, adaptable, and accountable despite personnel turnover, model replacement, regulatory change, and shifting organizational incentives. Existing governance frameworks provide important principles but do not by themselves supply a compact mathematical language for evaluating whether an institution can preserve sound judgment over time. This paper develops a design-science framework for institutional legacy: the durable capacity of a decision system to continue producing beneficial, lawful, explainable, and adaptable outcomes after its original designers have stepped away. The framework contributes: (i) a normalized Legacy Score based on a penalized geometric mean of knowledge retention, governance, human oversight, adaptability, feedback learning, and jurisdictional fidelity; (ii) Decision Confidence and Decision Risk models separating evidentiary confidence from consequence; (iii) authority-aware retrieval and calibrated abstention; (iv) Decision Memory for governed organizational learning; (v) Regulatory Change Velocity mapping change exposure to review intervals; and (vi) a federated regulatory knowledge-graph architecture preserving provenance and legal hierarchy. The paper also proposes eight AI Decision Integrity Rules, an evaluation protocol, and a reproducible computational demonstration. The demonstration combines a deterministic stress test with 200 Monte Carlo replications of 10,000 synthetic decisions each, illustrating Legacy Score non-compensation and comparing consequence- and authority-aware routing with a matched-coverage confidence-only baseline. The contribution remains conceptual rather than field-validated; the simulation tests internal behavior, not production performance, and all parameters require context-specific calibration.",
-   "published": "2026-09-01",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.00572"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2609.00572v1",
-    "PDF": "https://arxiv.org/pdf/2609.00572v1"
-   },
-   "added": "2026-09-01",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false,
-   "date_q": 3
-  },
-  {
    "id": "10.24963/ijcai.2026/594",
    "title": "FedFINFO: A General Full-Informativeness Federated Graph Learning from Open Cross-Domain Data",
    "authors": [
@@ -29941,53 +30565,6 @@
    "fl": true,
    "tab": "conf",
    "graph": true
-  },
-  {
-   "id": "10.1038/s42256-026-01300-1",
-   "title": "Implicit-bias-like patterns in reasoning models",
-   "authors": [
-    "Messi Ho Jun Lee",
-    "Calvin K. Lai"
-   ],
-   "abstract": "Abstract Implicit biases refer to automatic mental processes that shape perceptions, judgments, and behaviors. Previous research on \"implicit bias\" in LLMs focused primarily on outputs rather than the processes underlying the outputs. We present the Reasoning Model Implicit Association Test (RM-IAT) to study implicit bias-like processing in reasoning models, which are LLMs that use step-by-step reasoning for complex tasks. Using RM-IAT, we find that reasoning models like o3-mini, DeepSeek-R1, gpt-oss-20b, and Qwen-3 8B consistently expend more reasoning tokens on association-incompatible tasks than association-compatible tasks, suggesting greater computational effort when processing counter-stereotypical information. In contrast, Claude 3.7 Sonnet exhibited reversed or inconsistent patterns, likely due to embedded safety mechanisms that flagged or rejected socially sensitive associations. These divergent behaviors highlight important differences in how alignment and safety processes shape model reasoning. As reasoning models become increasingly integrated into real-world decision-making, understanding their implicit bias-like patterns and how alignment methods influence them is crucial for ensuring fair and trustworthy AI systems.",
-   "published": "2026-09-01",
-   "venue": "Nature Machine Intelligence",
-   "dois": [
-    "10.1038/s42256-026-01300-1"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s42256-026-01300-1",
-    "PDF": "https://www.researchsquare.com/article/rs-7726631/latest.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s44387-026-00150-x",
-   "title": "MENO: a hybrid matrix exponential-based neural operator for stiff dynamical systems",
-   "authors": [
-    "Ivan Zanardi",
-    "Simone Venturi",
-    "Marco Panesi"
-   ],
-   "abstract": "Abstract Many systems in computational science are governed by stiff differential equations, where only a few variables contribute nonlinearly to the dynamics, while most affect it linearly. Traditional machine learning surrogates either ignore this structure or treat the entire system as a black box, limiting reliability and generalization. In this work, we present MENO (Matrix Exponential-based Neural Operator), a hybrid architecture that models the few nonlinear variables using conventional neural operators, while integrating the dominant linear time-varying subsystem, describing the dynamics of the remaining variables, through a novel neural matrix-exponential formulation. We apply MENO to three realistic thermochemical systems, demonstrating errors below 2% in zero-dimensional reactors and robust accuracy in multidimensional extrapolatory flows, alongside computational speedups of up to 4835\u00d7 on GPU and 185\u00d7 on CPU versus implicit solvers. We show that coupling machine learning with explicit mathematical and physical formulations yields rapid, accurate, and scalable simulations of stiff reactive dynamics.",
-   "published": "2026-09-01",
-   "venue": "npj Artificial Intelligence",
-   "dois": [
-    "10.1038/s44387-026-00150-x"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s44387-026-00150-x",
-    "PDF": "https://www.nature.com/articles/s44387-026-00150-x_reference.pdf"
-   },
-   "score": 11,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
   },
   {
    "id": "arxiv:2405.00742",
@@ -58105,64 +58682,6 @@
    "fl": true,
    "tab": "ieee-tx",
    "graph": true,
-   "date_q": 3
-  },
-  {
-   "id": "arxiv:2610.35212",
-   "title": "One-Shot Federated Model Editing for Device Dynamics at the Edge",
-   "authors": [
-    "Youming Tao",
-    "Weijun Yin",
-    "Huanyi Xie",
-    "Yanqing Yao",
-    "Dongxiao Yu",
-    "Xiuzhen Cheng",
-    "Di Wang",
-    "Falko Dressler"
-   ],
-   "abstract": "Standard federated learning (FL) requires persistent device connectivity across multiple communication rounds, making it unsuitable for dynamic environments such as vehicular networks, where devices frequently join and leave. One-shot FL offers a promising alternative by completing training in a single communication round. However, one-shot FL suffers from model solidification and cannot readily adapt to subsequent client dynamics, including new client contributions and the withdrawal of previous contributions. We therefore consider exact model editing, which removes withdrawn contributions through unlearning or incorporates newly contributed ones through incremental learning without retraining from scratch. We identify that efficient editing fundamentally hinges on learning stability. To this end, we propose F-SOSA, the first stable one-shot FL algorithm that enables rapid and exact model editing. F-SOSA leverages sub-sampling of local models with carefully tuned rate for stable aggregation and performs curvature-aware model fusion to preserve utility. We prove that F-SOSA achieves vanishing training error and reasonably small generalization error bounds. Building on this stability, we further develop two single-round editing algorithms: F-SOSA-U for unlearning and F-SOSA-I for incremental learning. They ensure that the edited model, along with all intermediate algorithmic states, is statistically indistinguishable from retraining while incurring only an expected $O(\u03c1)$ fraction of its cost, where $\u03c1$ quantifies stability. Experiments demonstrate that our approach matches retraining performance while reducing cumulative time and communication overhead by at least 36% and 22%, respectively, under realistic urban mobility simulations.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Networking",
-   "dois": [
-    "10.1109/ton.2026.3745736",
-    "10.48550/arxiv.2610.35212"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2610.35212v1",
-    "PDF": "https://arxiv.org/pdf/2610.35212v1",
-    "Publisher": "https://doi.org/10.1109/ton.2026.3745736"
-   },
-   "added": "2026-10-26",
-   "note": "Accepted at IEEE Transactions on Networking",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_q": 3
-  },
-  {
-   "id": "arxiv:2610.34701",
-   "title": "Movable-Element Multi-Functional RIS-Assisted Hybrid RSMA-NOMA: A Constrained Hybrid Reinforcement Learning Approach",
-   "authors": [
-    "Li-Hsiang Shen",
-    "Chi-Te Kuo"
-   ],
-   "abstract": "In this work, we propose a movable-element (ME) multi-functional reconfigurable intelligent surface (MF-RIS) architecture, termed MM-RIS, which integrates element mobility with adaptive signal reflection, transmission, amplification, and energy harvesting (EH) to enhance communication flexibility and energy self-sustainability. A hybrid rate-splitting multiple access (RSMA) and non-orthogonal multiple access (NOMA) transmission scheme is further designed to improve spectral efficiency. We formulate an energy efficiency (EE) maximization problem by jointly optimizing transmit beamforming, power and rate allocation, MM-RIS configurations, panel deployment, and ME positions. To address the resulting non-convex mixed continuous-discrete optimization problem, we propose constrained hybrid deep reinforcement learning with federated transformer and parametrized sharing (CRAFTS). CRAFTS integrates multi-agent proximal policy optimization (MAPPO) and multi-agent deep Q-networks (MADQN) through bi-directional parametrized sharing to handle continuous and discrete actions, respectively. Moreover, a transformer-based architecture and federated learning (FL) are incorporated to enhance state representation and distributed knowledge sharing, whilst a Lagrangian-based adaptive penalty mechanism facilitates the constraint satisfaction. Simulation results have demonstrated that the proposed MM-RIS architecture and CRAFTS framework substantially improve EE and constraint satisfaction compared to the benchmarks in the open literature. Moreover, the results validate the benefits of spatially reconfigurable MM-RIS, hybrid RSMA-NOMA transmissions, and intelligent collaborative learning, highlighting the potential of the proposed framework for energy-efficient and adaptive next-generation wireless networks.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Communications",
-   "dois": [
-    "10.1109/tcomm.2026.3745136",
-    "10.48550/arxiv.2610.34701"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2610.34701v1",
-    "PDF": "https://arxiv.org/pdf/2610.34701v1",
-    "Publisher": "https://doi.org/10.1109/tcomm.2026.3745136"
-   },
-   "added": "2026-10-26",
-   "note": "Accepted by IEEE TCOM",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
    "date_q": 3
   },
   {
