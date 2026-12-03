@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:46+00:00",
+ "updated": "2026-12-03T07:35+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -347,7 +347,9 @@
   "10.1109/mlbdbi71498.2026.11808902": "2026-12-02",
   "10.1109/mlbdbi71498.2026.11808831": "2026-12-02",
   "10.1109/mlbdbi71498.2026.11808897": "2026-12-02",
-  "10.1109/mlbdbi71498.2026.11808871": "2026-12-02"
+  "10.1109/mlbdbi71498.2026.11808871": "2026-12-02",
+  "10.1109/tmc.2026.3759009": "2026-12-03",
+  "10.1109/tmc.2026.3759429": "2026-12-03"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -462,9 +464,223 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-02",
+ "crossref_created": "2026-12-03",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.04033",
+   "title": "A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals",
+   "authors": [
+    "Sebastian Ibarra",
+    "Iratxe Moya",
+    "Carlos Mart\u00edn-Isla",
+    "Fotios Avgoustidis",
+    "Alessandro Catanese",
+    "Antonio Mariscal Mart\u00ednez",
+    "Lu\u00eds Mart\u00ed Bonmat\u00ed",
+    "Gloria Ribas Despuig",
+    "Xavier Bargall\u00f3",
+    "Santiago Frid",
+    "Sergi Ganau",
+    "Marcos Costilla",
+    "Javier del Riego",
+    "Mariona Quintana",
+    "Karim Lekadir"
+   ],
+   "abstract": "Predicting pathological complete response (pCR) to neoadjuvant chemotherapy (NAC) from pre-treatment breast MRI remains challenging, with reported AUCs of 0.55-0.86 and limited cross-centre validation. Using the FUTURE-ES network, we present a fully automatic federated pipeline deployed across four Spanish hospitals: Hospital Cl\u00ednic Barcelona (HCB), Hospital Universitari La Fe (HULAFE), Parc Taul\u00ed (TAULI), and Germans Trias i Pujol (IGTP). Built on an in-house federated learning platform, the system combines federated nnU-Net tumour segmentation with federated pCR classification from clinical and radiomic features. We report practical challenges of real-world deployment, including variable MRI phase counts, heterogeneous hardware performance, and failed federation rounds that did not raise errors and required explicit safeguards. FednnU-Net, not yet converged, achieved a mean internal-validation DSC of 0.671 (n=163), while the combined clinical-radiomic pCR classifier achieved an internal-validation AUC of 0.829 on segmented tumours (n=474: 317 patients from three hospitals, evaluated over 30 seeds of stratified 20% hold-out, plus 157 TAULI patients used only for validation). These results demonstrate the feasibility of decentralized AI for pre-treatment response prediction across hospitals, without claiming clinical validity.",
+   "published": "2026-12-02",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.04033"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.04033v1",
+    "PDF": "https://arxiv.org/pdf/2612.04033v1"
+   },
+   "note": "Accepted at SIPAIM 2026, Lima, Peru",
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.03728",
+   "title": "DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data",
+   "authors": [
+    "Rickard Br\u00e4nnvall"
+   ],
+   "abstract": "In federated learning the data of the clients often follow different distributions, and a single model can fit them poorly. The usual remedy is one model per cluster of similar clients, or one per client. Each such model is trained on only part of the data, and forming the clusters requires information about individual clients; both are costly under differential privacy, and the second conflicts with secure aggregation. Client-conditional federated learning (CondFL) instead trains one model for all clients and gives it statistics of each client's own data as an additional input. We present DP-CondFL, which makes this approach differentially private at the level of the record. Each client computes a fingerprint of its data distribution from first and second moments and releases it once under a Gaussian mechanism (privacy budget $\u03b5_s$), the model is trained with DP-SGD (budget $\u03b5_g$), and the two guarantees are composed. The fingerprint needs a budget of its own although it never leaves the client. In a simulated federation on image data, at $\u03b5_g \\le 10$ and $\u03b5_s = 10$, which compose to a total budget of about 16, DP-CondFL is 0.15 to 0.39 more accurate than a single model without conditioning on five testbeds. As a reference for clustered methods we use an oracle that trains one model per cluster and is assumed to recover the clusters without error from the same released fingerprints. At this budget DP-CondFL is within about 0.01 of the oracle on four testbeds with 2 to 20 clusters, and 0.09 more accurate on a testbed with 32 clusters. Accuracy is measured with fingerprints computed from held-out data, because a conditioned model can use a fingerprint merely to identify its clients: with random keys in place of fingerprints, a model can recover most of the oracle's accuracy on the keys seen in training and little or none of it on new ones.",
+   "published": "2026-12-02",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.03728"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.03728v1",
+    "PDF": "https://arxiv.org/pdf/2612.03728v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.03635",
+   "title": "Learning the Myopic Policy in Restless Bandits with Unknown Markovian Dynamics",
+   "authors": [
+    "Ori Barak",
+    "Tomer Gafni",
+    "Shai Ginzach",
+    "Kobi Cohen"
+   ],
+   "abstract": "We study the restless multi-armed bandit (RMAB) problem, where at each time a player chooses one of K arms, observes its state, and receives a reward, while all arms evolve according to unknown Markovian dynamics. This problem class has been applied to a variety of problems, including spectrum access with time-varying channels, federated learning with client selection over unreliable links, and recommendation systems with evolving user preferences. Solving the RMAB problem is mathematically intractable even when the arm dynamics are known, making it particularly challenging in the unknown dynamics setting. Existing approaches for unknown dynamics typically employ weak regret benchmarks, comparing performance against the best fixed arm selected in hindsight. In this work, we move beyond the conventional weak regret framework by establishing a learning framework centered on the myopic policy, a dynamic, belief-dependent strategy. We introduce a regret criterion relative to a myopic genie with full knowledge of the underlying dynamics and develop the Myopic Learning for Restless Bandits (MLRB) algorithm to learn this policy under unknown dynamics and partial observability. The algorithm integrates adaptive exploration, online estimation of Markovian dynamics, and belief-state tracking to enable dynamic arm selection. We establish a finite-time regret bound and show that MLRB achieves logarithmic regret with respect to the myopic genie under appropriate conditions. Simulation results show that MLRB significantly outperforms state-of-the-art methods, validating the effectiveness of our approach.",
+   "published": "2026-12-02",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.03635"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.03635v1",
+    "PDF": "https://arxiv.org/pdf/2612.03635v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.03396",
+   "title": "Data Heterogeneity Aware Pinching-Antenna Placement and Resource Allocation for Federated Learning",
+   "authors": [
+    "Yushen Lin"
+   ],
+   "abstract": "This letter investigates data heterogeneity aware antenna placement and resource allocation for an uplink pinching-antenna assisted federated learning (FL) network with unreliable uploading. By analyzing the convergence of federated averaging (FedAvg) with the inverse-probability correction, the convergence error caused by upload outage is shown to be a sum of the outage odds of the devices, weighted by their gradient variances and data heterogeneity. Based on this, the antenna position and the bandwidth allocation are jointly optimized to minimize this convergence error. Simulation results demonstrate that the proposed scheme reduces the required transmit power and recovers most of the accuracy loss caused by upload outage.",
+   "published": "2026-12-02",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.03396"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.03396v1",
+    "PDF": "https://arxiv.org/pdf/2612.03396v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.03245",
+   "title": "An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks",
+   "authors": [
+    "Nguyen Thi My Binh",
+    "Dam Khac Quang Anh",
+    "Vu Xuan Hung",
+    "Hoang Tan Minh",
+    "Le Anh Dung",
+    "Nguyen Nhu Son",
+    "Ho Viet Duc Luong"
+   ],
+   "abstract": "Wireless Sensor Networks and the Internet of Things are increasingly vulnerable to routing attacks. Federated Learning (FL) enables collaborative training of intrusion detection models without sharing raw data; however, non-independent and non-identically distributed (Non-IID) data across edge devices can lead to weight divergence (client drift), degrading global convergence. This paper presents an FL-based intrusion detection system that integrates FL-LSTM with an adaptive proximal penalty coefficient mechanism (Adaptive-mu). This Adaptive-mu mechanism dynamically adjusts the regularization strength according to client weight divergence. In addition, local SMOTE is applied at each edge node to address class imbalance while preserving data privacy. Experimental results on the WSN-DS dataset demonstrate that the Adaptive-mu FL-LSTM framework achieves the highest F1-Score among the evaluated FL baselines while maintaining stable performance across independent runs under extreme Non-IID conditions (alpha=0.1), reaching an F1-Score of 74.10% under K=10 and maintaining 58.09% under the more challenging K=50 setting.",
+   "published": "2026-12-02",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.03245"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.03245v1",
+    "PDF": "https://arxiv.org/pdf/2612.03245v1"
+   },
+   "note": "Presented at the 2nd International Conference on Explainable Intelligence in Digital Twins (EIDT 2026)",
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.03187",
+   "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
+   "authors": [
+    "Pengpeng Qiao",
+    "Hao Du",
+    "Bo Yan",
+    "Yang Cao"
+   ],
+   "abstract": "Personalizing large language models (LLMs) requires adapting them to the tasks, domains, and preferences of different users and institutions. Federated learning enables collaborative adaptation without pooling local training data, but a shared solution may not meet these different requirements. This survey examines how collaborative knowledge is incorporated into client-specific adaptations. We first review parameter-based fine-tuning under homogeneous and heterogeneous model settings, then extend the analysis to non-parametric agent adaptation through prompts, memory, and skills. Across these routes, we compare what is shared, what remains local, and how local information guides the use of collaborative knowledge. We distinguish transfer compatibility from personalization benefits, examining how shared knowledge is made useful within each client's model and execution environment. We also discuss datasets, evaluation settings, and baselines for assessing collaboration and personalization gains, together with their resource requirements and privacy evidence. Finally, we identify open challenges and discuss future directions for personalized federated models and agents.",
+   "published": "2026-12-02",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.03187"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.03187v1",
+    "PDF": "https://arxiv.org/pdf/2612.03187v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3759009",
+   "title": "Channel Differentiation Federated Learning for Quantum-enhanced Mobile Edge Networks",
+   "authors": [
+    "Bo Peng",
+    "Xingwei Wang",
+    "Bo Yi",
+    "Ziyi Chen",
+    "Chao Liang",
+    "Lixing Wang",
+    "Min Huang"
+   ],
+   "abstract": "",
+   "published": "2026-12-02",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3759009"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3759009"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3759429",
+   "title": "BPFL: Budget-Efficient Private Federated Edge Learning with Adaptive Optimization",
+   "authors": [
+    "Kang Wei",
+    "Zicong Hong",
+    "Zhixuan Liang",
+    "Jie Zhang",
+    "Zhi Yan",
+    "Long Shi",
+    "Song Guo"
+   ],
+   "abstract": "",
+   "published": "2026-12-02",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3759429"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3759429"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
   {
    "id": "10.1109/tmc.2026.3759285",
    "title": "One's Trash is Another's Treasure: Harnessing Locally Discarded Information in Heterogeneous Federated Learning",
@@ -632,6 +848,250 @@
    "added": "2026-12-02T02:46+00:00",
    "fl": true,
    "tab": "conf",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.02161",
+   "title": "Federated Learning Meets Non-Terrestrial Networks: A Comprehensive Survey",
+   "authors": [
+    "Ons Aouedi",
+    "Zheng Lin",
+    "Nguyen Van Thieu",
+    "Ti Ti Nguyen",
+    "Tedros Salih Abdu",
+    "Kandaraj Piamrat",
+    "Vu Nguyen Ha",
+    "Symeon Chatzinotas"
+   ],
+   "abstract": "Non-terrestrial networks (NTNs) combine satellite, aerial, and terrestrial infrastructure for connectivity, sensing, and computing. Federated learning (FL) can learn from their distributed observations without centralizing raw data. Its value, however, depends on contact opportunities, model transport, onboard resources, statistical heterogeneity, and protection mechanisms. This survey examines two complementary perspectives: FL over NTN, where non-terrestrial nodes or links carry the training process, and FL for NTN, where federated models support network functions. A common role model separates data acquisition, training, aggregation, relaying, and model consumption. We compare representative architectures and algorithms through their assumptions, evaluation settings, and analytical guarantees. We then relate physical-layer processing, resource and mobility management, routing, orchestration, and applications to service-level outcomes. Security and privacy are examined through explicit threat models, protected units, and end-to-end protocol costs. An evaluation framework distinguishes algorithmic simulation, network-aware evaluation, ground hardware, single-platform flight execution, and multi-node flight federation. The synthesis identifies recurring limitations, including contact-induced participation bias, incomplete inclusion of communication and training costs, heterogeneity in evaluation tasks, and a lack of end-to-end operational validation. On the basis of these comparative analyses, we outline design principles, methodological lessons, and research priorities aimed at developing scalable, trustworthy, interoperable, and empirically validated FL-NTN systems.",
+   "published": "2026-12-01",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.02161"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.02161v1",
+    "PDF": "https://arxiv.org/pdf/2612.02161v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.01647",
+   "title": "Verifiable Differential Privacy for Secure Aggregation in Malicious Settings",
+   "authors": [
+    "Fuyi Wang",
+    "Jiahuai Mao",
+    "Wei Song"
+   ],
+   "abstract": "Distributed differential privacy (DP) with secure aggregation is the de facto approach for privacy-preserving federated learning (FL). Existing systems trust servers to add DP noise correctly and clients to submit valid inputs, exposing privacy and utility to malicious behavior. We present ViSA, a three-server protocol that makes distributed DP verifiable against one malicious server colluding with any number of clients. First, replicated secret sharing verifies Skellam noise generated from replicated PRF keys for free. The resulting $3\\times$ noise-variance overhead is provably optimal for any communication-free noise generation verified by replication. At central-DP utility, ViSA still provides about $1.8\\varepsilon$ against a malicious server for a single release and up to $2.5\\varepsilon$ in our FL experiments. Second, clients prove input validity with a distributed fully linear probabilistically checkable proof (FLPCP) whose verification is linear in the shares. Clients send one message, and servers run a constant number of rounds. We prove simulation-based security with abort, statistical soundness, and R\u00e9nyi-DP guarantees. ViSA aggregates 100 clients' 16,384-dimensional vectors in 0.97 s on a LAN. Compared with the same validation in an optimised maliciously secure MPC framework, it is $6\\times$ (LAN) and $20\\times$ (WAN) faster and uses $279\\times$ less server communication. In client-level DP FL, it matches the accuracy of a trusted central mechanism. With 20% of clients submitting boosted poisoned updates, it stays within 1.7% of clean accuracy, whereas 1% of such clients destroy training without validation. Poisoned updates within the norm bound are accepted by design and cost at most 4.3%.",
+   "published": "2026-12-01",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.01647"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.01647v1",
+    "PDF": "https://arxiv.org/pdf/2612.01647v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.01544",
+   "title": "CSDD: Class-wise Shapley Contribution Dispersion for Free-Rider Defense in Federated Classification",
+   "authors": [
+    "Xiaodong Guo",
+    "Ruiyun Zheng",
+    "Yinan Sun",
+    "Zihan Zhang",
+    "Yanwen Mao"
+   ],
+   "abstract": "Federated learning relies on its contribution evaluation mechanism to incentivize participants to contribute local data for model training. However, it is subject to free-rider attacks in which malicious clients bypass this mechanism to obtain rewards while submitting uninformative or fabricated model updates. Existing approaches based on mathematical heuristics exhibit a critical limitation: carefully forged updates can mimic legitimate update statistics, training traces, or parameter similarities, making free riders difficult to identify. Meanwhile, neural-network-based approaches require a trustworthy bootstrapping process to train the detector and become less reliable as the proportion of attackers increases. To overcome these limitations, we propose CSDD, a knowledge-structure-aware contribution evaluation method that characterizes each client's contribution as the expansion or stabilization of class-specific knowledge rather than aggregate loss reduction. In detail, each client's marginal effect on every class is quantified using Shapley values, yielding a fine-grained contribution vector. Accordingly, free-riders exhibit near-zero positive contributions across classes, whereas honest clients contribute positively to at least some classes. Extensive experiments demonstrate the effectiveness of CSDD, including its ability to distinguish advanced free-rider attackers from honest clients and reliably evaluate client contributions under heterogeneous data distributions.",
+   "published": "2026-12-01",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.01544"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.01544v1",
+    "PDF": "https://arxiv.org/pdf/2612.01544v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.01166",
+   "title": "Privacy-Preserving Hierarchical Forecasting",
+   "authors": [
+    "Yingjie Zhao",
+    "Mahdi Abolghasemi",
+    "Sara Khalifa",
+    "Raja Jurdak"
+   ],
+   "abstract": "Hierarchical Forecasting (HF) typically assumes that data from across the hierarchy are centrally available. In practice, these data may belong to different organisations and cannot always be shared because of privacy or commercial sensitivity. Nevertheless, forecasts must remain coherent across the hierarchy. To address this challenge, we propose Federated Hierarchical Forecasting (FHF), a two-stage framework combining federated learning with coordinator-assisted distributed forecast reconciliation. In FHF, forecast owners exchange locally computed contributions to obtain coherent forecasts, with results algebraically equivalent to centralised linear reconciliation. We also examine hierarchical topologies during federated aggregation, i.e. leaf-node (LN-FHF) and completely hierarchical (CH-FHF), which are more flexible and close to the real-world application. For providing formal privacy guarantee, we further extend FHF to Privacy-Preserving Hierarchical Forecasting (PPHF) by applying differential privacy (DP) mechanisms to releases during training and reconciliation. DP-FedAvg protects a client's training contribution in the released global models. Furthermore, two local DP mechanisms protect individual residuals and base forecasts used during computation of distributed reconciliation contributions. On empirical results of GEF2017 and AusGrid2013, FHF and PPHF eliminate incoherence, and PPHF further discuss the trade-off between privacy and forecasting accuracy.",
+   "published": "2026-12-01",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.01166"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.01166v1",
+    "PDF": "https://arxiv.org/pdf/2612.01166v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.02523",
+   "title": "Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning",
+   "authors": [
+    "Kasun Eranda Wijethilake",
+    "Adnan Mahmood",
+    "Yingxun Wang",
+    "Manoj Madushanka Perera",
+    "Quan Z. Sheng"
+   ],
+   "abstract": "The Internet of Vehicles (IoV) enables connected vehicles to collaboratively support intelligent transportation applications, i.e., cooperative perception, traffic prediction, and autonomous driving. Federated Learning (FL) is a promising paradigm for such networks, allowing vehicles to train global models while keeping raw data local, thus preserving privacy. However, IoV FL systems are highly vulnerable to adversarial attacks, where compromised vehicles manipulate model updates and disrupt the global learning process, affecting system reliability and safety. Ensuring robustness against such attacks is therefore critical. In this paper, we propose Fed-LgDb (Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning), a hierarchical two-stage client selection framework designed to enhance robustness in adversarial settings. In the first stage, the server performs a lightweight loss-guided candidate selection based on previous-round losses, prioritizing statistically representative clients to reduce the candidate search space for subsequent verification before local training. After training, a distance-based second-stage client selection mechanism performs model consistency verification by computing Euclidean distances between client model parameters to select majority-consistent updates for aggregation. This hierarchical design improves robustness while reducing the computational cost of pairwise model comparisons by applying distance-based verification only to the reduced candidate set. Experimental results show that the proposed hierarchical two-stage framework significantly improves robustness over the state-of-the-art methods against various adversarial attacks, i.e., Gaussian, Same-Value, and Sign-Flip, in IoV FL systems.",
+   "published": "2026-12-01",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.02523"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.02523v1",
+    "PDF": "https://arxiv.org/pdf/2612.02523v1"
+   },
+   "note": "Accepted at the IEEE HPCC 2026 (https://ieee-hyper-intelligence",
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.00633",
+   "title": "On the Shoulders of Giants: Slimmable Graph Condensation through Second-Order Influence Maximization",
+   "authors": [
+    "Shengyin Sun",
+    "Yuxiang Ren",
+    "Xiaokun Zhang",
+    "Chen Jiehao",
+    "Haiming Jin",
+    "Chen Ma"
+   ],
+   "abstract": "Graph Neural Networks (GNNs) have emerged as the predominant tool for analyzing graph data. Yet, the massive scale and complexity of real-world graphs pose significant challenges to the computational efficiency of GNN training. Graph condensation is an emerging technique aimed at reducing the size of the input graph, which not only significantly enhances the training efficiency of GNNs, but also helps in obscuring the original graph information. However, existing methods face computational challenges in real-world applications that require repeated execution of condensation at varying rates, particularly in practical deployments with resource constraints (e.g., edge computing with adaptive deployment) and fluctuating transmission budgets (e.g., federated learning with shared network bandwidth). To address these limitations, we propose slimmable graph condensation, a novel paradigm for extracting a smaller synthetic graph that relies solely on previous condensation results. By initializing condensation with previously synthesized condensed graphs, the proposed paradigm improves computational efficiency and prevents leakage of sensitive information contained within the raw dataset. Moreover, we provide a new perspective on the slimmable graph condensation process from the standpoint of influence maximization, and theoretically prove that mainstream methods are first-order approximations of influence maximization. Extensive experiments on real-world datasets demonstrate the superiority of the proposed methods in terms of effectiveness and flexibility. Code available at https://github.com/sunshy-1/SlimGC",
+   "published": "2026-12-01",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.00633"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.00633v1",
+    "PDF": "https://arxiv.org/pdf/2612.00633v1"
+   },
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": true
+  },
+  {
+   "id": "10.1038/s42256-026-01345-2",
+   "title": "Multi-large language model systems exhibit robust semantic collapse",
+   "authors": [
+    "Weiyi Kong",
+    "Shiyang Lai",
+    "Jinghua Piao",
+    "James E. Evans"
+   ],
+   "abstract": "",
+   "published": "2026-12-01",
+   "venue": "Nature Machine Intelligence",
+   "dois": [
+    "10.1038/s42256-026-01345-2"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s42256-026-01345-2",
+    "PDF": "https://arxiv.org/pdf/2605.17193"
+   },
+   "score": 9,
+   "added": "2026-12-03T07:35+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79234-w",
+   "title": "Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages",
+   "authors": [
+    "Michiel Schreurs",
+    "Supinya Piampongsant",
+    "Florian Alexander The\u00dfeling",
+    "Giuseppe Mazzotti",
+    "Bianca de Paula Telini",
+    "Christoph Schreurs",
+    "Lloyd Cool",
+    "Beatriz Herrera\u2010Malaver",
+    "Christophe Vanderaa",
+    "Tom Wenseleers",
+    "Kevin J. Verstrepen"
+   ],
+   "abstract": "Excessive alcohol consumption is increasingly recognized as a health risk. In response, new non-alcoholic products are being introduced as alternatives to alcoholic drinks. However, current non-alcoholic alternatives of beverages such as beer, wine and spirits often lack flavor, body and mouthfeel. These defects are caused by the lack of ethanol, a crucial flavor compound that influences taste directly and indirectly. Here, we combine extensive chemical analyses with machine learning to identify natural compounds that mimic the aroma and mouthfeel of ethanol. We established an extensive chemical (224 parameters) and sensory (81 descriptors) dataset of non-alcoholic ( n = 38) and alcoholic beers ( n = 136). Using machine learning models and mutual information correlation analyses, we identified glycerol and dextrin as important contributors to body and mouthfeel, and 1-propanol, 1-butanol, 2-methyl-1-butanol, isoamyl alcohol, ethyl acetate, and dimethyl sulfide as contributors to the alcoholic aroma, while piperine and nicotinic acid (vitamin B3) mimic the warming effect of ethanol. We show that supplementing a mixture of these compounds enhances the body and alcoholic impression of alcohol-free lagers and ale, and that their effects are generalizable to other alcohol-free beverages such as gin-and-tonic. Together, our results highlight the potential of machine learning approaches for developing healthier, tasteful foods in general, and non-alcoholic alternatives in particular.",
+   "published": "2026-12-01",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79234-w"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79234-w",
+    "PDF": "https://doi.org/10.1038/s41467-026-79234-w"
+   },
+   "score": 8,
+   "added": "2026-12-03T07:35+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-80377-z",
+   "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR",
+   "authors": [
+    "Yiying Dong",
+    "Zhuo Liu",
+    "Ruiqi Liang",
+    "Jinze He",
+    "Xinyuan Xue",
+    "Xiaokai Li",
+    "Sheng Liu",
+    "Yuanmu Yang"
+   ],
+   "abstract": "Gaze estimation for augmented and virtual reality requires efficient image processing. Here, we present MetaGaze, a metasurface-based optoelectronic neural network for eye segmentation and gaze estimation. A bilayer metasurface generates four optical channels, which are combined into two signed feature maps and processed by a lightweight electronic network. On the metasurface-reconstructed pseudo-eye dataset, MetaGaze-S1 reduces floating-point operations by 47% and network forward-pass latency by 36% to 8.92 ms relative to UGaze-S2, with segmentation mIoU decreasing from 0.9538 to 0.9333. Controlled pseudo-eye evaluation yields a mean angular error of 0.47\u00b0. Preliminary experiments with three participants yield a mean angular error of 2.87\u00b0 under a pooled frame-level split, using a 1-s exposure. These results demonstrate optical offloading of task-specific feature extraction, while identifying optical throughput and generalization as constraints for future wearable implementations.",
+   "published": "2026-12-01",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-80377-z"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-80377-z",
+    "PDF": "https://doi.org/10.1038/s41467-026-80377-z"
+   },
+   "score": 8,
+   "added": "2026-12-03T07:35+00:00",
+   "fl": false,
+   "tab": "nature",
    "graph": false
   },
   {
@@ -1254,6 +1714,29 @@
    "added": "2026-12-02T02:46+00:00",
    "fl": false,
    "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.00377",
+   "title": "BlockGuard: Serverless Selective Homomorphic Encryption for Federated Learning",
+   "authors": [
+    "Amine Barrak"
+   ],
+   "abstract": "Federated learning (FL) clients share model updates that can leak their training data. Homomorphic encryption (HE) lets the server sum the updates while they stay encrypted. Serverless functions can run this aggregation in parallel and avoid paying for a server that idles most of each round. HE ciphertexts, however, are many times larger than the weights, so a fully encrypted model exceeds a function's memory. Selective HE, such as MaskCrypt, encrypts only the most sensitive weights, but these are scattered across the model, which MaskCrypt aggregates on one server. We present BlockGuard. It divides the model into blocks (groups of layers): blocks with many sensitive weights are encrypted whole, the other blocks encrypt only their sensitive weights, and every block is cut into shards small enough for one function. Functions then aggregate all shards in parallel. On AWS Lambda with 3 GB functions, encrypted ResNet-18 and ResNet-34 updates do not fit one function, while BlockGuard's shards stay below 1.4 GB. BlockGuard aggregates 1.9-2.1x faster than MaskCrypt in one function, costs 7x less than full HE, and matches plaintext accuracy. Although encrypting about 10% of the weights stops an attacker that guesses the encrypted weights, an attacker that uses only the unencrypted weights still reconstructs training images, a limit of partial encryption in general.",
+   "published": "2026-11-30",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.00377"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.00377v1",
+    "PDF": "https://arxiv.org/pdf/2612.00377v1"
+   },
+   "note": "Accepted at the Second International Workshop on AI and Serverless (WoAIS '26), co-located with ACM/IFIP Middleware 2026",
+   "added": "2026-12-03T07:35+00:00",
+   "fl": true,
+   "tab": "preprint",
    "graph": false
   },
   {
@@ -5707,7 +6190,7 @@
    "tab": "ieee-tx",
    "graph": false,
    "date_checked": true,
-   "date_q": 2
+   "date_q": 3
   },
   {
    "id": "arxiv:2611.16065",
@@ -25447,15 +25930,19 @@
    "date_q": 3,
    "venue": "NeurIPS 2026 poster",
    "conf": "NeurIPS 2026",
-   "dois": [],
+   "dois": [
+    "10.48550/arxiv.2612.01189"
+   ],
    "links": {
     "OpenReview": "https://openreview.net/forum?id=sY42gw5mw5",
-    "PDF": "https://openreview.net/pdf?id=sY42gw5mw5"
+    "PDF": "https://openreview.net/pdf?id=sY42gw5mw5",
+    "arXiv": "http://arxiv.org/abs/2612.01189v1"
    },
    "added": "2026-11-19T00:26+00:00",
    "fl": true,
    "tab": "conf",
-   "graph": false
+   "graph": false,
+   "note": "Accepted to NeurIPS 2026"
   },
   {
    "id": "openreview:TawbVu1x6Q",
@@ -30357,31 +30844,6 @@
    "date_q": 2
   },
   {
-   "id": "arxiv:2609.03747",
-   "title": "Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence",
-   "authors": [
-    "Srikanth Kamath",
-    "Arnav Mathur",
-    "Joslyn Sajan George",
-    "Rahul Jashvantbhai Pandya"
-   ],
-   "abstract": "Sixth-generation (6G) wireless networks are envisioned as AI-native systems in which semantic communication - transmitting task-relevant meaning rather than raw bits - moves beyond Shannon's classical bit-pipe model. Large language models (LLMs) dominate semantic encoding but are unsuitable for 6G user equipment and IoT devices, given prohibitive memory, energy, and latency costs. Tiny language models (TinyLMs) - compressed via TinyML techniques into kilobyte-to-megabyte memory and milliwatt power budgets - are the missing bridge between LLM-level semantic encoding and 6G edge hardware, yet no prior work systematically maps TinyML techniques onto semantic communication architectures for this purpose. This survey closes that gap through a two-axis taxonomy connecting six compression families (quantization, pruning, knowledge distillation, low-rank adaptation, neural architecture search, hybrid pipelines) to five semantic communication architectures (end-to-end joint source-channel coding, split learning, federated learning, knowledge-graph-assisted, and multi-task/cross-modal communication), synthesized with a quantitative meta-analysis of the model-size-versus-semantic-fidelity Pareto frontier. Representative results include a CNN-Transformer encoder achieving 22 dB PSNR at 33.33% semantic-representation size reduction; a symbolic protocol machine reducing a neural MAC protocol from 4.55 MB to 1 KB (99.98% smaller) with zero performance loss; federated bidirectional knowledge distillation converging under joint model-and-data heterogeneity where FedAvg-style averaging underperforms; and knowledge-graph-assisted probability graphs cutting transmission energy by 65%. The survey identifies nine open research challenges for TinyLM-enabled 6G semantic communication, including two not previously articulated in the literature.",
-   "published": "2026-09-03",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.03747"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2609.03747v1",
-    "PDF": "https://arxiv.org/pdf/2609.03747v1"
-   },
-   "added": "2026-09-03",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false,
-   "date_q": 3
-  },
-  {
    "id": "10.1109/tmc.2026.3708397",
    "title": "Defending Poisoning Attacks in Federated Learning Under System and Data Heterogeneity",
    "authors": [
@@ -30407,107 +30869,6 @@
    "added": "2026-11-13T20:41+00:00",
    "fl": true,
    "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77350-1",
-   "title": "Perceived humanness and empathy are dissociated in relationship advice generated by a large language model",
-   "authors": [
-    "Bennett Kleinberg",
-    "Jari Zegers",
-    "Jonas Festor",
-    "Laura Stefana Vida",
-    "Julian Pr\u00e4sent",
-    "Riccardo Loconte",
-    "Sanne Peereboom"
-   ],
-   "abstract": "Differentiating generated and human-written content is increasingly difficult. We examine how incentives to convey humanness and task characteristics shape perceptions of textual content across five studies. In Studies 1-2, humans and GPT-4 write relationship advice or relationship descriptions with or without instructions to appear human. New participants judge each text's source. Instructions to appear human increase perceived humanness only for GPT-4, reducing the human advantage. Study 3 shows that these effects persist under instructions to avoid sounding like an AI model and replicate across GPT-4 and GPT-4o. Study 4 demonstrates that GPT models can produce empathy without humanness and humanness without empathy. Study 5 shows that GPT-4 increases perceived humanness by adopting informal, conversational language and other surface-level stylistic cues, whereas human writers show little adjustment. Together, the findings indicate that perceived humanness depends on incentives to appear human and the context in which writing is produced.",
-   "published": "2026-09-03",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77350-1"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77350-1",
-    "PDF": "https://www.nature.com/articles/s41467-026-77350-1_reference.pdf"
-   },
-   "score": 6,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s42256-026-01295-9",
-   "title": "NucleicBERT interprets RNA sequence space through self-supervised language modelling",
-   "authors": [
-    "Utkarsh Upadhyay",
-    "Julian M. Herold",
-    "Markus G\u00f6tz",
-    "Alexander H. Schug"
-   ],
-   "abstract": "Abstract Much of the human genome\u2019s non-protein-coding fraction acts directly through RNA, yet the structural and functional roles encoded in these sequences remain poorly understood. Applying deep learning is hindered by scarce RNA structural data and it remains unclear what biological constraints such models can recover directly from the abundant RNA sequences alone. Here, to address these challenges, we developed NucleicBERT, a self-supervised masked-language model that learns contextual representations from single sequences without evolutionary information. Explainable artificial intelligence analyses show that the model organizes RNA sequences in latent space and encodes structural properties indicating that biologically meaningful constraints are learned from sequence correlations alone. When fine-tuned for downstream structural and functional tasks, NucleicBERT requires only single sequences while matching or exceeding current RNA prediction models. This alignment-free framework addresses the scarcity of annotated 3D RNA data while providing a rapid, computational complement to experimental techniques. By bridging abundant unlabelled sequence data with scarce structural annotations, NucleicBERT advances RNA structure prediction and informs how large language models encode biological information.",
-   "published": "2026-09-03",
-   "venue": "Nature Machine Intelligence",
-   "dois": [
-    "10.1038/s42256-026-01295-9"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s42256-026-01295-9",
-    "PDF": "https://www.nature.com/articles/s42256-026-01295-9.pdf"
-   },
-   "score": 11,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s42256-026-01289-7",
-   "title": "Quantum neural operators with implicit quadratic frame and expressivity advantages",
-   "authors": [
-    "Ruocheng Wang",
-    "Xu Zhong",
-    "Zhuo Xia",
-    "Junchi Yan"
-   ],
-   "abstract": "",
-   "published": "2026-09-03",
-   "venue": "Nature Machine Intelligence",
-   "dois": [
-    "10.1038/s42256-026-01289-7"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s42256-026-01289-7",
-    "PDF": "https://doi.org/10.5281/zenodo.21084057"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77318-1",
-   "title": "Offline generative network reconfiguration guides insight-like accelerated learning by assimilation into schema in rats",
-   "authors": [
-    "Baburam Bhattarai",
-    "George Dragoi"
-   ],
-   "abstract": "Complex cross-modal de-novo associative learning generally requires numerous encoding exposures, but acquisition of an underlying mental schema of associative abstract rules enables insight-like accelerated new learning. Reports indicate that post-encoding sleep/rest offline epochs play an active role in insight learning, but the supporting neuronal ensemble mechanisms remained elusive. We developed a complex cross-modal learning task where six cue-place paired-associations (PAs) learned by male rats over weeks created a mental schema that enabled rapid within-day acquisition of 3-6 novel PAs. Simultaneous electrophysiological recording of hippocampus (HPC)-medial prefrontal (mPFC) ensembles across exploration-rest-sleep states indicated that accelerated learning of new PAs combined inferential activation of HPC map-based cue-place abstract associations and offline generative network reconfiguration in coordination with mPFC generalized outcome coding. HPC network reconfiguration during post-encoding sleep/rest predicted insight-like accelerated learning of 3-6 new PAs that consolidated and transferred rapidly via ripple-coordinated cell-assembly co-activation to mPFC. HPC ripple disruption during post-encoding sleep/rest prevented schema-based accelerated learning. Our findings reveal that map-based associative inference via offline predictive HPC-mPFC generative network reconfiguration supports insight-like accelerated learning by assimilation into schema and systems consolidation.",
-   "published": "2026-09-03",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77318-1"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77318-1",
-    "PDF": "https://www.nature.com/articles/s41467-026-77318-1_reference.pdf"
-   },
-   "score": 9,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
    "graph": false
   },
   {
@@ -30838,7 +31199,7 @@
    "tab": "ieee-tx",
    "graph": true,
    "date_checked": true,
-   "date_q": 2
+   "date_q": 3
   },
   {
    "id": "10.24963/ijcai.2026/594",
@@ -34752,7 +35113,7 @@
    "tab": "ieee-tx",
    "graph": true,
    "date_checked": true,
-   "date_q": 2
+   "date_q": 3
   },
   {
    "id": "arxiv:2607.19674",
@@ -38270,7 +38631,7 @@
    "tab": "ieee-tx",
    "graph": true,
    "date_checked": true,
-   "date_q": 2
+   "date_q": 3
   },
   {
    "id": "10.1109/tpami.2026.3704679",
@@ -39758,7 +40119,7 @@
    "tab": "ieee-tx",
    "graph": true,
    "date_checked": true,
-   "date_q": 2
+   "date_q": 3
   },
   {
    "id": "10.1109/tnnls.2026.3690015",
@@ -62016,57 +62377,6 @@
    "fl": true,
    "tab": "ieee-tx",
    "graph": false
-  },
-  {
-   "id": "10.1109/tnse.2025.3638885",
-   "title": "Knowledge-Centric Split Federated Learning With Partial Client Participation for Non-IID Data",
-   "authors": [
-    "Xiaohui Zhang",
-    "Tao Shen",
-    "Kai Zeng",
-    "Fenhua Bai",
-    "Chi Zhang"
-   ],
-   "abstract": "Split Federated Learning (SFL) is an emerging collaborative learning paradigm that combines model partitioning with a joint training framework. In real-world deployments, the SFL framework typically involves numerous clients with Non-Independent and Identically Distributed (Non-IID) data. However, current approaches suffer from suboptimal global convergence in Non-IID data scenarios with partial client participation. To address this limitation, we propose FCSL, a novel framework leveraging dual knowledge alignment: 1) personalized knowledge utilization for local training efficiency and 2) generalized knowledge integration for global aggregation optimality. Specifically, the personalized knowledge utilization adapts training strategies to client-specific data distributions, accelerating local convergence. In parallel, the generalized knowledge integration focuses on the global convergence trajectory to mitigate bias in the aggregated model. For these purposes, FCSL adopts two core modules: a personalized-aware client scheduling algorithm for dynamic training configuration, and a generalized-integrated knowledge transfer scheme for cross-client feature fusion. Experiments demonstrate that FCSL mitigates suboptimal global convergence issues. Compared to representative SFL baselines, such as SplitFed, MHSL, AdaSFL, MergeSFL, and PFSL, FCSL achieves accelerated convergence without a decline in model accuracy. Moreover, this improvement is minimally affected by variations in the degree of Non-IID data or in client scales.",
-   "published": "2025-12-02",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2025.3638885"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2025.3638885"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tnnls.2025.3636440",
-   "title": "User Isolation Poisoning on Decentralized Federated Learning: An Adversarial Message-Passing Graph Neural Network Approach",
-   "authors": [
-    "Kai Li",
-    "Yilei Liang",
-    "P\u00edetro Li\u00f3",
-    "Wei Ni",
-    "Falko Dressler",
-    "Jon Crowcroft",
-    "\u00d6zg\u00fcr B. Akan"
-   ],
-   "abstract": "This article proposes a new cyberattack on decentralized federated learning (DFL), named user isolation poisoning (UIP). While following the standard DFL protocol of receiving and aggregating benign local models, a malicious user strategically generates and distributes compromised updates to undermine the learning process. The objective of the new UIP attack is to diminish the impact of benign users by isolating their model updates, thereby manipulating the shared model to reduce the learning accuracy. To realize this attack, we design a novel threat model that leverages an adversarial message-passing graph (MPG) neural network. Through iterative message passing, the adversarial MPG progressively refines the representations (also known as embeddings or hidden states) of each benign local model update. By orchestrating feature exchanges among connected nodes in a targeted manner, the malicious users effectively curtail the genuine data features of benign local models, thereby diminishing their overall influence within the DFL process. The MPG-based UIP attack is implemented in PyTorch, demonstrating that it effectively reduces the test accuracy of DFL by 49.5% and successfully evades existing cosine similarity- and Euclidean distance-based defense strategies.",
-   "published": "2025-12-02",
-   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-   "dois": [
-    "10.1109/tnnls.2025.3636440"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnnls.2025.3636440",
-    "PDF": "https://www.repository.cam.ac.uk/bitstreams/dd68d00c-f65e-49d8-85ee-188912e29ee3/download"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": true
   },
   {
    "id": "10.1145/3746252.3761213",
