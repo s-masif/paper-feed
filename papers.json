@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:35+00:00",
+ "updated": "2026-12-04T14:56+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -349,7 +349,10 @@
   "10.1109/mlbdbi71498.2026.11808897": "2026-12-02",
   "10.1109/mlbdbi71498.2026.11808871": "2026-12-02",
   "10.1109/tmc.2026.3759009": "2026-12-03",
-  "10.1109/tmc.2026.3759429": "2026-12-03"
+  "10.1109/tmc.2026.3759429": "2026-12-03",
+  "10.1109/tfuzz.2026.3759999": "2026-12-04",
+  "10.1109/tnsm.2026.3759911": "2026-12-04",
+  "10.1109/tnsm.2026.3759730": "2026-12-04"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -464,9 +467,134 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-03",
+ "crossref_created": "2026-12-04",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.05426",
+   "title": "UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud Continuum",
+   "authors": [
+    "Vid Rebol",
+    "Dragi Kimovski"
+   ],
+   "abstract": "Federated Learning across the computing continuum faces severe challenges from device heterogeneity, data non-IIDness, and uneven global parameter training, which often lead to client drift, high orchestration overhead, and biased global updates. While existing strategies like layer freezing and dynamic dropout adapt to constrained devices, they frequently rely on computationally heavy greedy heuristics or suffer from uneven parameter training. To bridge this gap, this paper introduces UnitFL, a novel algorithm for neural network partitioning and resource-aware, in-advance task distribution. UnitFL replaces heavy greedy matching with a rolling-window unit distribution heuristic to guarantee structural training evenness while significantly reducing runtime overhead. Comprehensive evaluations across DenseNet-40 and ResNet-18 architectures under Gaussian and Uniform device capacity profiles demonstrate that UnitFL eliminates per-round computation overhead and achieves faster wall-clock execution times compared to state-of-the-art frameworks. Although trade-offs exist regarding low-power device utilization, UnitFL successfully establishes that structural training evenness and lower runtime overhead are highly achievable in heterogeneous FL environments.",
+   "published": "2026-12-03",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.05426"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.05426v1",
+    "PDF": "https://arxiv.org/pdf/2612.05426v1"
+   },
+   "added": "2026-12-04T14:56+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tfuzz.2026.3759999",
+   "title": "Explaining Federated Black-Box Models with Surrogate Fuzzy Decision Trees",
+   "authors": [
+    "Mattia Daole",
+    "Pietro Ducange",
+    "Hani Hagras",
+    "Francesco Marcelloni"
+   ],
+   "abstract": "",
+   "published": "2026-12-03",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Fuzzy Systems",
+   "dois": [
+    "10.1109/tfuzz.2026.3759999"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tfuzz.2026.3759999"
+   },
+   "added": "2026-12-04T14:56+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tnsm.2026.3759911",
+   "title": "A Federated, Scalable, and Lightweight Intrusion Detection System for Wi-Fi Edge Networks",
+   "authors": [
+    "Cherifa Hamroun",
+    "Anne Fladenmuller",
+    "Michel Pariente",
+    "Guy Pujolle"
+   ],
+   "abstract": "",
+   "published": "2026-12-03",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Network and Service Management",
+   "dois": [
+    "10.1109/tnsm.2026.3759911"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tnsm.2026.3759911"
+   },
+   "added": "2026-12-04T14:56+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tnsm.2026.3759730",
+   "title": "DCFS-FL: Dynamic Clustering and Fairness-Aware Selection for Federated Learning Radio Link Failure Detection in 5G Networks",
+   "authors": [
+    "Umar Farooq",
+    "Aris Leivadeas",
+    "Ioannis Lambadaris"
+   ],
+   "abstract": "",
+   "published": "2026-12-03",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Network and Service Management",
+   "dois": [
+    "10.1109/tnsm.2026.3759730"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tnsm.2026.3759730"
+   },
+   "added": "2026-12-04T14:56+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-78508-7",
+   "title": "One-shot Pareto-optimal federated unlearning for regulation-aligned medical AI",
+   "authors": [
+    "Shiyi Lin",
+    "Deming Zhai",
+    "Wenbo Zhao",
+    "Feilong Zhang",
+    "Yuanchao Bai",
+    "Guo Bai",
+    "Guohua Wang",
+    "Liang Lin",
+    "Xiangyang Ji",
+    "Xianming Liu"
+   ],
+   "abstract": "Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\\mathcal{O}}}}(N)$$ to $${{{\\mathcal{O}}}}(1)$$. Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves \u226595.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, resource-efficient, and regulation-aligned paradigm for privacy-compliant medical AI. This study presents a federated unlearning framework that enables healthcare institutions to remove selected training data from collaborative AI models while preserving performance and reducing communication costs.",
+   "published": "2026-12-03",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-78508-7"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-78508-7",
+    "PDF": "https://doi.org/10.1038/s41467-026-78508-7"
+   },
+   "score": 22,
+   "added": "2026-12-04T14:56+00:00",
+   "fl": true,
+   "tab": "nature",
+   "graph": false
+  },
   {
    "id": "arxiv:2612.04033",
    "title": "A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals",
@@ -682,6 +810,83 @@
    "graph": false
   },
   {
+   "id": "arxiv:2612.04688",
+   "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+   "authors": [
+    "Sungmin Kang",
+    "Seok-Ju Hahn",
+    "Zhengzhong Tu",
+    "Kibaek Kim"
+   ],
+   "abstract": "LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and run algorithms inside a shared framework for consistent evaluation and maintenance. Implementing a paper inside such a framework requires reusing the base components that the framework shares across algorithms and placing each algorithm-specific behavior at the extension point where it belongs, without changing the core code of the framework. We propose Paper2Frame, which implements an algorithm on top of a framework by determining where each element of the algorithm belongs before writing code, using a map of extension points and reusable components that it builds from the framework source. To evaluate such implementations, we propose FrameJudge, which writes grading criteria from the paper and the framework separately and grades run success, algorithm accuracy, and framework faithfulness as three separate measures. We implement and evaluate 12 papers on three frameworks in federated learning (FL), whose algorithms have a complex structure that spans clients, a server, and communication rounds. Using three models, 94--100% of Paper2Frame implementations run successfully, with algorithm scores of 0.92--0.99 and framework scores of 0.83--0.89. We compare the implementations of Paper2Frame with the official code of seven papers under the same setting, and they reach a final accuracy within 3.1% of the reference code, which indicates that Paper2Frame implements the algorithms of the papers accurately.",
+   "published": "2026-12-02",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.04688"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.04688v1",
+    "PDF": "https://arxiv.org/pdf/2612.04688v1"
+   },
+   "added": "2026-12-04T14:56+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s44387-026-00176-1",
+   "title": "Spectral audit of in-context operator networks",
+   "authors": [
+    "Zhiwei Gao",
+    "Liu Yang",
+    "George Em Karniadakis"
+   ],
+   "abstract": "Existing evaluations of neural operators and in-context operator learning rely mainly on prediction error, but accurate predictions do not necessarily imply a correct local operator response. A model may match solution values while responding incorrectly to small input perturbations. We introduce a Jacobian-based spectral audit for in-context operator learning. For a fixed context, we differentiate the network output with respect to the query function and treat the resulting Jacobian as the local tangent map learned by the model. We then project this Jacobian onto a Fourier basis to examine modal response, phase structure, and cross-mode coupling. The audit complements prediction error by comparing the local responses of the learned and reference PDE operators. Across the three benchmarks, it captures phase transport in advection, viscosity-dependent damping and base-state-dependent cross-mode response in Burgers, and local reaction\u2013diffusion behavior in Allen\u2013Cahn. It also reveals high-frequency degradation and phase errors that are not fully described by prediction error alone. A controlled Burgers experiment with mismatched demonstration and query operators during training further shows how inconsistent training prompts can distort the learned tangent response under clean evaluation. These results show that prediction accuracy and local operator fidelity provide different information about model behavior.",
+   "published": "2026-12-02",
+   "venue": "npj Artificial Intelligence",
+   "dois": [
+    "10.1038/s44387-026-00176-1"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s44387-026-00176-1",
+    "PDF": "https://www.nature.com/articles/s44387-026-00176-1_reference.pdf"
+   },
+   "score": 10,
+   "added": "2026-12-04T14:56+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s42256-026-01340-7",
+   "title": "Interpretable attribution of decision-relevant uncertainty in AI",
+   "authors": [
+    "Ram\u00f3n Nartallo-Kaluarachchi",
+    "Shashanka Ubaru",
+    "Ma\u0142gorzata J. Zimo\u0144",
+    "Dongsung Huh",
+    "Robert Sawko",
+    "Lior Horesh",
+    "Yoshua Bengio"
+   ],
+   "abstract": "Decision-making pipelines rely on learned models: generative models propose molecules to maximize a learned score, design loops select experiments from fitted surrogates, and language models are tuned against learned rewards. Trained on finite data, these models pass their uncertainty to the decisions. Existing methods quantify how uncertain a decision is. Here we ask which components of that uncertainty the decision depends on. We fit a polynomial surrogate to a small ensemble of trained models and decompose the decision\u2019s uncertainty into components from its coefficients. The model\u2019s variance spectrum describes how its uncertainty is distributed. The decision\u2019s value-of-information spectrum quantifies how much resolving each component would stabilize its value. Across chemistry, experimental design and language-model alignment, these spectra range from aligned to opposed. In reinforcement learning from human feedback, for example, 93% of the reward-model variance lies in a uniform shift of all candidate rewards, which the selection policy provably ignores, so resolving it leaves the decision unchanged. Sparse expansions make the decomposition reliable from tens of models. A training-noise diagnostic certifies when it applies, and the core guarantees are machine-checked in Lean 4. In Buchwald\u2013Hartwig amination, Bayesian optimization on measured yields and reinforcement learning from human feedback, the method identifies the components worth resolving, which range from the model\u2019s largest uncertainty source to among its smallest.",
+   "published": "2026-12-02",
+   "venue": "Nature Machine Intelligence",
+   "dois": [
+    "10.1038/s42256-026-01340-7"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s42256-026-01340-7",
+    "PDF": "https://www.nature.com/articles/s42256-026-01340-7.pdf"
+   },
+   "score": 14,
+   "added": "2026-12-04T14:56+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
    "id": "10.1109/tmc.2026.3759285",
    "title": "One's Trash is Another's Treasure: Harnessing Locally Discarded Information in Heterogeneous Federated Learning",
    "authors": [
@@ -885,7 +1090,10 @@
    "authors": [
     "Fuyi Wang",
     "Jiahuai Mao",
-    "Wei Song"
+    "Yuxin Cao",
+    "Wei Song",
+    "Chao Chen",
+    "Kok-Leong Ong"
    ],
    "abstract": "Distributed differential privacy (DP) with secure aggregation is the de facto approach for privacy-preserving federated learning (FL). Existing systems trust servers to add DP noise correctly and clients to submit valid inputs, exposing privacy and utility to malicious behavior. We present ViSA, a three-server protocol that makes distributed DP verifiable against one malicious server colluding with any number of clients. First, replicated secret sharing verifies Skellam noise generated from replicated PRF keys for free. The resulting $3\\times$ noise-variance overhead is provably optimal for any communication-free noise generation verified by replication. At central-DP utility, ViSA still provides about $1.8\\varepsilon$ against a malicious server for a single release and up to $2.5\\varepsilon$ in our FL experiments. Second, clients prove input validity with a distributed fully linear probabilistically checkable proof (FLPCP) whose verification is linear in the shares. Clients send one message, and servers run a constant number of rounds. We prove simulation-based security with abort, statistical soundness, and R\u00e9nyi-DP guarantees. ViSA aggregates 100 clients' 16,384-dimensional vectors in 0.97 s on a LAN. Compared with the same validation in an optimised maliciously secure MPC framework, it is $6\\times$ (LAN) and $20\\times$ (WAN) faster and uses $279\\times$ less server communication. In client-level DP FL, it matches the accuracy of a trusted central mechanism. With 20% of clients submitting boosted poisoned updates, it stays within 1.7% of clean accuracy, whereas 1% of such clients destroy training without validation. Poisoned updates within the norm bound are accepted by design and cost at most 4.3%.",
    "published": "2026-12-01",
@@ -30721,99 +30929,6 @@
    "added": "2026-11-13T20:41+00:00",
    "fl": true,
    "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-76382-x",
-   "title": "Multimodal radiopathomics model predicts postoperative metachronous liver metastasis in gastric cancer",
-   "authors": [
-    "Ping\u2019an Ding",
-    "Jiaxuan Yang",
-    "Honghai Guo",
-    "Sheng Chen",
-    "Yueping Liu",
-    "Xiao Han",
-    "Songpu Li",
-    "Jiaxiang Wu",
-    "Li Yang",
-    "Haotian Wu",
-    "Ning Meng",
-    "Xiaolong Li",
-    "Renjun Gu",
-    "Yuan Tian",
-    "Lilong Zhang",
-    "Zhenjiang Guo",
-    "Le L\u00fc",
-    "Sen Yang",
-    "Lingjiao Meng",
-    "Qun Zhao"
-   ],
-   "abstract": "In locally advanced gastric cancer, a substantial number of patients relapse with liver metastasis months after an apparently curative operation, and standard tumor staging offers little warning of who is at risk. Here, we develop the Radiopathomics-Clinical Stratification Assessment (RCSA), an interpretable model that integrates three complementary sources of information: radiomic features from preoperative computed tomography, pathomic features from routine hematoxylin and eosin tumor slides, and conventional clinical features. Trained on patients from one hospital and then tested on separate internal, external, public, and prospective trial groups (NCT02555358), RCSA consistently separates high- and low-risk patients, with area under the curves between 0.862 and 0.909. Tumors it labels low-risk carry a notably more active immune environment, indicating that these patients are the ones most likely to gain from added immunotherapy. RCSA therefore turns existing hospital data into individualized guidance for postoperative follow-up and treatment. Accurate prediction of metachronous liver metastasis (MLM) after curative surgery for locally advanced gastric cancer (LAGC) remains challenging. Here, the authors develop a multimodal model to predict MLM in LAGC patients by integrating clinical, imaging, and pathology data across multi-centre cohorts, also revealing patients who could be more responsive to adjuvant immunotherapy.",
-   "published": "2026-09-04",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-76382-x"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-76382-x",
-    "PDF": "https://www.nature.com/articles/s41467-026-76382-x_reference.pdf"
-   },
-   "score": 7,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77533-w",
-   "title": "Automated kinetic-scheme-free sorting of single-molecule fluorescence events using a deep learning based hidden-state method",
-   "authors": [
-    "Shuqi Zhou",
-    "Wenqi Zeng",
-    "Yuan Yao",
-    "Chunlai Chen"
-   ],
-   "abstract": "Single-molecule fluorescence techniques have revolutionized our ability to probe biomolecular dynamics by resolving molecular heterogeneity and transient states inaccessible to ensemble measurements. However, conventional analysis pipelines remain constrained by several factors that compromise both reproducibility and the detection of rare but biologically significant events. To overcome these challenges, we developed DASH, an automated framework that integrates bidirectional long short-term memory networks, conditional random fields, and hidden Markov models for unbiased analysis of single-molecule fluorescence trajectories. This unified platform performs three critical functions: (1) automated trajectory classification, (2) conformational state assignment, and (3) kinetic-scheme-free event sorting, all without requiring user-defined kinetic models. We demonstrate DASH\u2019s broad applicability across diverse protein and nucleic acid systems. By eliminating manual intervention and any predefined kinetic schemes in the event-sorting stage, DASH provides a standardized, generalizable platform for extracting comprehensive mechanistic insights from single-molecule kinetics, particularly for systems exhibiting complex dynamic heterogeneity. Single-molecule fluorescence reveals hidden biomolecular dynamics, but analysis relies on manual curation and user-defined kinetic models. Here, authors present DASH, an automated framework that sorts events without predefined kinetic schemes, enabling unbiased discovery of molecular complexity.",
-   "published": "2026-09-04",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77533-w"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77533-w",
-    "PDF": "https://www.nature.com/articles/s41467-026-77533-w_reference.pdf"
-   },
-   "score": 7,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77523-y",
-   "title": "Ultrahigh-sensitivity adaptive solar-blind organic neuromorphic sensors for robust corona discharge monitoring",
-   "authors": [
-    "Yang Liu",
-    "Yulin Sha",
-    "Xiaonan Ma",
-    "Hongkun Tian",
-    "Deyang Ji",
-    "Wenping Hu"
-   ],
-   "abstract": "Abstract Low\u2011cost and high\u2011efficiency corona-discharge detection is essential for safe high\u2011voltage transmission operation, yet state\u2011of\u2011the\u2011art solar\u2011blind ultraviolet (SBUV) photodetectors for corona monitoring suffer from insufficient sensitivity, poor stability and weak anti\u2011interference capability. Herein, we demonstrate a high-sensitivity adaptive organic neuromorphic SBUV sensor via low\u2011cost solution\u2011shearing. The device achieves ultraweak detection down to 60 nW cm \u22122 , with key figures\u2011of\u2011merit (photosensitivity: 1.1\u00d710 7 , photoresponsivity: 4.6\u00d710 7 A W\u207b 1 , specific detectivity: 2.9\u00d710 18 Jones and external quantum efficiency: 2.2\u00d710 8 %), all outperforming state-of-the-art SBUV detectors. The sensor exhibits strong SBUV spectral selectivity, featuring a 25 ms photoresponse and favorable stability after one\u2011year storage. Enabled by integrated sensing\u2011storage\u2011calculation neuromorphic mechanism, it enables reliable scotopic/photopic adaptive detection and rapid patterning within 2 s at 100% analog recognition accuracy. Practical corona\u2011discharge simulations confirm its high anti\u2011interference performance, precise classification and reliable early\u2011warning capability. This work provides a feasible proof\u2011of\u2011concept for adaptive organic neuromorphic SBUV sensors toward intelligent corona\u2011discharge monitoring in smart power systems.",
-   "published": "2026-09-04",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77523-y"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77523-y",
-    "PDF": "https://www.nature.com/articles/s41467-026-77523-y_reference.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
    "graph": false
   },
   {
@@ -62147,231 +62262,6 @@
    ],
    "links": {
     "Publisher": "https://doi.org/10.1109/tmc.2025.3640183"
-   },
-   "added": "2026-11-16T19:41+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "arxiv:2511.22321",
-   "title": "RELiQ: Scalable Entanglement Routing via Reinforcement Learning in Quantum Networks",
-   "authors": [
-    "Tobias Meuser",
-    "Jannis Weil",
-    "Aninda Lahiri",
-    "Marius Paraschiv"
-   ],
-   "abstract": "Quantum networks are becoming increasingly important because of advancements in quantum computing and quantum sensing, such as recent developments in distributed quantum computing and federated quantum machine learning. Routing entanglement in quantum networks poses several fundamental as well as technical challenges, including the high dynamicity of quantum network links and the probabilistic nature of quantum operations. Consequently, designing hand-crafted heuristics is difficult and often leads to suboptimal performance, especially if global network topology information is unavailable. In this paper, we propose RELiQ, a reinforcement learning-based approach to entanglement routing that only relies on local information and iterative message exchange. Utilizing a graph neural network, RELiQ learns graph representations and avoids overfitting to specific network topologies - a prevalent issue for learning-based approaches. Our approach, trained on random graphs, consistently outperforms existing local information heuristics and learning-based approaches when applied to random and real-world topologies. When compared to global information heuristics, our method achieves similar or superior performance because of its rapid response to topology changes.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Communications",
-   "dois": [
-    "10.1109/tcomm.2025.3640083",
-    "10.48550/arxiv.2511.22321"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2511.22321v1",
-    "PDF": "https://arxiv.org/pdf/2511.22321v1",
-    "Publisher": "https://doi.org/10.1109/tcomm.2025.3640083"
-   },
-   "note": "Published in IEEE Transactions on Communications, vol. 74, pp. 1860-1875, 2026",
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": true,
-   "date_q": 3
-  },
-  {
-   "id": "10.1109/tste.2025.3639633",
-   "title": "A Novel Federated Learning Framework With Adaptive Parameter Updater for Wind Power Forecasting",
-   "authors": [
-    "Wang Han",
-    "Zhang Ziyun",
-    "Yan Jie",
-    "Ning Zhang",
-    "Zhang Jiawei",
-    "Liu Yongqian"
-   ],
-   "abstract": "Current research indicates that the integrated power forecasting for multiple wind farms can effectively improve prediction accuracy, but this approach requires data open sharing and strict temporal synchronization, posing challenges for practical applications. Federated learning serves as a promising solution to these issues. However, in traditional federated learning, the client directly replaces local model parameters with the global model parameters obtained from the server, exhibits limitations in handling Non-Independent and Identically Distributed (non-IID) data and demonstrates poor local adaptability for participating wind farms, and is susceptible to interference from external anomalous data. Meta-learning enables personalization through fine-tuning, but it faces difficulties in selecting which parameters to fine-tune, and decouples pre-training from fine-tuning, potentially resulting in useful information loss. To overcome the above challenges, this paper proposes a wind power forecasting method with Adaptive Parameter Updater, by integrating and enhancing the federated learning framework and fine-tuning strategies of meta-learning. On the one hand, for each participating wind farm, the proposed method leverages local data to perform personalized fine-tuning of the returned global model. On the other hand, it enables simultaneous pre-training of the global model and fine-tuning of local model parameters, thereby resolving convergence difficulties caused by non-IID data distribution across wind farms and preventing information loss. This method achieves high-precision wind power forecasting while preserving data privacy, particularly benefiting data-scarce wind farms. The proposed method is applicable to any temporal scale and forecasting model in theory. This paper takes day-ahead forecasting as an example and constructs wind power forecasting models using CNN, GRU, and BERT, respectively. Two datasets from seven wind farms in Southern China and GEFCom2012 are used to validate the effectiveness and robustness of the proposed method. The results show that the proposed method achieves an average error reduction of 2.12 percentage points under data-rich scenarios, while attaining an average decrease of 4.18 percentage points under data-scarce conditions when RMSE is used as the evaluation index.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Sustainable Energy",
-   "dois": [
-    "10.1109/tste.2025.3639633"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tste.2025.3639633"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tpami.2025.3639635",
-   "title": "FedFask: Fast Sketching Distributed PCA for Large-Scale Federated Data",
-   "authors": [
-    "Xingcai Zhou",
-    "Guang Yang",
-    "Haotian Zheng",
-    "Linglong Kong",
-    "Jinde Cao"
-   ],
-   "abstract": "We study distributed principal component analysis (PCA) for large-scale federated data when the sample size $n$n and dimension $d$d are both ultra-large. This type of data is currently very common, but faces numerous challenges in PCA learning, such as communication overhead and computational complexity. We develop a new algorithm ${\\mathsf {FedFask}}$FedFask (Fast Sketching for Federated learning) with lower communication cost $O(dr)$O(dr) and lower computational complexity $O(d(np/m+p^{2}+r^{2}))$O(d(np/m+p2+r2)), where $m$m is the number of workers, $r$r is the rank of matrix, $p$p is the dimension of sketched column space, and $r\\leq p\\ll d$r\u2264p\u226ad. In ${\\mathsf {FedFask}}$FedFask, we adopt and develop technologies such as fast sketching, alignments with orthogonal Procrustes Fixing, and matrix Stiefel manifold via Kolmogorov-Nagumo-type average. Thus, ${\\mathsf {FedFask}}$FedFask has a higher accuracy, lower stochastic variation, and best representation of multiple randomly projected eigenspaces, and avoids the orthogonal ambiguity of eigenspaces. We show that ${\\mathsf {FedFask}}$FedFask achieves the same rate of learning $O\\left(\\frac{\\kappa _{r}r}{\\lambda _{r}}\\sqrt{\\frac{r^{*}}{n}}\\right)$O\u03barr\u03bbrr*n as the centralized PCA uses all data, and tolerates more workers to parallel acceleration computation. We conduct extensive experiments to demonstrate the effectiveness of ${\\mathsf {FedFask}}$FedFask.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-   "dois": [
-    "10.1109/tpami.2025.3639635"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tpami.2025.3639635"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tbdata.2025.3639992",
-   "title": "A High-Throughput Method for Fabric in Scenarios With Multiple Aborted Transactions",
-   "authors": [
-    "Yan Wang",
-    "Shushu Ren",
-    "Dayu Jia",
-    "Aiping Tan",
-    "Ziyi Gao"
-   ],
-   "abstract": "Hyperledger Fabric is one of the most popular federation chains and is widely used in many fields, such as healthcare, government, and education. However, in practical application scenarios, Fabric faces the challenge of handling a large number of aborted transactions. These transaction failures are primarily caused by read-write conflicts resulting from read-write locks during the execution and validation phases, as well as transaction ordering dependencies in the ordering phase. The frequent occurrence of aborted transactions significantly reduces system throughput, as each failed transaction not only wastes computational resources and network bandwidth but also requires reprocessing. Therefore, this paper proposes a solution called Fabric*, which includes a transaction reordering mechanism, a cache queue mechanism, and a lock-free mechanism. The former two mechanisms are used to abort conflicting transactions early in the ordering phase and to avoid aborting conflicting transactions again. The latter mechanism is used to abort transactions that read obsolete data during the simulation phase. Fabric* reduces abort transactions and increases the throughput of successful transactions in the system. Experimental results show that Fabric* improves throughput by up to about 23.9% and 7.4% over the original Fabric and Fabric++.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Big Data",
-   "dois": [
-    "10.1109/tbdata.2025.3639992"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tbdata.2025.3639992"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tifs.2025.3639985",
-   "title": "G 2 uardFL: Safeguarding Federated Learning Against Backdoor Attacks via Attributed Client Graph Clustering",
-   "authors": [
-    "Hao Yu",
-    "Chuan Ma",
-    "Meng Liu",
-    "Tianyu Du",
-    "Ming Ding",
-    "Tao Xiang",
-    "Shouling Ji",
-    "Xinwang Liu"
-   ],
-   "abstract": "Federated Learning (FL) offers collaborative model training across multiple decentralized devices without the need to share data directly, enhancing privacy and data security. However, FL systems are susceptible to backdoor attacks, where malicious clients inject poisoned weights during training. Existing defenses, primarily based on anomaly detection, are prone to erroneous rejections of normal weights while accepting poisoned ones, largely due to shortcomings in quantifying similarities among client models. Furthermore, other defenses demonstrate effectiveness only when dealing with a limited number of malicious clients, typically fewer than 10%. To alleviate these vulnerabilities, we present G2uardFL, a protective framework that translates the detection of malicious clients into an attributed graph clustering problem, thus safeguarding FL systems. Specifically, this framework employs a client graph clustering approach to identify malicious clients and integrates an adaptive mechanism to amplify the discrepancy between the aggregated model and the poisoned ones, effectively eliminating embedded backdoors. Through empirical evaluation, comparing G2uardFL with cutting-edge defenses, such as FLAME (USENIX Security 2022) [37] and DeepSight (NDSS 2022) [43], against various backdoor attacks, including 3DFed (SP 2023) [26], our results demonstrate its significant effectiveness in mitigating backdoor attacks while having a negligible impact on the aggregated model\u2019s performance on benign samples (i.e., the primary task performance). For instance, in an FL system with 25% malicious clients, G2uardFL reduces the attack success rate to 10.61%, while maintaining a primary task performance of 80.98% on the CIFAR-10 dataset. This surpasses the performance of the best-performing baseline, which merely achieves the attack success rate of 19.54%.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Information Forensics and Security",
-   "dois": [
-    "10.1109/tifs.2025.3639985"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tifs.2025.3639985",
-    "PDF": "https://arxiv.org/pdf/2306.04984"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/ton.2025.3635484",
-   "title": "Resource-Constrained Decentralized Federated Learning via Personalized Event-Triggering",
-   "authors": [
-    "Shahryar Zehtabi",
-    "Seyyedali Hosseinalipour",
-    "Christopher G. Brinton"
-   ],
-   "abstract": "Federated learning (FL) is a popular technique for distributing machine learning (ML) across a set of edge devices. In this paper, we study fully decentralized FL, where in addition to devices conducting training locally, they carry out model aggregations via cooperative consensus formation over device-to-device (D2D) networks. We introduce asynchronous, event-triggered communications among the devices to handle settings where access to a central server is not feasible. To account for the inherent resource heterogeneity and statistical diversity challenges in FL, we define personalized communication triggering conditions at each device that weigh the change in local model parameters against the available local network resources. We theoretically recover the$\\mathcal {O}{(\\ln {k} / \\sqrt {k})}$convergence rate to the globally optimal model of decentralized gradient descent (DGD) methods in the setup of our methodology. We provide our convergence guarantees for the last iterates of models, under relaxed graph connectivity and data heterogeneity assumptions compared with the existing literature. To do so, we demonstrate a$B$-connected information flow guarantee in the presence of sporadic communications over the time-varying D2D graph. Our subsequent numerical evaluations demonstrate that our methodology obtains substantial improvements in convergence speed and/or communication savings compared to existing decentralized FL baselines.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Networking",
-   "dois": [
-    "10.1109/ton.2025.3635484"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ton.2025.3635484",
-    "PDF": "https://arxiv.org/pdf/2211.12640"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tmc.2025.3639671",
-   "title": "Seizing Critical Learning Period in UAV-Assisted Hierarchical Personalized Federated Learning",
-   "authors": [
-    "Yanlu Li",
-    "Yiming Liu",
-    "Yuzhen Huang",
-    "Zhi Zhang"
-   ],
-   "abstract": "Federated learning (FL) is suitable for unmanned aerial vehicles (UAVs) and ground devices to exchange model parameters periodically and learn a shared model without transmitting raw data. However, the existing UAV-assisted FL systems consider all learning phases to be equally important, which is inconsistent with the critical learning period (CLP) that exists in the FL training process, leading to significant overheads and inefficient resource utilization. Besides, data heterogeneity and insufficiency among devices also affect the performance of the trained models. To address the above issues, in this paper, we propose a CLP-aware FL framework that identifies unequally important learning stages and implements corresponding FL training strategies. Given the significant differences between global and local model parameter distributions in the early training epochs, we introduce a Federated Kullback-Leibler divergence (KLD) Norm (FKN) metric that measures the KLD between these distributions for efficient CLP detection. To capture the data drift caused by environmental shift in UAV swarms, we also develop a computationally efficient Federated Drift Norm (FDN) metric to enable online detection of CLP. We formulate an optimization problem for CLP-based participating device selection, UAV visit frequencies to different devices, and model aggregation period, then adopt a deep reinforcement learning (DRL)-based algorithm to solve it. Simulation results show that our strategy reduces energy consumption while maintaining model accuracy compared to baselines, i.e., CriticalFL, pFedBayes, and FedExp.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Mobile Computing",
-   "dois": [
-    "10.1109/tmc.2025.3639671"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmc.2025.3639671"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/ton.2025.3637043",
-   "title": "FOVA: Offline Federated Reinforcement Learning With Mixed-Quality Data",
-   "authors": [
-    "Nan Qiao",
-    "Sheng Yue",
-    "Ju Ren",
-    "Yaoxue Zhang"
-   ],
-   "abstract": "Offline Federated Reinforcement Learning (FRL), a marriage of federated learning and offline reinforcement learning, has attracted increasing interest recently. Albeit with some advancement, we find that the performance of most existing offline FRL methods drops dramatically when provided with mixed-quality data, that is, the logging behaviors (offline data) are collected by policies with varying qualities across clients. To overcome this limitation, this paper introduces a new vote-based offline FRL framework, named FOVA. It exploits avote mechanismto identify high-return actions during local policy evaluation, alleviating the negative effect of low-quality behaviors from diverse local learning policies. Besides, building on advantage-weighted regression (AWR), we construct consistent local and global training objectives, significantly enhancing the efficiency and stability of FOVA. Further, we conduct an extensive theoretical analysis and rigorously show that the policy learned by FOVA enjoys strict policy improvement over the behavioral policy. Extensive experiments corroborate the significant performance gains of our proposed algorithm over existing baselines on widely used benchmarks.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Networking",
-   "dois": [
-    "10.1109/ton.2025.3637043"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ton.2025.3637043",
-    "PDF": "https://arxiv.org/pdf/2512.02350"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tifs.2025.3639885",
-   "title": "Catch Me If You Can: Retain High Stealthiness and Durability of Backdoor Attack in Federated Learning",
-   "authors": [
-    "Yilong Yang",
-    "Xinjing Liu",
-    "Zefeng Wu",
-    "Zhuoran Ma",
-    "Yong Zeng",
-    "Xianjia Meng",
-    "Zhuo Ma"
-   ],
-   "abstract": "Federated Learning (FL) is vulnerable to backdoor attacks by design since it cannot inspect clients\u2019 local data to protect their privacy. This privacy-preserving feature creates an opportunity for malicious clients to introduce backdoors. However, existing backdoor attacks face two main limitations. First, brute amplification (i.e., uniformly scaling up malicious parameters) can be easily detected, hence compromising attack stealthiness. Second, evasion strategies employed to prevent their backdoors from being overwritten by benign updates are frequently ineffective, reducing the overall attack stability upon model deployment. To address these limitations, we propose an adaptive proactive boosting strategy to enhance both the stealthiness and durability of backdoor attacks in FL. As a concrete example,ReBAintroduces a durable importance metric based on stability degrees of parameters as an update mask for malicious attackers, assigning higher weights to backdoor-related parameters during the update process. To ensure stealthiness,ReBAformulates an optimization problem regarding amplification factor by minimizing the distance between malicious and clean updates, thereby correcting malicious updates within a benign distance space. Extensive evaluations on 3 datasets and across 14 defenses demonstrate the efficacy ofReBA, outperforming over 12 baseline backdoor attacks. Our code is available at https://anonymous.4open.science/r/ReBA-D82F.",
-   "published": "2025-12-03",
-   "venue": "IEEE Transactions on Information Forensics and Security",
-   "dois": [
-    "10.1109/tifs.2025.3639885"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tifs.2025.3639885"
    },
    "added": "2026-11-16T19:41+00:00",
    "fl": true,
