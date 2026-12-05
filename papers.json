@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:56+00:00",
+ "updated": "2026-12-05T01:00+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -352,7 +352,13 @@
   "10.1109/tmc.2026.3759429": "2026-12-03",
   "10.1109/tfuzz.2026.3759999": "2026-12-04",
   "10.1109/tnsm.2026.3759911": "2026-12-04",
-  "10.1109/tnsm.2026.3759730": "2026-12-04"
+  "10.1109/tnsm.2026.3759730": "2026-12-04",
+  "10.1109/tsg.2026.3760482": "2026-12-05",
+  "10.1109/tmc.2026.3760468": "2026-12-05",
+  "10.1109/twc.2026.3760388": "2026-12-05",
+  "10.1109/tce.2026.3760347": "2026-12-05",
+  "10.1109/tnsm.2026.3760510": "2026-12-05",
+  "10.1109/tnnls.2026.3753787": "2026-12-05"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -467,9 +473,168 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-04",
+ "crossref_created": "2026-12-05",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1109/tsg.2026.3760482",
+   "title": "Transformer-Based Resilient Federated Learning with Committee Consensus for False Data Injection Attacks Detection in Smart Grids",
+   "authors": [
+    "Mostafa Shabanian-Poodeh",
+    "Miadreza Shafie-khah",
+    "Reza Kia",
+    "Yahya Kabiri-Renani",
+    "Rahmat-Allah Hooshmand",
+    "Mahmud Fotuhi-Firuzabad",
+    "Mohammad Shahidehpour"
+   ],
+   "abstract": "",
+   "published": "2026-12-04",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Smart Grid",
+   "dois": [
+    "10.1109/tsg.2026.3760482"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tsg.2026.3760482"
+   },
+   "added": "2026-12-05T01:00+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3760468",
+   "title": "Personalized Privacy-Aware Cross-Domain Complex Query Answering for Mobile Users Based on Federated Graph Learning",
+   "authors": [
+    "Yin Xu",
+    "Jingyao Jiao",
+    "Mingjun Xiao",
+    "Hao Wang",
+    "Xiaoqun Yuan"
+   ],
+   "abstract": "",
+   "published": "2026-12-04",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3760468"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3760468"
+   },
+   "added": "2026-12-05T01:00+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": true
+  },
+  {
+   "id": "10.1109/twc.2026.3760388",
+   "title": "Probabilistic Federated Learning for Context-Aware Beam Prediction",
+   "authors": [
+    "Dante Shintaro Cometti",
+    "Santiago Mazuelas",
+    "Nicola Blefari Melazzi",
+    "Stefania Bartoletti"
+   ],
+   "abstract": "",
+   "published": "2026-12-04",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Wireless Communications",
+   "dois": [
+    "10.1109/twc.2026.3760388"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/twc.2026.3760388"
+   },
+   "added": "2026-12-05T01:00+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tce.2026.3760347",
+   "title": "Sex-Conditioned Prototype Geometry for Privacy-Preserving Federated Multimodal Learning of Consumer Breath Sensors, Pulmonary Microbiota, and Multi-Omics",
+   "authors": [
+    "Jun-Ling Wang",
+    "Mei Yang",
+    "Chun-Ju Yang",
+    "Xiu-Ping Li",
+    "Ruo-Shui Kong",
+    "Jian-Peng Hu",
+    "Cheng-Yun Zhang",
+    "Lin-Wei Tian",
+    "Yong Sun",
+    "Hong-Na Li",
+    "Na Qiao",
+    "Xue-Qiong Xun",
+    "Yu-Mei Jin",
+    "Chao Zhang",
+    "Hong-Wei Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-04",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Consumer Electronics",
+   "dois": [
+    "10.1109/tce.2026.3760347"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tce.2026.3760347"
+   },
+   "added": "2026-12-05T01:00+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tnsm.2026.3760510",
+   "title": "PGCSA-FL: Efficient and Robust Federated Learning via Private Gradient Compression and Subspace-Based Aggregation",
+   "authors": [
+    "Qingqing Xie",
+    "Jiayi Zhang",
+    "Yifeng Zhao",
+    "Xia Feng"
+   ],
+   "abstract": "",
+   "published": "2026-12-04",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Network and Service Management",
+   "dois": [
+    "10.1109/tnsm.2026.3760510"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tnsm.2026.3760510"
+   },
+   "added": "2026-12-05T01:00+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tnnls.2026.3753787",
+   "title": "pFedAux: Personalizing Subgraph Federated Learning With Privacy-Preserving Projections",
+   "authors": [
+    "Wei Zhuo",
+    "Zhaohuan Zhan",
+    "Han Yu",
+    "Shuaixian Wang"
+   ],
+   "abstract": "",
+   "published": "2026-12-04",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+   "dois": [
+    "10.1109/tnnls.2026.3753787"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tnnls.2026.3753787"
+   },
+   "added": "2026-12-05T01:00+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": true
+  },
   {
    "id": "arxiv:2612.05426",
    "title": "UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud Continuum",
@@ -30774,87 +30939,6 @@
    "tab": "preprint",
    "graph": true,
    "date_q": 3
-  },
-  {
-   "id": "10.1038/s41467-026-76391-w",
-   "title": "Thermal conductivity predictions with foundation atomistic models",
-   "authors": [
-    "Bal\u00e1zs P\u00f3ta",
-    "Paramvir Ahlawat",
-    "G\u00e1bor C\u015banyi",
-    "Michele Simoncelli"
-   ],
-   "abstract": "Advances in machine learning have led to the development of foundation models for atomistic materials chemistry, enabling quantum-accurate descriptions of interatomic forces across chemically diverse compounds at reduced computational cost. Hitherto, the accuracy and utility of these models have been assessed relying on descriptors based on formation energies or idealized harmonic atomic vibrations. Yet, the rigorous and physically interpretable quantification of their capability to describe both realistic anharmonic atomic dynamics and technologically relevant observables remains a pressing problem. Here, we address this problem, leveraging the Wigner formulation of heat transport and the Gr\u00fcneisen approach to thermal expansion to connect the atomic-physics awareness of foundation models to their utility in predicting experimentally observable thermomechanical properties, presenting standards and fine-tuning protocols needed to achieve first-principles accuracy. We apply our framework to a database of 103 solids with diverse compositions and structures, demonstrating that it overcomes the major bottlenecks of current methods for designing heat-management materials - high cost, limited transferability, or lack of physics awareness - and has the potential to discover materials for technologies ranging from thermal insulation to neuromorphic computing.",
-   "published": "2026-09-05",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-76391-w"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-76391-w",
-    "PDF": "https://www.nature.com/articles/s41467-026-76391-w_reference.pdf"
-   },
-   "score": 7,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77413-3",
-   "title": "Unconditional and exponentially large violation of classicality",
-   "authors": [
-    "Marcello Benedetti",
-    "Gabriel Marin-Sanchez",
-    "Jordi R. Weggemans",
-    "Matthias Rosenkranz",
-    "Harry Buhrman"
-   ],
-   "abstract": "Testing the predictions of quantum mechanics has been one of the main experimental endeavors for decades. Recent advancements in technology have led to a number of demonstrations that test non-classicality via specific computational tasks. Limitations of these experiments include dependence on complexity theory assumptions, susceptibility to hardware noise, and inefficient verification, raising questions about their scalability. We propose to test non-classicality using a game based on complement sampling, an efficiently verifiable problem that achieves the largest possible separation between quantum and classical computation when both input and output represent samples from probability distributions. When restricting the input to instances inspired by the Bernstein-Vazirani problem, our game admits an exponentially large violation of classicality unconditionally, i.e., without relying on computational hardness assumptions. We demonstrate the game on Quantinuum System Model H2 trapped-ion quantum computers, with experiments consisting of thousands of different circuits on up to 55 qubits. The observed scores can be explained by a systematic adoption of a quantum strategy, further corroborating the quantum nature of the hardware in an efficient and scalable way.",
-   "published": "2026-09-05",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77413-3"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77413-3",
-    "PDF": "https://www.nature.com/articles/s41467-026-77413-3_reference.pdf"
-   },
-   "score": 6,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77406-2",
-   "title": "Metabolic engineering and deep learning-driven protein engineering for N-Acetylneuraminic acid biosynthesis in Escherichia coli",
-   "authors": [
-    "Nan-Kai Wang",
-    "Song Yue",
-    "Jin\u2010Ping Chen",
-    "Chang Su",
-    "Zhen\u2010Ming Lu",
-    "Jin\u2010Song Gong",
-    "Wei E. Huang",
-    "Zhenghong Xu",
-    "Jin\u2010Song Shi"
-   ],
-   "abstract": "N-Acetylneuraminic acid (NeuAc) is a sialic acid valued in pharmaceuticals and infant nutrition, and microbial synthesis offers a scalable route once the pathway\u2019s catalytic bottlenecks are relieved. We combine deep learning with metabolic engineering to build a high-titer NeuAc-producing E.coli strain. Modular pathway engineering reaches 1.25 g L\u22121 and pinpoints N-acetylglucosamine 2-epimerase (AGE) as the rate-limiting step. We develop DLCatalysis, a deep learning framework that predicts kcat Km\u22121 directly from protein sequence and substrate, and use it to mine AGEBf that lifts the titer to 6.84 g L\u22121. DLCatalysis-guided redesign of AGEBf and NeuBNm raises NeuAc to 9.27 g L\u207b\u00b9, and identifying and deleting exuT, a previously unannotated NeuAc transporter, blocks product reuptake. In 5-L fed-batch fermentation the optimized strain produces 85.5 g L\u22121, showing that AI-guided enzyme discovery can resolve the bottlenecks that have limited microbial NeuAc production. N-Acetylneuraminic acid (NeuAc) is a valuable pharmaceutical. Here the authors develop DLCatalysis, a deep learning framework that predicts kinetics from protein sequence and substrate, and use DLCatalysis to mine enzymes for NeuAc production in E. coli.",
-   "published": "2026-09-05",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77406-2"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77406-2",
-    "PDF": "https://www.nature.com/articles/s41467-026-77406-2_reference.pdf"
-   },
-   "score": 7,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
   },
   {
    "id": "arxiv:2609.04832",
@@ -62167,103 +62251,6 @@
     "PDF": "https://arxiv.org/pdf/2207.08147"
    },
    "added": "2026-11-29T15:38+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tbdata.2025.3639977",
-   "title": "TrustChain: A Blockchain Framework for Auditing and Verifying Aggregators in Decentralized Federated Learning",
-   "authors": [
-    "Ehsan Hallaji",
-    "Roozbeh Razavi\u2010Far",
-    "Mehrdad Saif"
-   ],
-   "abstract": "The serverless nature of Decentralized Federated Learning (DFL) requires allocating the aggregation role to specific participants in each federated round. Current DFL architectures ensure the trustworthiness of the aggregator node upon selection. However, most of these studies overlook the possibility that the aggregating node may turn rogue and act maliciously after being nominated. To address this problem, this paper proposes a DFL structure, calledTrustChain, that scores the aggregators before selection based on their past behavior and additionally audits them after the aggregation. To do this, the statistical independence between the client updates and the aggregated model is continuously monitored using the Hilbert-Schmidt Independence Criterion (HSIC). The proposed method relies on several principles, including blockchain, anomaly detection, and concept drift analysis. The designed structure is evaluated on several federated datasets and attack scenarios with different numbers of Byzantine nodes.",
-   "published": "2025-12-04",
-   "venue": "IEEE Transactions on Big Data",
-   "dois": [
-    "10.1109/tbdata.2025.3639977"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tbdata.2025.3639977",
-    "PDF": "https://arxiv.org/pdf/2502.16406"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tccn.2025.3640114",
-   "title": "Pre-Training and Personalized Fine-Tuning via Over-the-Air Federated Meta-Learning: Convergence-Generalization Trade-Offs",
-   "authors": [
-    "Haifeng Wen",
-    "Hong Xing",
-    "Osvaldo Simeone"
-   ],
-   "abstract": "For modern artificial intelligence (AI) applications such as large language models (LLMs), the training paradigm has recently shifted to pre-training followed by fine-tuning. Furthermore, owing to dwindling open repositories of data and thanks to efforts to democratize access to AI models, pre-training is expected to increasingly migrate from the current centralized deployments to federated learning (FL) implementations. Meta-learning provides a general framework in which pre-training and fine-tuning can be formalized. Meta-learning-based personalized FL (meta-pFL) moves beyond basic personalization by targeting generalization to new agents and tasks. This paper studies the generalization performance of meta-pFL for a wireless setting in which the agents participating in the pre-training phase, i.e., meta-learning, are connected via a shared wireless channel to the server. Adopting over-the-air computing, we study the trade-off between generalization to new agents and tasks, on the one hand, and convergence, on the other hand. The trade-off arises from the fact that channel impairments may enhance generalization, while degrading convergence. Extensive numerical results validate the theory.",
-   "published": "2025-12-04",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2025.3640114"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2025.3640114",
-    "PDF": "https://arxiv.org/pdf/2406.11569"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tmc.2025.3640170",
-   "title": "Federated Learning-Based Distributed Data Completion in Sparse Mobile CrowdSensing",
-   "authors": [
-    "En Wang",
-    "Baoju Li",
-    "Wenbin Liu",
-    "Zengyi Han",
-    "Cong Wang",
-    "Ximing Li",
-    "Jie Wu"
-   ],
-   "abstract": "Sparse Mobile CrowdSensing (SMCS) is an emerging distributed data collection framework. As one of the core methods,data completion uses the collected data to fill in the missing data. However, this approach inevitably poses significant privacy risks, since the traditional data completion methods require users' time and location information. In this paper, we propose a federated learning-based distributed data completion framework, which employs matrix factorization (MF) for local completion model training and federated learning to aggregate parameters of the MF model. This enables the construction of a global completion model without requiring private data, thereby mitigating privacy concerns. To address the challenges posed by the sparsity and asynchrony of distributed data, we incorporate time-aware deep neural network architectures with an asynchronous mechanism to enable federated training under irregularly gathered local data. Experimental results demonstrate that the proposed model achieves high data completion accuracy while ensuring robust privacy protection.",
-   "published": "2025-12-04",
-   "venue": "IEEE Transactions on Mobile Computing",
-   "dois": [
-    "10.1109/tmc.2025.3640170"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmc.2025.3640170"
-   },
-   "added": "2026-11-16T19:41+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tmc.2025.3640183",
-   "title": "Learning to Incentivize: Convergence-Guaranteed Federated Learning via Client Quality Discovery",
-   "authors": [
-    "Jiajun Wang",
-    "Jianxiong Guo",
-    "Juncheng Wang",
-    "Xingjian Ding",
-    "Deying Li",
-    "Weili Wu"
-   ],
-   "abstract": "Federated learning (FL) is a privacy-preserving distributed machine learning framework where multiple devices collaborate with the assistance of an aggregator. However, the limitations of aggregator communication result in only a portion of clients with high data quality being selected to participate in FL, but the quality of clients' data cannot be evaluated without access to the original data. Most existing methods for selecting clients employ a data quality metric with empirically defined scores, which may select clients with high non-ID degrees, thereby reducing the accuracy and freshness of the model. Furthermore, due to the unknown quality of clients' data, current incentive mechanisms lack FL convergence guarantees, which prevent the client behavior from improving the global model accuracy. To address these issues, in this paper, we propose using the gradient difference as a metric for the quality of clients' data, which can quantify the non-IID degree and contribution potential of each client. We formulate a client selection problem using the Combinatorial Multi-Armed Bandit (CMAB) model and design an effective selection strategy, improving the worst-case regret proof to provide a theoretical guarantee for it. Based on these results, we develop an incentive mechanism by the FL convergence analysis, quantifying the utility functions of the aggregator and clients, and modeling their interaction as a two-stage Stackelberg game. For the non-convex utility function, our method establishes the existence and uniqueness of the Stackelberg equilibrium, thereby enabling the determination of the optimal strategy for maximizing the utility of all participants. Finally, extensive simulation experiments on real-world datasets demonstrate the effectiveness of our proposed method compared to state-of-the-art approaches.",
-   "published": "2025-12-04",
-   "venue": "IEEE Transactions on Mobile Computing",
-   "dois": [
-    "10.1109/tmc.2025.3640183"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmc.2025.3640183"
-   },
-   "added": "2026-11-16T19:41+00:00",
    "fl": true,
    "tab": "ieee-tx",
    "graph": false
