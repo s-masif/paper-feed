@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:09+00:00",
+ "updated": "2026-12-07T00:18+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -148,10 +148,10 @@
   }
  },
  "abs_tried": {
-  "10.1109/tits.2026.3705379": "2026-11-29",
+  "10.1109/tits.2026.3705379": "2026-12-07",
   "10.1109/tetc.2026.3696330": "2026-11-21",
   "10.1109/tsg.2026.3707150": "2026-11-21",
-  "10.1109/tpds.2026.3725682": "2026-11-29",
+  "10.1109/tpds.2026.3725682": "2026-12-07",
   "10.1109/tii.2025.3649540": "2026-12-02",
   "10.1109/tce.2026.3661887": "2026-11-24",
   "10.1109/tce.2026.3688316": "2026-12-02",
@@ -473,9 +473,71 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-06",
+ "crossref_created": "2026-12-07",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1038/s41467-026-79915-6",
+   "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents",
+   "authors": [
+    "Yunhui Meng",
+    "Shuqi Zou",
+    "Mingyang Wu",
+    "Xiaobai Li",
+    "Kun Song",
+    "Lijia Zhang",
+    "Yuling Yang",
+    "Alim Abdurahman",
+    "Hongwei Ma",
+    "Geyu Lu"
+   ],
+   "abstract": "Highly selective detection of chemical warfare agents is critical for public safety but remains challenging due to the poor specificity of conventional fluorescent sensing reactions. Herein, an innovative sensing system based on a closed-to-open-shell transformation is reported. This system enables distinct and analyte-specific optical responses toward typical chemical warfare agent simulants, including diethylchlorophosphate, bis(trichloromethyl) carbonate and 2-chloroethylethyl sulfide, while also differentiating from the key interferent, HCl. Upon reaction with these analytes, the designed dithienylethene derivatives generate stable luminescent radicals exhibiting clearly distinguishable fluorescence and colorimetric signatures. Mechanistic investigations reveal that the high selectivity arises from the competition between Kasha- and anti-Kasha-rule radical emissions, giving each analyte a distinct optical fingerprint. This work thus establishes a closed-to-open-shell sensing paradigm that integrates chemical specificity with multimodal optical response, offering a conceptual and practical advance toward selective and real-time detection of chemical warfare agents at the molecular level.",
+   "published": "2026-12-06",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79915-6"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79915-6",
+    "PDF": "https://doi.org/10.1038/s41467-026-79915-6"
+   },
+   "score": 8,
+   "added": "2026-12-07T00:18+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79748-3",
+   "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+   "authors": [
+    "Xu Chen",
+    "Yuxin Wu",
+    "Tingting Xie",
+    "Yuchuan Guo",
+    "Yanquan Lv",
+    "Anant Madabhushi",
+    "Xiujuan Lei",
+    "Zaiyi Liu",
+    "Peng Gao",
+    "Cheng Youn Lu"
+   ],
+   "abstract": "",
+   "published": "2026-12-05",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79748-3"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79748-3",
+    "PDF": "https://doi.org/10.1038/s41467-026-79748-3"
+   },
+   "score": 8,
+   "added": "2026-12-07T00:18+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
   {
    "id": "10.1109/tsg.2026.3760482",
    "title": "Transformer-Based Resilient Federated Learning with Committee Consensus for False Data Injection Attacks Detection in Smart Grids",
@@ -621,7 +683,7 @@
     "Han Yu",
     "Shuaixian Wang"
    ],
-   "abstract": "",
+   "abstract": "In decentralized settings where subgraphs of a global network reside on different clients and cannot be shared due to privacy restrictions, the subgraph federated learning (FL) faces fundamental challenges arising from non-independent and identically distributed (non-i.i.d.) subgraph structures and feature distributions. The existing methods predominantly employ uniform aggregation strategies that fail to accommodate such inherent heterogeneity, resulting in degraded model performance when incompatible local knowledge is aggregated across diverse subgraphs. This article introduces a personalized subgraph federated learning with auxiliary projection (pFedAux) framework that enables effective collaboration among heterogeneous subgraph clients. In pFedAux, each client jointly optimizes a local graph neural network (GNN) and a learnable auxiliary projection vector (APV), which differentiably projects node embeddings onto a 1-D latent space. A soft-sorting operation followed by a lightweight 1-D convolution refines the projected representations, allowing the APV to capture client-specific structural and semantic characteristics. After local training, the APVs serve as compact, privacy-preserving signatures that the server leverages to compute interclient similarities and perform similarity-weighted model aggregation, achieving both personalization and knowledge transfer. We theoretically and empirically establish the representational validity of the APV mechanism and analyze its privacy guarantees. Extensive experiments on multiple graph benchmarks demonstrate that pFedAux consistently outperforms the state-of-the-art federated and graph federated baselines in both accuracy and personalization performance.",
    "published": "2026-12-04",
    "date_q": 2,
    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
@@ -30830,82 +30892,6 @@
    "added": "2026-11-13T20:41+00:00",
    "fl": true,
    "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s42256-026-01293-x",
-   "title": "Causal evidence that language models use confidence to drive behaviour",
-   "authors": [
-    "Dharshan Kumaran",
-    "Nathaniel D. Daw",
-    "Simon Osindero",
-    "Petar Veli\u010dkovi\u0107",
-    "Viorica P\u0103tr\u0103ucean"
-   ],
-   "abstract": "Metacognition\u2014assessing the quality of one\u2019s own cognitive performance\u2014guides adaptive behaviour across species. Confidence signals can be extracted from language model outputs, yet a fundamental question remains: do models actually use these signals to decide whether to answer or abstain? Here we developed a four-phase paradigm. Phase 1 elicited baseline confidence without an abstention option. Phase 2 showed that large language models apply an implicit threshold to internal confidence when abstaining, with confidence effect sizes roughly an order of magnitude larger than alternative mechanisms. Phase 3 provided causal evidence via activation steering: boosting or suppressing confidence correspondingly decreased or increased abstention, with mediation analysis confirming confidence redistribution as the primary mechanism. Phase 4 instructed models to abstain at different confidence levels and showed they adjusted their behaviour accordingly, indicating they read out and act on confidence to set abstention policies. Critically, verbal confidence\u2014an explicit self-evaluation from a separate forward pass\u2014independently predicted abstention across all models despite being less discriminatory of correctness, and activation decoding showed both measures (that is, token log probabilities and verbal confidence) are lossy read-outs of a richer internal representation. Together, these results suggest that abstention is captured by the joint operation of a multidimensional internal confidence representation and threshold-based policies\u2014consistent with structured metacognitive control in large language models\u2014a capacity of growing importance as models transition to autonomous agents that must recognize their own uncertainty. Kumaran et al. show that large language models making decisions on when to answer a question or abstain from answering can be influenced by boosting or suppressing confidence signals in the model.",
-   "published": "2026-09-07",
-   "venue": "Nature Machine Intelligence",
-   "dois": [
-    "10.1038/s42256-026-01293-x"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s42256-026-01293-x",
-    "PDF": "https://www.nature.com/articles/s42256-026-01293-x.pdf"
-   },
-   "score": 12,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77498-w",
-   "title": "A multitask framework for automated multi-frame right upper quadrant ultrasound interpretation and clinical decision support",
-   "authors": [
-    "Haiman Guo",
-    "Cheng-Yi Li",
-    "Yuli Wang",
-    "Robin Wang",
-    "Yuwei Dai",
-    "Qinghai Peng",
-    "Danming Cao",
-    "Zhusi Zhong",
-    "Thao Vu",
-    "Linmei Zhao",
-    "Chengzhang Zhu",
-    "Christopher Tan",
-    "Jacob Schick",
-    "Stephen Kwak",
-    "Farzad Sedaghat",
-    "Javad R. Azadi",
-    "James Facciola",
-    "Jonathan Feng",
-    "Dilek \u00d6ncel",
-    "Ulrike M. Hamper",
-    "Alex Zhu",
-    "Tej Mehta",
-    "Melissa M. Leimkuehler",
-    "Cheng Ting Lin",
-    "Zhicheng Jiao",
-    "Ihab R. Kamel",
-    "Jing Wu",
-    "Li Yang",
-    "Harrison Xiao Bai"
-   ],
-   "abstract": "Ultrasound is a cornerstone of emergency and hepatobiliary imaging, yet its interpretation remains highly operator-dependent and time-sensitive. Here, we present a multitask vision-language agent (VLM) developed to assist with right upper quadrant (RUQ) ultrasound interpretation across the diagnostic workflow. The system was trained on data from a single tertiary academic medical center (9189 cases, 594,099 images) and evaluated on datasets from two independent institutions (1704 cases, 90,616 images; and 108 cases, 3240 images). The agent integrates frame-level visual understanding with report-grounded language reasoning to perform three tasks: (i) classification of 16 clinical findings, (ii) generation of diagnostic reports, and (iii) surgical decision support based on ultrasound findings and clinical data. For classification, the model achieved macro areas under the receiver operating characteristic curve (AUROCs) of 0.820, 0.794, and 0.775 on the internal, University of Colorado, and Stanford cohorts, respectively, and an internal micro AUROC of 0.865. It also generated post-edited reports that were difficult for radiologists to distinguish from expert-written versions in blinded evaluations. The agent further predicted cholecystectomy using generated reports and clinical data. These results support further evaluation of vision-language models for improving diagnostic consistency, reporting efficiency, and surgical triage in ultrasound practice.",
-   "published": "2026-09-07",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77498-w"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77498-w",
-    "PDF": "https://www.nature.com/articles/s41467-026-77498-w_reference.pdf"
-   },
-   "score": 6,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
    "graph": false
   },
   {
