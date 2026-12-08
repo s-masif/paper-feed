@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:18+00:00",
+ "updated": "2026-12-08T06:07+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -358,7 +358,11 @@
   "10.1109/twc.2026.3760388": "2026-12-05",
   "10.1109/tce.2026.3760347": "2026-12-05",
   "10.1109/tnsm.2026.3760510": "2026-12-05",
-  "10.1109/tnnls.2026.3753787": "2026-12-05"
+  "10.1109/tnnls.2026.3753787": "2026-12-05",
+  "10.1109/tce.2026.3760843": "2026-12-08",
+  "10.1109/tkde.2026.3761105": "2026-12-08",
+  "10.1109/tmm.2026.3761176": "2026-12-08",
+  "10.1109/tsipn.2026.3761084": "2026-12-08"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -473,9 +477,217 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-07",
+ "crossref_created": "2026-12-08",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.10914",
+   "title": "FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning",
+   "authors": [
+    "Manuel R\u00f6der",
+    "Frank-Michael Schleif"
+   ],
+   "abstract": "Existing Shapley value-based Federated Learning (FL) methods assign each client a single contribution score, yet a client with limited individual utility can become highly valuable when paired with a complementary partner. We propose FedInteract, to our knowledge the first FL method to form coalitions from Shapley Interaction Indices between clients. FedInteract approximates n-th order Shapley Interaction Indices to quantify synergies and redundancies among subsets of up to n clients, groups clients with strong positive interactions into learning coalitions, and aggregates updates hierarchically, first within coalitions to exploit complementarity, then across coalitions to preserve diversity. Because it operates solely on the server-side aggregation step, it wraps any communicate-then-aggregate FL method at no additional communication cost. Two server-side optimization routines, gradient pre-caching and client drift detection, reduce repeated interaction estimation to a fraction of its naive cost. We formulate coalition formation for arbitrary-order interactions and instantiate and evaluate it at the 2nd (pairwise) order. Experimental results across vision and language benchmarks under non-IID partitions show that FedInteract can accelerate model convergence and improve per-class performance balance, particularly under severe data heterogeneity, while reducing to the underlying server aggregation method when no positive interactions are found.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.10914"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.10914v1",
+    "PDF": "https://arxiv.org/pdf/2612.10914v1"
+   },
+   "note": "Accepted at ICPRAM 2027",
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.10753",
+   "title": "BiWA: Bi-Level Weight Adaptation for Federated Domain Generalization under Partial Class Coverage",
+   "authors": [
+    "Aditya Kumar Singh",
+    "Rini Smita Thakur",
+    "Vinod K. Kurmi"
+   ],
+   "abstract": "Federated Domain Generalization (FedDG) aims to learn a privacy-preserving global model that generalizes well to unseen target domains. Existing FedDG methods commonly assume that each client corresponds to a distinct domain and contains samples from all classes, which is often unrealistic in practical federated scenarios. To overcome this limitation, we consider the more realistic setting: Partial Class Coverage FedDG (PCC-FedDG), in which each source client observes only a subset of the global class space, while the unseen target domain is evaluated over the complete label space. We propose Bi-Level Weight Adaptation (BiWA), a unified training framework that jointly adapts learning contributions at the domain and class levels. BiWA is designed to address the coupled challenges of inter-domain imbalance and intra-domain class difficulty arising in the PCC-FedDG setting. At the domain level, BiWA dynamically adjusts server-side aggregation weights according to domain-wise generalization gaps, increasing the contribution of domains that are adversely affected by global aggregation. At the class level, BiWA adaptively re-weights the local training objective using validation-driven class difficulty scores, assigning greater importance to harder observed classes. By coordinating these two levels of adaptation, BiWA promotes more balanced transfer of domain- and class-specific knowledge and improves generalization to unseen target domains under PCC-FedDG. Across PACS, OfficeHome, and TerraIncognita, BiWA consistently improves average target-domain performance over different baselines; on the PACS missing-class evaluation, it yields gains of 4.51 percentage points in domain accuracy and 4.37 points in C-Acc over FedAvg+GA.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.10753"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.10753v1",
+    "PDF": "https://arxiv.org/pdf/2612.10753v1"
+   },
+   "note": "Accepted to the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027)",
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.10705",
+   "title": "Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks",
+   "authors": [
+    "Alexander Gr\u00e4fe",
+    "Carsten Herrmann",
+    "Marco Zimmerling",
+    "Sebastian Trimpe"
+   ],
+   "abstract": "Federated Learning (FL) enables privacy-preserving collaborative machine learning, which is essential for many IoT and CPS applications like healthcare, wildlife monitoring, and disaster recovery. Unfortunately, existing FL methods fall short of addressing fault tolerance and compatibility with ultra-low-power devices in wireless mesh networks, both important properties for such applications. This paper presents Reflact, a solution that enables privacy-preserving and fault-tolerant FL in low-power wireless mesh networks. Its key idea is to transfer methods from centralized FL to decentralized FL settings to unleash the learning performance of advanced server-oriented techniques on ultra-low-power devices, while supporting server-less multi-hop networks with high redundancy and no single point of failure. As a co-design approach, Reflact combines a novel communication protocol tailored to the needs of such advanced decentralized FL with suitably adapted and enhanced FL methods addressing key constraints of low-power wireless systems. We validate this approach with the first hardware implementation of resilient embedded decentralized FL at scale, deploying Reflact across 48 ultra-low-power devices in an eight-hop network. Our results demonstrate that fault-tolerant, privacy-preserving decentralized FL via Reflact can successfully achieve server-level performance and integrity.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.10705"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.10705v1",
+    "PDF": "https://arxiv.org/pdf/2612.10705v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.10635",
+   "title": "FusedSpaceFed: Enhanced Federated Learning Through Dual-Space Data Fusion",
+   "authors": [
+    "Antonio Di Cecco",
+    "Carlo Metta",
+    "Luigi Amedeo Bianchi",
+    "Michelangelo Vegli\u00f2",
+    "Maurizio Parton"
+   ],
+   "abstract": "FusedSpaceFed addresses heterogeneous client data in federated image classification. Each client retains a private multiscale encoder and uses a shared decoder to add a learned correction to the original input. Local training alternates an encoder-only reconstruction warm-up with end-to-end classification. At a fixed model state, we express the change in classifier-gradient dispersion as the sum of an added variance and a covariance term. We test the method on twelve MedMNIST datasets, natural writer-level FEMNIST, and five-domain Digits. FusedSpaceFed achieves its clearest accuracy gains under severe label skew and improves over a FedAvg variant matched for active parameters and counted training FLOPs on Digits. Gradient probes show that absolute dispersion can decrease with little change in normalized dispersion or directional agreement.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.10635"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.10635v1",
+    "PDF": "https://arxiv.org/pdf/2612.10635v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tce.2026.3760843",
+   "title": "SHEL: Towards Efficient and Robust Federated Learning via Spectral-clustered Hierarchical Elastic Averaging",
+   "authors": [
+    "Jingwei Li",
+    "Han Wen",
+    "Huaxi Gu"
+   ],
+   "abstract": "",
+   "published": "2026-12-07",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Consumer Electronics",
+   "dois": [
+    "10.1109/tce.2026.3760843"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tce.2026.3760843"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tkde.2026.3761105",
+   "title": "Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation",
+   "authors": [
+    "Yingguang Yang",
+    "Hao Liu",
+    "Xin Zhang",
+    "Yunhui Liu",
+    "Yutong Xia",
+    "Qi Wu",
+    "Hao Peng",
+    "Taoran Liang",
+    "Bin Chong",
+    "Tieke He",
+    "Philip S. Yu"
+   ],
+   "abstract": "",
+   "published": "2026-12-07",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "dois": [
+    "10.1109/tkde.2026.3761105"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tkde.2026.3761105"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmm.2026.3761176",
+   "title": "Prompt Alignment and Fine-Grained Aggregation for Federated Heterogeneous Prompt Learning",
+   "authors": [
+    "Yunfeng Zhao",
+    "Qiaoyu Tan",
+    "Jun Wang",
+    "Zhen Song",
+    "Li Wang",
+    "Bo An",
+    "Guoxian Yu"
+   ],
+   "abstract": "",
+   "published": "2026-12-07",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Multimedia",
+   "dois": [
+    "10.1109/tmm.2026.3761176"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmm.2026.3761176"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tsipn.2026.3761084",
+   "title": "GAW-FEEL: Joint Optimization of Physical Layer Security and UAV-Assisted Federated Edge Learning Efficiency via Guided Adaptive Weighting",
+   "authors": [
+    "Xin Fan",
+    "Zhenyu Zheng",
+    "Xiujuan Zhang",
+    "Dan Luo",
+    "Hongyan Xu",
+    "Longteng Kong",
+    "Chuanwen Luo"
+   ],
+   "abstract": "",
+   "published": "2026-12-07",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Signal and Information Processing over Networks",
+   "dois": [
+    "10.1109/tsipn.2026.3761084"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tsipn.2026.3761084"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
   {
    "id": "10.1038/s41467-026-79915-6",
    "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents",
@@ -508,6 +720,136 @@
    "graph": false
   },
   {
+   "id": "arxiv:2612.09677",
+   "title": "CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection",
+   "authors": [
+    "Sepehr Ahmadi",
+    "Mahmood Ahmadi"
+   ],
+   "abstract": "Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth risks. Federated Learning (FL) trains models locally, but hierarchical deployments introduce Non-IID heterogeneity, communication overhead, and convergence challenges that remain poorly understood. We implement and evaluate CLW-HFL, a four-layer hierarchical FL architecture whose core principle is \\emph{task decomposition}: the nine attack categories of the UNSW-NB15 benchmark are split across three specialized federated layers, each trained on a non-overlapping subset, while existing privacy components are added as a complementary stage: Secure Aggregation at the router and gateway layers, and Distributed Differential Privacy, Paillier Partial Homomorphic Encryption, and FedAdam on the gateway layer's updates at the Cloud. We evaluate it with a task-partitioned emulation on UNSW-NB15, not on traffic captured at separate network layers. CLW-HFL achieves 0.76\\,$\\pm$\\,0.017 accuracy with oracle routing (upper bound) and 0.70\\,$\\pm$\\,0.014 with a learned MLP routing classifier (90.1\\% routing accuracy), surpassing a flat FedAvg baseline (0.65) and matching a centralized baseline (0.70), while transmitting 23.5\\% less model-parameter data per round than flat FedAvg (measured). Minority classes (\\emph{Worms}, \\emph{Analysis}) remain under-detected (F1\\,$<$\\,0.15). These results report accuracy and communication efficiency for hierarchical federated intrusion detection, and the Cloud-layer behavior under an existing privacy stack.",
+   "published": "2026-12-06",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.09677"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.09677v1",
+    "PDF": "https://arxiv.org/pdf/2612.09677v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.09536",
+   "title": "Dual-Space Discrepancy Sampling for Explainable Federated Active Learning",
+   "authors": [
+    "Ying-Peng Tang",
+    "Chao Ren",
+    "Xiaoli Tang",
+    "Zhuang Qi",
+    "Zengxiang Li",
+    "Han Yu",
+    "Xiaoxiao Li"
+   ],
+   "abstract": "Rule-based explainable federated learning exposes a collaborative model's decision process through two complementary channels: the latent representation from which explanations are constructed and the predictive distribution that determines classification. Its reliance on costly, decentralized annotations, however, limits deployment. Federated active learning reduces label demand, but existing criteria typically emphasize predictive uncertainty and overlook the semantic representation underlying rule construction. These channels capture distinct deficiencies: predictive uncertainty can miss explanation-relevant discrepancies, whereas latent discrepancy can miss disagreement in final decisions. We therefore introduce Federated Model-Aware Discrepancy Sampling (FedMADS), which jointly compares local and global models in both channels to identify unresolved client-federation discrepancies. An information-bottleneck decomposition motivates an acquisition score combining latent Kullback-Leibler divergence with predictive cross-entropy. We prove that the observable top-$b$ batch achieves a conditional-score value within an explicit gap of the oracle and matches the oracle batch under a score-margin condition. Experiments on six explainable federated learning benchmarks show that FedMADS improves model accuracy with fewer queries, achieves the highest checkpoint mean in 11 of 12 rule-oriented IID comparisons, and improves rule-level performance under Dirichlet label skew.",
+   "published": "2026-12-06",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.09536"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.09536v1",
+    "PDF": "https://arxiv.org/pdf/2612.09536v1"
+   },
+   "note": "Accepted by AAAI-27",
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.09461",
+   "title": "FedIDEALS: Federated Inferred-Domain Expert Routing with Branch-Specific Adaptive Layer-Wise Scaling",
+   "authors": [
+    "Yiyun Luo",
+    "Xiaoyu Ren",
+    "Zeshen Li",
+    "Howard H. Yang"
+   ],
+   "abstract": "Data heterogeneity is a well-known challenge in federated learning, producing client drift. Clustered mixture-of-experts (MoE) separates coarse-grained inter-domain variation, yet it still applies a uniform step size to every client and layer, overlooking layer-wise reliability differences. Therefore, we propose FedIDEALS (Federated Inferred-Domain Expert Routing with Adaptive Layer-Wise Scaling), which keeps an independent per-cluster, per-branch controller combining a cluster-level reliability factor with a client-specific conflict factor to rescale per-layer learning rates. Our analysis isolates scaled client-drift terms in a conditional convergence bound, which can be tightened without additional communication rounds. Experiments on four image benchmarks show that FedIDEALS consistently improves accuracy and generally reduces across-seed variation relative to the federated MoE baseline under label-distribution skew and client-level label-noise heterogeneity. Overall, our work provides theoretical and empirical evidence that branch-specific, layer-wise adaptation is inherently well-suited to intra-cluster heterogeneity.",
+   "published": "2026-12-06",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.09461"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.09461v1",
+    "PDF": "https://arxiv.org/pdf/2612.09461v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79714-z",
+   "title": "Emergent weight morphologies in deep neural networks",
+   "authors": [
+    "Pascal de Jong",
+    "Felix J. Meigel",
+    "Steffen Rulands"
+   ],
+   "abstract": "Whether deep neural networks can exhibit emergent behaviour is relevant to understanding deep learning and the predictability of increasingly capable artificial intelligence systems. Here, we show that training deep neural networks gives rise to emergent weight morphologies independent of the training data. Specifically, using an approach akin to condensed matter physics, we derive from first principles a theory predicting that the homogeneous state of deep neural networks is unstable in a way that leads to the emergence of periodic channel structures. We verify these structures by performing numerical experiments on a variety of data sets. Our work demonstrates emergence in the training of deep neural networks, which impacts their achievable performance.",
+   "published": "2026-12-06",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79714-z"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79714-z",
+    "PDF": "https://doi.org/10.1038/s41467-026-79714-z"
+   },
+   "score": 13,
+   "added": "2026-12-08T06:07+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-80330-0",
+   "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing",
+   "authors": [
+    "Bing Yang",
+    "Keer Zhang",
+    "Fangzhen Hu",
+    "Elena Goi",
+    "Haoyi Yu",
+    "Jiapeng Zheng",
+    "Xi Chen",
+    "Mi\u1e45 Gu"
+   ],
+   "abstract": "With over 285 million visually impaired individuals relying on Braille, developing high-accuracy assistive technologies remains a critical challenge. Current neuromorphic Braille recognition suffers from insufficient feature distinctiveness, limiting accuracy to below 97%, far from the 0.01% standard error rate for published materials. Here, we present a high-accuracy Braille interaction system enabling synaptic tactile visualization and optical neural network processing. The approach integrates a pressure-sensing array with an electrochromic array to convert Braille patterns into binary images. The electrochromic material exhibits volatile and non-volatile synaptic transmittance responses, enabling the distinctiveness of each Braille pattern. Next, the Braille patterns are input into optical neural networks for classification. An electrochromic-based diffractive neural network and biased transmittance computing achieve 100% accuracy through programmable optical levels. A photoresist-based diffractive neural network achieves 100% algorithm-based classification accuracy for 44 Braille patterns (error rate below 0.01%). With CMOS integration, it achieves 99.9% hardware-based accuracy with 127 phase-modulation levels. The interaction system offers high accuracy and instantaneous computing, representing a transformative advancement in accessible assistive technology.",
+   "published": "2026-12-06",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-80330-0"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-80330-0",
+    "PDF": "https://doi.org/10.1038/s41467-026-80330-0"
+   },
+   "score": 8,
+   "added": "2026-12-08T06:07+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
    "id": "10.1038/s41467-026-79748-3",
    "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
    "authors": [
@@ -522,7 +864,7 @@
     "Peng Gao",
     "Cheng Youn Lu"
    ],
-   "abstract": "",
+   "abstract": "AI-assisted breast cancer (BCa) diagnosis shows promise, but its clinical translation is constrained by limited task-specific multicenter validation, fragmented single-task systems, and limited evidence of pathologist benefit. We develop and evaluate BCa computer-aided diagnosis system (BCaCAD), a pathology foundation model-based system integrating epithelial-region delineation, tumor subtyping, and grading. BCaCAD is trained on 994 patients and validated on seven external datasets from Eastern and Western populations ( n = 1563). We compare performance of BCaCAD, pathologists, and a BCaCAD-assisted strategy. Here we show that BCaCAD achieves macro-AUCs of 0.968 for tumor subtyping, 0.736 for invasive grading, and 0.775 for non-invasive grading. With BCaCAD assistance, Kappa values improve for subtyping (0.81 to 0.86 for freshmen; 0.73 to 0.84 at non-academic center) and grading. Misdiagnoses decrease by 0.88% for subtyping and 4.16% for grading. Integrating BCaCAD into clinical workflows enhances the diagnostic performance of pathologists with less than 10 years\u2019 experience and reduces misdiagnoses.",
    "published": "2026-12-05",
    "venue": "Nature Communications",
    "dois": [
@@ -532,10 +874,109 @@
     "Publisher": "https://doi.org/10.1038/s41467-026-79748-3",
     "PDF": "https://doi.org/10.1038/s41467-026-79748-3"
    },
-   "score": 8,
+   "score": 10,
    "added": "2026-12-07T00:18+00:00",
    "fl": false,
    "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.09117",
+   "title": "Locality and redundancy: attempts at learning without end-to-end back-propagation",
+   "authors": [
+    "Federico Rubbi",
+    "Nicola Garau",
+    "Nicola Conci",
+    "Kasim Sinan Yildirim",
+    "Giovanni Iacca"
+   ],
+   "abstract": "Training neural networks without end-to-end back-propagation, using layer- or block-local objectives, can reduce memory and suit on-device and federated training. We report five lines of work toward this goal. Together, they suggest that local training has not yet converged on a recipe that matches back-propagation at scale. 1 (1) An information-preserving local objective for MLPs lets each block improve on the previous one. It matches a back-propagation baseline of the same size on MNIST and Fashion-MNIST and outperforms it on CIFAR-10 and CIFAR-100, partly because the baseline lacks normalisation, but this was shown only for small MLPs. (2) Greedily trained vision transformers saturate after three or four blocks: the best local variant reaches 37% on ImageNet-100 versus 60% for end-to-end training. (3) Iteratively refining a label embedding with a shared diffusion denoiser remains at chance accuracy on CIFAR-100, and a weight-shared recurrent self-supervised encoder gains nothing after its first step. (4) Parameter symmetries in contrastive MLPs explain most of the loss incurred when averaging independently initialised models, and a shared asymmetric prior removes it. (5) In federated learning, however, in both server-based and decentralised settings, symmetry matters only at the first merge, and the prior does not improve the final model. Two mechanisms recur: local objectives that are identical across depth produce redundant blocks, and symmetries matter only between models that have not yet been merged. We close with the methodological lessons and directions for future work, in the hope that these experiments help researchers in a field that still has ample room for progress.",
+   "published": "2026-12-05",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.09117"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.09117v1",
+    "PDF": "https://arxiv.org/pdf/2612.09117v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.09035",
+   "title": "Federated Short-Term Trajectory Forecasting for Data-Sparse Vessels in New York Harbor",
+   "authors": [
+    "Bekir Sait Ciftler"
+   ],
+   "abstract": "Federated learning enables vessels to train a shared trajectory-forecasting model without pooling raw data, often for craft with limited local history. This study evaluates that premise on Automatic Identification System (AIS) data for 969 vessels in New York Harbor (5 min ahead). Pre-specified federated averaging (FedAvg) reduced mean error for vessels with one to three training passages by 35-41 m versus local models, but did not outperform constant-velocity extrapolation (429 m; +10 to +16 m, intervals including zero); that null is driven largely by sailing and pleasure craft. Equal client weighting outperformed constant velocity for these vessels (-25 m) at a fleet-wide per-forecast cost (+39 m); combining it with per-vessel fine-tuning largely resolved that trade-off. A pre-registered eight-week replication reproduced all four Stage 1 outcomes: sample-count FedAvg again failed to reject the null against constant velocity for sparse vessels, while equal weighting, its per-forecast cost, and fine-tuning were confirmed. Client weighting and personalisation, rather than federation itself, determine which vessels benefit.",
+   "published": "2026-12-05",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.09035"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.09035v1",
+    "PDF": "https://arxiv.org/pdf/2612.09035v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.08752",
+   "title": "Federated Learning vs TabPFN: Does Data Federation Still Add Value for Rare Clinical Outcomes?",
+   "authors": [
+    "Piter Nicolaas",
+    "Naman Goel"
+   ],
+   "abstract": "In federated learning, individual sites (such as hospitals) that each hold some data, can collaborate with one another to train a model on the data from all collaborating sites. However, federations may be costly to set up, involve residual privacy risks, and prior work also shows that not all sites may benefit from them. Recent developments in tabular foundation models such as TabPFN promise strong performance on small datasets. These foundation models are pre-trained on a massive number of synthetic datasets, and make predictions using in-context learning on real data examples provided at inference time. In this paper, we ask: to what extent can hospitals using TabPFN on their own data alone achieve the performance that federated classical models would achieve? We report the results from a systematic empirical study investigating this question. We compare local TabPFN with local and federated classical models (logistic regression and XGBoost) on four clinical datasets. To mimic rare diseases, we artificially reduce disease prevalence to multiple rarity levels. Despite TabPFN's strong performance, we find that it does not match federated learning performance in settings where federation provides significant improvement over local models. In our experiments, TabPFN tends to handle low prevalence better than classical models, but federation becomes increasingly beneficial as positive cases become rarer. These results emphasize that data federations remain important infrastructures to invest in, providing additional data where advanced models alone are not sufficient.",
+   "published": "2026-12-05",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.08752"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.08752v1",
+    "PDF": "https://arxiv.org/pdf/2612.08752v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.08444",
+   "title": "When Local Safety Does Not Compose: Measuring the Limits of Automated Risk Assessment for Cross-Institutional Agentic Systems",
+   "authors": [
+    "Olivera Kotevska",
+    "David Florey",
+    "Steven Goldenberg",
+    "Natalie M. Isenberg",
+    "Reilly Raab",
+    "Malachi Schram",
+    "Nathan Oken Hodas"
+   ],
+   "abstract": "As risk assessment of agentic AI shifts from human analysts to AI assistants, a basic measurement is missing: can AI systems reliably apply a risk codebook at all? We study this where compositional risk is most acute: agentic deployments that cross institutional boundaries. Multi-institutional science serves as a stress test: planning agents at one facility drive HPC workflows at another, federated learning couples model state across laboratories, and autonomous experiments actuate physical instruments. Safety guarantees for individual components do not automatically compose in these settings, and we operationalise the resulting risks as ten campaign-level motifs. We measure codebook execution with a frozen protocol: nine annotation runs from three developers over a 24-case corpus, AI adjudication of all 123 disagreements, and an expert anchor from a co-author. AI systems characterise compositional risk far more reproducibly than they judge whether existing governance frameworks cover it. Among systems that read the sources, descriptive fields reach Krippendorff's alpha = 0.46-0.74, while coverage adequacy reaches only 0.41, below the 0.67 bar for tentative conclusions. Adding a system that skips source retrieval drops coverage agreement to chance (0.18): retrieval discipline is a precondition for reliable coverage judgment. Structured adjudication raises coverage agreement to 0.60, though that comparison varies several factors; the residual unreliability splits into codebook underdetermination and model divergence. Expert-adjudicator concordance ranges from 47% to 77% depending on which developer adjudicates. Where they differ, adjudicators are consistently more permissive, treating composed risks as already covered and silently converting uncovered risks into governed ones. AI can triage and characterise agentic risk; humans must still own coverage adequacy.",
+   "published": "2026-12-05",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.08444"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.08444v1",
+    "PDF": "https://arxiv.org/pdf/2612.08444v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
    "graph": false
   },
   {
@@ -793,6 +1234,106 @@
    "graph": true
   },
   {
+   "id": "arxiv:2612.08436",
+   "title": "Online Penalty Parameter Adaptation for ADMM: From Convex Theory to Nonconvex AI Workloads",
+   "authors": [
+    "Selina Y. Xiao",
+    "Meisam Razaviyayn"
+   ],
+   "abstract": "The practical performance of the Alternating Direction Method of Multipliers (ADMM) is highly sensitive to its penalty parameter $\u03c1$, particularly in stochastic and nonconvex machine learning settings. Although various tuning mechanisms exist, most rely on ad-hoc heuristics that lack theoretical foundations and formal connections. To bridge this gap, we introduce a unified online convex optimization framework for dynamically adapting the log-penalty $u = \\log \u03c1$. Under this framework, existing principles (such as residual balancing and spectral-radius approximation) are reinterpreted as convex online loss functions. Parameter updates are then driven by (clipped) online gradient descent over the chosen loss. This perspective allows us to unify, extend, and rigorously analyze these heuristics. Our analysis is loss-agnostic across a broad class of convex losses. We establish an $\\mathcal{O}(\\sqrt{K})$ regret bound against the best fixed log-penalty on the realized frozen losses. For exact convex two-block ADMM with bounded iterates, a fixed-reference Lyapunov analysis further guarantees an $\\mathcal{O}(K^{-1/2})$ best-iterate decay of the squared residual pair. Empirically, absolute-target updates perform best on most convex and quantization problems, whereas damped spectral-radius updates excel in federated learning. On 3-bit language-model quantization, our framework achieves both the lowest WikiText-2 perplexity and the smallest perplexity span over a 1000-fold initialization range: 1.33, compared to 7.70 for a normalized square-root update and 26.13 for the default schedule.",
+   "published": "2026-12-04",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.08436"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.08436v1",
+    "PDF": "https://arxiv.org/pdf/2612.08436v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.07672",
+   "title": "ISAC for AI: Sensing Scheduling for Training-Efficient Data Distributions in Federated Learning",
+   "authors": [
+    "Lai Jiang",
+    "Kaitao Meng",
+    "Christos Masouros"
+   ],
+   "abstract": "In this paper, we study a scenario where devices acquire their local training data by sensing the targets in heterogeneous environments and upload model updates over wireless channels. We propose a heterogeneity-aware scheduling policy (HASP) for federated learning (FL) in integrated sensing and communication (ISAC) systems. Prior studies on ISAC-enabled FL have primarily focused on the volume or quality of the sensed data. However, the class composition of the sensed data itself will shape each device's local label distribution, which will impact the learning efficiency. We exploit this connection to actively control the label heterogeneity across devices through sensing scheduling and resource allocation. To capture the effect of the sensing schedule on learning, we quantify the label-distribution deviation of each device by the earth mover's distance (EMD) between its local label distribution and the class-balanced reference. On this basis, we derive a convergence bound of the ISAC-enabled FL framework. The bound depends explicitly on the data-weighted EMD across devices and the volume of sensed data, both of which are direct functions of the sensing schedule in each round. Through this we establish an explicit and tractable relationship between the sensing schedule and the convergence of FL. We then formulate a joint optimization problem for the sensing schedule, beamforming, and bandwidth allocation under the physical-layer constraints, and solve it using a penalty-based successive convex approximation (SCA) algorithm combined with Dinkelbach's method. Numerical results on the FMNIST and CIFAR-10 datasets show that HASP steers the sensed data towards a balanced label composition. Compared with the baselines that maximize the data volume or prioritize communication performance, HASP achieves up to $6\\%$ higher test accuracy and converges up to $40\\%$ faster.",
+   "published": "2026-12-04",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.07672"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.07672v1",
+    "PDF": "https://arxiv.org/pdf/2612.07672v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.07453",
+   "title": "CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks",
+   "authors": [
+    "Zhehao Dai",
+    "Peilun Yang",
+    "Hanchen Wang",
+    "Xiao Han",
+    "Wenjie Zhang",
+    "Ying Zhang"
+   ],
+   "abstract": "Trajectory similarity learning is fundamental to trajectory data mining and is increasingly important as edge devices and unmanned aerial systems generate massive trajectory data. Real-world trajectory applications generally require support for multiple similarity metrics. Meeting this requirement in distributed real-world settings presents two key challenges. First, existing approaches typically train a separate model from scratch for each metric, limiting knowledge reuse and increasing costs, while joint learning across metrics remains difficult because their supervision signals can be inconsistent or conflicting. Second, trajectory data are distributed across regions with heterogeneous distributions, leaving data-sparse regions with insufficient trajectories and labeled pairs for reliable metric-specific learning. To address these challenges, we propose CM-FTL, a federated transfer learning framework for cross-metric trajectory similarity computation. CM-FTL separates a shared trajectory encoder from metric-specific heads, enabling collaborative learning of metric-agnostic representations. For data-sparse target regions, it initializes the target model with the federatively learned encoder and uses source-region metric heads as teachers to provide soft similarity distributions, thereby transferring ranking knowledge across metrics while mitigating negative transfer. Experiments on two real-world trajectory datasets with multiple similarity metrics demonstrate the superiority of CM-FTL in knowledge transfer across metrics and regions.",
+   "published": "2026-12-04",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.07453"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.07453v1",
+    "PDF": "https://arxiv.org/pdf/2612.07453v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.06675",
+   "title": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
+   "authors": [
+    "Tran Viet Khoa",
+    "Do Hai Son",
+    "Mohammad Abu Alsheikh",
+    "Yibeltal F Alem",
+    "Dinh Thai Hoang"
+   ],
+   "abstract": "This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks. The proposed framework addresses the challenges of heterogeneous data distributions across mining nodes and protecting sensitive information during collaborative learning. Our framework uses Fisher information to measure the importance of model parameters at each mining node. Based on this information, each node combines local and global model parameters to preserve important local knowledge while benefiting from knowledge shared by other nodes. To protect sensitive information, we apply differential privacy by adding Gaussian noise to shared model updates. By retaining parameters with high Fisher information locally and incorporating differentially private global knowledge through parameters with low Fisher information, our framework limits the influence of differential privacy noise on important local parameters, helping preserve detection accuracy. We evaluate the proposed framework using two blockchain datasets under different numbers of mining nodes, data distributions, and privacy budgets. The experimental results demonstrate that our framework achieves average detection accuracies of up to 91.7% and 92.3% on the BNaT and BTAT datasets, respectively, at a privacy budget of $\u03b5=5$, while generally outperforming the baseline methods.",
+   "published": "2026-12-04",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.06675"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.06675v1",
+    "PDF": "https://arxiv.org/pdf/2612.06675v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
    "id": "arxiv:2612.05426",
    "title": "UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud Continuum",
    "authors": [
@@ -941,6 +1482,28 @@
    "date_q": 2,
    "fl": true,
    "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.06438",
+   "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
+   "authors": [
+    "Jude Ramanan"
+   ],
+   "abstract": "It is an established practice in cyber-physical systems such as satellites to couple AI-based classifiers with error codes on communication links. The naive conjecture is that the code's integrity check, which can identify modifications that push a message outside the codespace, helps protect the ML models from adversarial attacks. We show that this is not only false, but that the algebraic structure of the codes can in fact guide an adversary. We introduce the NullSpace attack, a class of adversarial perturbations generated from a modified Projected Gradient Descent (PGD) algorithm that preserves mathematical properties, such as lying in the null space of a parity-check matrix. This allows attackers to perform adversarial attacks while passing syndrome verification. We prove that any combination of static linear integrity functions, public or hidden, is vulnerable. To address this, we propose a defense which we call Adversarial-ML-Resistant Channel Coding (AMRCC), a keyed cryptographic interleaver leveraging a Fisher-Yates shuffle that sits between quantization and encoding. Security of the detector's decision reduces to its robustness to random bit flips and to pseudorandom function (PRF) indistinguishability. We empirically demonstrate the attack, defense, and key-randomized certified robustness on simulated satellite downlinks and low-Earth-orbit (LEO) federated learning constellations with experiments using NASA's SMAP/MSL models and datasets and ETSI standardized DVB-S2 LDPC codes. Against attackers who do not see the frame, results show that AMRCC reduces success at equal information weight from 100% to less than 5% on 46 of 50 evaluated anomaly-configuration cells with zero link-budget overhead.",
+   "published": "2026-12-03",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.06438"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.06438v1",
+    "PDF": "https://arxiv.org/pdf/2612.06438v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
    "graph": false
   },
   {
@@ -1675,6 +2238,32 @@
    "added": "2026-12-03T07:35+00:00",
    "fl": false,
    "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.08151",
+   "title": "Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks",
+   "authors": [
+    "Ioannis Kaskampas",
+    "Zalfa Jouni",
+    "Spyridon Raptis",
+    "Ihsen Alouani",
+    "Haralampos-G. Stratigopoulos"
+   ],
+   "abstract": "We introduce Spike-FL, a Federated Learning (FL) framework for Spiking Neural Networks (SNNs), the fundamental computational model underlying neuromorphic computing. Spike-FL enables multiple entities performing a neuromorphic task to collaboratively train a shared model without exchanging their local data. By leveraging data distributed across entities, FL effectively exploits a larger and more diverse dataset, potentially improving model generalization while preserving local data privacy. Spike-FL supports the major FL architectures, including centralized, hierarchical, asynchronous, heterogeneous, and vertical FL, as well as all feasible combinations thereof. It accommodates both Independent and Identically Distributed (IID) and non-IID data distributions, enabling the evaluation of FL under diverse data-partitioning scenarios. It integrates three widely used SNN frameworks, namely snnTorch, Lava/SLAYER, and Brian 2, and supports the three main SNN training approaches, namely surrogate-gradient backpropagation, Artificial Neural Network (ANN)-to-SNN conversion, and Spike-Timing-Dependent Plasticity (STDP). This broad range of configurations provides a comprehensive entry point for exploring SNN-based FL within a single framework. Users can configure and launch an FL experiment through a single command-line instruction, using a set of flags to specify the FL architecture and associated parameters. Spike-FL is released as open-source software and is available at https://github.com/iKaskampas/Spike-FL. The repository also includes several SNN models trained on neuromorphic datasets, achieving competitive accuracy and providing reference baselines for evaluating the performance of FL experiments.",
+   "published": "2026-12-01",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.08151"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.08151v1",
+    "PDF": "https://arxiv.org/pdf/2612.08151v1"
+   },
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
    "graph": false
   },
   {
@@ -10737,6 +11326,30 @@
    "tab": "ieee-tx",
    "graph": false,
    "date_q": 2
+  },
+  {
+   "id": "arxiv:2612.06331",
+   "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+   "authors": [
+    "Zhaoen Qu",
+    "Lei Zhang"
+   ],
+   "abstract": "Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy. We propose FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail learning, Brier regularization, bounded lender-risk-aware aggregation, proximal local adaptation, and local monotone calibration. We evaluate it on three public credit benchmarks plus 216,782 mature U.S. SBA 7(a) loans naturally partitioned across 20 real lending institutions. The SBA study uses a strict out-of-time protocol (2010-2016 train, 2017 validation, 2018-2019 test), while the benchmark suite adds 5-50-client scaling, three Dirichlet heterogeneity levels, ablations, and hierarchical paired inference. On SBA, FedRACE-P improves mean AUPRC from 0.4357 to 0.4557 and AUROC from 0.8330 to 0.8386 over the matched FedAvg-FT personalization baseline; hierarchical 95% intervals exclude zero for both gains. On the 150,000-borrower GMSC benchmark, it also reduces ECE from 0.119 under FedAvg to 0.017 and ES90 exposure-tail loss from 0.672 to 0.415. The results show that scalable federated credit-risk learning should be evaluated on natural institutional boundaries and temporal shift, not only synthetic non-IID partitions or pooled ranking.",
+   "published": "2026-11-05",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.06331"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.06331v1",
+    "PDF": "https://arxiv.org/pdf/2612.06331v1"
+   },
+   "note": "Accepted to 2026 IEEE International Conference on Big Data",
+   "added": "2026-12-08T06:07+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
   },
   {
    "id": "arxiv:2611.10020",
@@ -30645,149 +31258,6 @@
    "graph": false
   },
   {
-   "id": "10.1038/s44387-026-00153-8",
-   "title": "Grading scale impact on LLM-as-a-judge: human-LLM alignment is highest on 0\u20135 grading scale",
-   "authors": [
-    "Weiyue Li",
-    "Minda Zhao",
-    "Weixuan Dong",
-    "Jiahui Cai",
-    "Yuze Wei",
-    "Michael Pocress",
-    "Yi Li",
-    "Wanyan Yuan",
-    "Xiaoyue Wang",
-    "Ruoyu Hou",
-    "Kaiyuan Lou",
-    "Wenqi Zeng",
-    "Yutong Yang",
-    "Yilun Du",
-    "Mengyu Wang"
-   ],
-   "abstract": "Large language models (LLMs) are increasingly used as automated evaluators, yet prior works demonstrate that these LLM judges often lack consistency in scoring when the prompt is altered. However, the effect of the grading scale itself remains underexplored. We study the LLM-as-a-judge problem by comparing two kinds of raters: humans and LLMs. We collect ratings from both groups on three scales and across six benchmarks that include objective, open-ended subjective, and mixed tasks. Using intraclass correlation coefficients (ICC) to measure absolute agreement, we find that LLM judgments are not perfectly consistent across scales on subjective benchmarks, and that the choice of scale substantially shifts human-LLM agreement, even when within-group panel reliability is high. Aggregated over tasks, the grading scale of 0\u20135 yields the strongest human-LLM alignment. We further demonstrate that pooled reliability can mask benchmark heterogeneity and reveal systematic subgroup differences in alignment across gender groups, strengthening the importance of scale design and sub-level diagnostics as essential components of LLM-as-a-judge protocols.",
-   "published": "2026-09-08",
-   "venue": "npj Artificial Intelligence",
-   "dois": [
-    "10.1038/s44387-026-00153-8"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s44387-026-00153-8",
-    "PDF": "https://www.nature.com/articles/s44387-026-00153-8_reference.pdf"
-   },
-   "score": 10,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-76355-0",
-   "title": "Deep learning recognises antibiotic modes of action from brightfield images",
-   "authors": [
-    "Daniel Krentzel",
-    "Kelvin Kho",
-    "Julienne Petit",
-    "Nassim Mahtal",
-    "Thomas Delerue",
-    "Max E. Huber",
-    "Agn\u00e8s Zettor",
-    "Jeanne Chiaravalli",
-    "Spencer L. Shorte",
-    "Mark Br\u00f6nstrup",
-    "Anne Marie Wehenkel",
-    "Ivo Gomperts Boneca",
-    "Christophe Zimmer"
-   ],
-   "abstract": "Abstract The antimicrobial resistance crisis urgently calls for antibiotics with novel modes of action (MoAs). While growth inhibition assays can identify antibiotic molecules, they miss promising compounds below inhibitory concentrations and cannot reveal their MoA. Imaging-based profiling of drug-treated bacteria can inform on MoA, but current approaches generally require fluorescent labelling and/or inhibitory concentrations and it remains unclear whether compounds with novel MoAs can be robustly detected. Here, we demonstrate a deep learning approach to recognise antibiotic MoAs from unlabelled images. We train a convolutional neural network to predict treatment conditions from brightfield images of Escherichia coli exposed to antibiotics covering eight MoAs. Our approach can detect drug exposure at subinhibitory concentrations and allows near-perfect MoA recognition, even when trained on only eight images per treatment condition. Previously unseen compounds are assigned to their correct MoA with good accuracy if the MoA is represented in the training data, and our method can robustly detect MoA novelty in five out of six considered MoAs, enabling microscopy-based identification of new antibiotic classes. We also achieve near-perfect MoA recognition in Klebsiella pneumoniae , suggesting applicability to other species. Our approach complements growth inhibition assays and is poised to improve the search for innovative antibiotic compounds.",
-   "published": "2026-09-08",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-76355-0"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-76355-0",
-    "PDF": "https://www.nature.com/articles/s41467-026-76355-0_reference.pdf"
-   },
-   "score": 9,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77627-5",
-   "title": "Interpretable machine learning enables de novo mapping of cell type-specific RNA splicing regulation from scRNA-seq data",
-   "authors": [
-    "Xuerui Yang",
-    "Xianke Xiang"
-   ],
-   "abstract": "Context-dependent regulation of alternative splicing, largely mediated by RNA-binding proteins, is a key post-transcriptional mechanism shaping diverse biological processes. Experimental approaches for probing splicing regulation, such as crosslinking-immunoprecipitation assays and RNA-binding protein perturbations, suffer from low throughput, poor physiological relevance, and bulk resolution that overlooks cellular heterogeneity. Here, we present CASREL, a machine learning framework that reconstructs candidate regulatory circuitry between RNA-binding proteins and alternative splicing directly from single-cell RNA sequencing data without reliance on prior protein-RNA binding annotations. CASREL integrates ensemble learning with model interpretation based on Shapley additive explanations to infer associations between RNA-binding proteins and alternative splicing, leveraging distinctive features of single-cell splicing profiles, including polarized isoform usage, minimal averaging of regulatory programs, and resilience to expression noise. Applications across diverse tissues and cell types demonstrate its robustness, accuracy, and biological relevance, supporting CASREL as an effective method for de novo mapping of putative cell-specific RNA splicing regulation in physiological contexts.",
-   "published": "2026-09-08",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77627-5"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77627-5",
-    "PDF": "https://www.nature.com/articles/s41467-026-77627-5_reference.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77665-z",
-   "title": "Deep learning CT signature for predicting early liver metastases in pancreatic ductal adenocarcinoma",
-   "authors": [
-    "Ben Zhao",
-    "Zhifang Gong",
-    "Wenbo Xiao",
-    "Ming Chen",
-    "Shan Huang",
-    "Liwen Zhu",
-    "Tianyi Xia",
-    "Yingxin Sun",
-    "Wentao Yang",
-    "Mengqiu Liu",
-    "Shuai Ming",
-    "Yaoyao Yu",
-    "Ridong Li",
-    "Zixin Xiao",
-    "Xiaoxuan Xu",
-    "Huayu Chen",
-    "Yang Song",
-    "Tianyu Tang",
-    "Chunqiang Lu",
-    "Di Chang",
-    "Zebin Xiao",
-    "Yuancheng Wang",
-    "Ying Liu",
-    "Jing Ye",
-    "Yunjun Yang",
-    "Wei Wei",
-    "GuangQuan Zhou",
-    "Qi Zhang",
-    "Shenghong Ju"
-   ],
-   "abstract": "Accurately predicting the risk of early liver metastases (ELM) and identifying patients who are most likely to benefit from neoadjuvant therapy (NAT) are critical for pancreatic ductal adenocarcinoma (PDAC). Here, we develop a Mamba-based predictive model that integrates imaging features from both the primary pancreatic tumor and the liver to assess the risk of ELM. The model is evaluated in a multi-institutional cohort of 1063 PDAC patients and demonstrates robust performance in predicting ELM (AUCs: 0.806-0.890). Besides, model-defined high-risk patients exhibit significantly shorter progression-free survival (PFS: HR = 1.93, p < 0.001) and overall survival (OS: HR = 1.89, p < 0.001). Notably, NAT confers significant OS benefits in model-defined high-risk patients (17.4 vs. 34.1 months; p < 0.001), even after propensity score matching (p = 0.004), while no survival benefit occurs in low-risk patients. Radiotranscriptomic analyses further reveal relative biological aggressiveness in the high-risk group. Overall, our proposed Mamba-based framework enables accurate prediction of ELM and may serve as a clinically actionable tool for identifying PDAC patients most likely to benefit from NAT. Predicting the risk of early liver micrometastases (ELM) is crucial for identifying patients who are most likely to benefit from neoadjuvant therapy (NAT) in pancreatic ductal adenocarcinoma (PDAC) yet most deep learning models focus mainly on primary tumours. Here, the authors show that the non-invasive Mamba based model is able to integrate multi-phase spatiotemporal CT imaging features from both the primary pancreatic tumour and liver regions to predict the risk of ELM in PDAC.",
-   "published": "2026-09-08",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77665-z"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77665-z",
-    "PDF": "https://www.nature.com/articles/s41467-026-77665-z_reference.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
    "id": "10.1109/tia.2026.3731545",
    "title": "Integrated Power\u2013Communication Framework for BESS Scheduling in Multi-Community Active Distribution Networks",
    "authors": [
@@ -39824,36 +40294,6 @@
    "graph": false,
    "date_checked": true,
    "date_q": 2
-  },
-  {
-   "id": "arxiv:2606.11803",
-   "title": "SwarmSense-DNN: A Trustworthy and Decentralized Neural Framework for Proactive Anomaly Defense in Consumer IoT",
-   "authors": [
-    "Jing Yang",
-    "Vijay Govindarajan",
-    "Saad Arif",
-    "Xu Xu",
-    "Mohamed Kallel",
-    "Zaffar Ahmed Shaikh",
-    "Zhe Liu",
-    "Chunhong Yuan",
-    "Lip Yee Por"
-   ],
-   "abstract": "The rapid growth of consumer IoT devices has introduced unprecedented challenges in trustworthy anomaly detection against AI-enabled cyber threats, requiring real-time, privacy-preserving, and scalable defense mechanisms. Traditional centralized strategies face critical limitations, including communication bottlenecks, single points of failure, and privacy vulnerabilities when processing distributed consumer data. We propose SwarmSense-DNN, a novel decentralized neural framework employing swarm intelligence for secure, cooperative anomaly detection across distributed IoT environments. The framework integrates autonomous agents with deep neural networks to form a self-organizing defense system that detects evolving anomalies without centralized coordination. It utilizes hierarchical federated learning with graph neural networks and attention mechanisms to capture local and global anomaly behaviors while ensuring data privacy. Extensive experiments demonstrate SwarmSense-DNN's superior performance: it achieves 95.44% average detection accuracy across five benchmark datasets while reducing communication overhead by 67%. The framework maintains robust resilience against adversarial threats through differential privacy safeguards and demonstrates strong fault tolerance under node failures and AI-enabled attacks.",
-   "published": "2026-06-10",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2606.11803"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2606.11803v1",
-    "PDF": "https://arxiv.org/pdf/2606.11803v1"
-   },
-   "added": "2026-11-20T00:39+00:00",
-   "fl": true,
-   "tab": "preprint",
-   "graph": true
   },
   {
    "id": "10.1109/tdsc.2026.3701838",
