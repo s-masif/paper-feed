@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:07+00:00",
+ "updated": "2026-12-09T03:47+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -477,9 +477,58 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-08",
+ "crossref_created": "2026-12-09",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.12730",
+   "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
+   "authors": [
+    "Zhixiang Wang",
+    "Zhengwei Ni",
+    "Qian Wang"
+   ],
+   "abstract": "Federated learning allows Internet of Things (IoT) devices to train a shared classifier without centralizing raw data. Differences in local class distributions and partial device participation make class supervision incomplete and variable across communication rounds. Shared class prototypes can supplement local supervision, but their effect on classifier training differs from their direct use at inference. We propose FedCMK, which integrates prototype-guided classifier training with residual decision correction. During local training, entropy-scaled prototype-similarity scores, weighted by prototype quality scores, are added to the linear classifier's logits. The combined logits receive classification supervision and label-masking distillation from a round-start global teacher and a client-private exponential moving average teacher. The linear classifier retains independent cross-entropy supervision. Additional losses align features with their class prototypes and classify features using prototype similarities. At inference, prototype scores are scaled by the normalized entropy of the classifier's predicted probabilities and added to its logits, without prototype-quality weighting or teacher models. Experiments on MNIST, CIFAR-10, and CIFAR-100 under label skew and partial participation show competitive accuracy against representative federated learning baselines. Paired ablations in representative settings show that complete prototype-related training improves linear-classifier accuracy and accounts for most of the average gain over the prototype-free model, with smaller additional gains from inference-time residual correction. Same-sample analysis reveals complementary classifier and prototype-based predictions, with net gains determined by corrected errors minus disrupted correct predictions.",
+   "published": "2026-12-08",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.12730"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.12730v1",
+    "PDF": "https://arxiv.org/pdf/2612.12730v1"
+   },
+   "added": "2026-12-09T03:47+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.12487",
+   "title": "A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter",
+   "authors": [
+    "Chuyang Sun",
+    "Zhicheng Xu",
+    "Sirui Chen",
+    "Hongbing Cheng"
+   ],
+   "abstract": "FLAME aims to filter malicious directions in federated learning, yet our geometric and empirical audit shows it structurally collapses into a norm filter. This hidden bias creates an illusion of security, excluding large-norm honest clients while admitting subtle backdoors across diverse settings. We further distill a concise audit protocol.",
+   "published": "2026-12-08",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.12487"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.12487v1",
+    "PDF": "https://arxiv.org/pdf/2612.12487v1"
+   },
+   "added": "2026-12-09T03:47+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
   {
    "id": "arxiv:2612.10914",
    "title": "FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning",
@@ -686,6 +735,259 @@
    "added": "2026-12-08T06:07+00:00",
    "fl": true,
    "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.11932",
+   "title": "Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning",
+   "authors": [
+    "Mujtaba Nazari",
+    "Arslan Bisharat",
+    "Khushboo Bhadauria",
+    "Ihab Al-Shaikhli",
+    "Peter Lars Dordal",
+    "Yasin Silva",
+    "Tamer Abuhmed",
+    "Mohammed Abuhamad"
+   ],
+   "abstract": "Federated learning (FL) is mainly designed to train a single model architecture across many clients. An attacker who controls a few of these clients can inject a backdoor into the global update, which every client then receives. Robust aggregation defenses attempt to counter this threat by inspecting client updates using metrics such as norms, similarity, and pairwise distances. However, these metrics often fail to distinguish malicious from benign updates because a poisoned update can be statistically indistinguishable from a benign one. A backdoor reaches every client because all clients compute their features with the same backbone, so a trigger changes every client's features in the same way. We introduce Babel-FL, an FL design in which the server partitions the clients into groups and assigns each group a different pretrained backbone. Clients keep their backbone frozen, and all clients train and share a single classification head, the final layer that maps features to classes. The backbones produce embeddings of the same size, but each encodes the same input in a distinct feature representation. Therefore, a backdoor learned through the attackers' backbones does not transfer to clients on other backbones. We evaluate Babel-FL with twelve ImageNet backbones, fifty clients (ten malicious), seven datasets, and six data- and model-poisoning attacks. The baseline is a single backbone under FedAvg and eight defense methods. In this setting, BadNets and the update-scaling attacks reach an attack success rate (ASR) of 64-100%, and no defense method stops all six attacks. In Babel-FL with plain FedAvg, the ASR of benign clients on attacker-free backbones exceeds that of a poisoning-free run by at most 2.1 percentage points. Under update scaling, the gap is at most 5.0 percentage points. Benign clients that share a backbone with attackers remain exposed.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.11932"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.11932v1",
+    "PDF": "https://arxiv.org/pdf/2612.11932v1"
+   },
+   "added": "2026-12-09T03:47+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.11430",
+   "title": "Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs",
+   "authors": [
+    "Shakib Komasi",
+    "Saadat Izadi",
+    "Mahmood Ahmadi"
+   ],
+   "abstract": "Federated learning (FL) enables intrusion-detection models to be trained across distributed IoT and IIoT sites without centralizing raw traffic, but practical deployment depends on more than detection accuracy. In the FL-IDS literature, labels such as communication-efficient, lightweight, resource-aware, and deployment-ready often refer to different cost quantities, and reductions in one component may shift overhead to another. This paper conducts a targeted comparative evidence analysis of 11 FL-IDS studies selected for explicit deployment- or efficiency-oriented mechanisms and sufficient cost evidence. We decompose deployment cost into local training, communication, storage, inference, energy, and security/privacy overhead, distinguish direct measurements from numerical proxies, analytically derived relations, qualitative claims, and unreported quantities, and analyze mechanism-specific effects for feature reduction, quantization, sparsification, client selection, clustering, knowledge distillation, and lightweight models. Within the selected corpus, communication is the most frequently substantiated cost dimension, whereas energy and physical-hardware evidence are much less common. Several mechanisms reduce payload or participation while adding local computation, storage, metadata, or convergence cost, and reported percentage reductions are often not directly comparable because baselines and accounting protocols differ. The resulting claim-to-evidence framework supports technically valid deployment comparisons without collapsing heterogeneous costs into a single score.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.11430"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.11430v1",
+    "PDF": "https://arxiv.org/pdf/2612.11430v1"
+   },
+   "added": "2026-12-09T03:47+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.11132",
+   "title": "Selected-Sequence Simulation",
+   "authors": [
+    "Onur G\u00fcnl\u00fc",
+    "Matthieu Bloch"
+   ],
+   "abstract": "We study the selected-sample simulation problem, in which two terminals observe a fixed number of independent and identically distributed (i.i.d.) common samples with known distribution $p$, while one terminal transmits the index of a sample to the other to simulate a new distribution $q$, only known to the transmitting terminal. This setting is motivated by stochastic compression with side information, including federated learning scenarios, in which a client 1) selects the index of a sample in a list of shared samples generated according to a server-side proposal distribution $p$; and 2) communicates only the selected index to the server. When distributions $p$ and $q$ have finite supports, $q$ is absolutely continuous w.r.t. $p$, and the common samples are i.i.d. sequences of length $n$, the logarithm of the required number of samples to approximate $q$ in total variation is on the order of $nD(q\\|p)$, where $D(\\cdot\\|\\cdot)$ is the Kullback-Leibler divergence. We also characterize the exact second-order term and establish a strong converse. We finally consider a noisy channel extension of the problem and establish a first-order result.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.11132"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.11132v1",
+    "PDF": "https://arxiv.org/pdf/2612.11132v1"
+   },
+   "added": "2026-12-09T03:47+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.11023",
+   "title": "Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks",
+   "authors": [
+    "Ali Hanif",
+    "Nour Kouzayha",
+    "Hesham ElSawy",
+    "Tareq Y. Al-Naffouri"
+   ],
+   "abstract": "Conventional beamforming schemes for terrestrial communications rely on instantaneous channel state information (iCSI) and solving complex nonconvex optimization problems. However, acquiring reliable iCSI in low Earth orbit (LEO) satellite communication is challenging owing to severe signal attenuation, long propagation delay, and short coherence time. Existing deep learning (DL)-based LEO beamforming approaches typically rely on iCSI prediction and centralized processing, which can be unreliable because they depend on channel correlation and are difficult to scale with network size. In this paper, we develop statistical CSI (sCSI)-based learning frameworks for hybrid beamforming in cooperative multi-LEO satellite networks. First, we propose a DL-aided centralized beamforming approach that directly designs digital beamformers from locally constructed analog beamformers and sCSI, avoiding iCSI acquisition, channel prediction, and iterative online optimization. To enable scalable distributed implementation, the centralized framework is further extended through vertical federated learning (VFL) and horizontal federated learning (HFL). The VFL framework jointly trains satellite-specific models using a globally evaluated sum rate objective while enabling fully local inference. The HFL framework further reduces communication overhead by restricting information exchange to model parameters only and employs a locally computable interference-aware beamforming objective. Numerical results demonstrate that the proposed learning-based beamforming schemes achieve similar performance while avoiding iCSI acquisition or channel prediction and reducing design complexity and communication overhead significantly relative to centralized and distributed optimization-based benchmarks, providing favorable scalability for large cooperative LEO satellite networks.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.11023"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.11023v1",
+    "PDF": "https://arxiv.org/pdf/2612.11023v1"
+   },
+   "added": "2026-12-09T03:47+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.11455",
+   "title": "Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views",
+   "authors": [
+    "Yin-Kuan Liang",
+    "Yan Gao",
+    "Yang Long"
+   ],
+   "abstract": "AI models increasingly operate as distributed components with different architectures and internal representations. Vertical Federated Graph Learning (VFGL) provides a concrete setting: parties hold private graph views over aligned entities, while existing methods commonly collaborate through intermediate representations. This can be restrictive when independently trained predictors lack compatible latent interfaces. We instead enable collaboration through task-compatible output distributions while keeping internal representations local. Prediction space determines what can be shared, whereas topology determines which predictors participate and where their predictions can flow. We formulate this problem as sparse peer-to-peer topology learning and propose Topology-Adaptive Decentralized Vertical Federated Graph Learning (TA-DVFG). Using held-out validation predictions, an active party evaluates feasible graph extensions by post-consensus deployment performance. At inference, parties exchange class distributions only over selected links and perform reliability-aware consensus. On ACM Hard, TA-DVFG reaches 85.54% mean accuracy using 5.2 selected links, compared with 75.52% for the 105-link Full Mesh. Results across controlled HGB settings and heterogeneous MovieLens predictors further demonstrate a favorable communication--performance trade-off. Direct subset selection remains a lower-cost alternative for active-only aggregation. Peer exchange improves local predictions relative to disabling messages, although direct broadcast and recipient-specific mixtures can yield higher local or joint utility. These results characterize sparse prediction topology as a deployment mechanism for heterogeneous vertical graph-view predictors.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.11455"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.11455v1",
+    "PDF": "https://arxiv.org/pdf/2612.11455v1"
+   },
+   "note": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track",
+   "added": "2026-12-09T03:47+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": true
+  },
+  {
+   "id": "10.1038/s42256-026-01367-w",
+   "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+   "authors": [
+    "Taoyong Cui",
+    "Zihan Wang",
+    "Zhengyang Wang",
+    "Xin Sun",
+    "Tong Wang"
+   ],
+   "abstract": "",
+   "published": "2026-12-07",
+   "venue": "Nature Machine Intelligence",
+   "dois": [
+    "10.1038/s42256-026-01367-w"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s42256-026-01367-w",
+    "PDF": "https://doi.org/10.64898/2026.03.18.712561"
+   },
+   "score": 8,
+   "added": "2026-12-09T03:47+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s42256-026-01347-0",
+   "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+   "authors": [
+    "Wenshuo Qin",
+    "Leyla I\u015f\u0131k"
+   ],
+   "abstract": "Humans recognize social interactions from visual input, yet the underlying computations remain unknown, and social interaction recognition is challenging for advanced deep neural networks (DNNs). Here we hypothesized that three-dimensional (3D) pose information explains human social judgements and that this information is largely absent from most vision DNNs. To test these hypotheses, we used a pose and depth estimation pipeline to extract 3D body joint positions from short video clips. We compared the ability of these body joints and embeddings from over 350 vision DNNs to predict human social judgements of these videos. We found that body joints predicted social judgements better than most DNNs. We then reduced the 3D body joints to a compact feature set describing the 3D position and direction of people in the videos. This compact 3D feature set captured nearly all the prediction performance of the body joints, whereas its two-dimensional counterpart did not. These minimal 3D features also predicted the extent to which DNNs aligned with human social judgements and significantly improved their performance. Finally, a behavioural experiment with controlled, synthetic videos provided causal evidence that these 3D features shape human social judgements. Together, these findings demonstrate that human social perception is shaped by simple 3D pose information.",
+   "published": "2026-12-07",
+   "venue": "Nature Machine Intelligence",
+   "dois": [
+    "10.1038/s42256-026-01347-0"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s42256-026-01347-0",
+    "PDF": "https://www.nature.com/articles/s42256-026-01347-0.pdf"
+   },
+   "score": 8,
+   "added": "2026-12-09T03:47+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s42256-026-01354-1",
+   "title": "What makes a good research-oriented large language model?",
+   "authors": [
+    "Haoling Zhang",
+    "Jesper N. Tegner"
+   ],
+   "abstract": "",
+   "published": "2026-12-07",
+   "venue": "Nature Machine Intelligence",
+   "dois": [
+    "10.1038/s42256-026-01354-1"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s42256-026-01354-1"
+   },
+   "score": 8,
+   "added": "2026-12-09T03:47+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79906-7",
+   "title": "AI-enabled reasoning bridges the realization gap for computationally designed electrocatalysts",
+   "authors": [
+    "Xingyu Wang",
+    "Xinyue Wang",
+    "Shijia Li",
+    "Yuanjun Chen",
+    "Ziyun Wang"
+   ],
+   "abstract": "Computational screening can now propose thousands of candidate catalysts, but converting such predictions into materials that can be made in the laboratory remains difficult, and this gap limits the experimental validation of computational catalyst design. Here we show that combining data-driven screening with rule-constrained chemical reasoning narrows this gap. We couple a graph neural network (GNN), a machine-learning model that predicts adsorption energetics directly from atomic structure, with a large language model (LLM) trained to follow physicochemical synthesis rules extracted from the electrocatalysis literature. The GNN screens 3,927 bimetallic surfaces using density functional theory-derived descriptors of carbon\u2013carbon coupling and ethylene selectivity and prioritizes CuHf for experimental assessment; the rule-constrained model then infers a synthesis route that avoids direct co-reduction of two metals with widely different reduction potentials. The resulting CuHf catalyst reaches an ethylene Faradaic efficiency of 63% \u00b1 2% and an energy efficiency of 21% \u00b1 1% at 300 mA cm \u22122 in acidic electrolyte, competitive with previously reported acidic CO 2 reduction electrodes.",
+   "published": "2026-12-07",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79906-7"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79906-7",
+    "PDF": "https://www.nature.com/articles/s41467-026-79906-7_reference.pdf"
+   },
+   "score": 10,
+   "added": "2026-12-09T03:47+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": true
+  },
+  {
+   "id": "10.1038/s41467-026-80218-z",
+   "title": "Electrophysiology-calibrated optical sensing enables wearable, multimodal monitoring of myoelectric activity and proteins in sweat",
+   "authors": [
+    "Youjiang Zhao",
+    "Linqi Shi",
+    "Guixing Wang",
+    "Xijian Qian",
+    "Zuyao Wang",
+    "Shenfei Zong",
+    "Lei Wu",
+    "Kuo Yang",
+    "Zhuyuan Wang"
+   ],
+   "abstract": "Wearable optical sensors hold promise for non-invasive disease monitoring through the detection of low-abundance proteins in sweat. However, tissue deformation and motion under wearing conditions introduce persistent perturbations to optical signals, particularly those utilizing surface-enhanced Raman spectroscopy, severely limiting detection stability and accuracy. We present an electro-optically integrated wearable sensing platform that uses six-channel MMG-related deformation signals as conformal mechanical references to correct deformation-induced Raman intensity fluctuations. Using tumour necrosis factor-\u03b1 as a model analyte, a detection limit of 3.26 pg mL\u207b\u00b9 was achieved. Deformation correction reduced overall intensity errors under controlled mechanical perturbations and improved the reliability of protein measurements in a pilot on-body study. The platform also records surface electromyographic activity for muscle-activation analysis and gesture recognition. A quercetin-loaded hydrogel microneedle module further enables glucose-responsive and electrically enhanced release. This multimodal approach supports wearable biochemical and muscle-activity monitoring and could be extended to sensing-guided local drug delivery.",
+   "published": "2026-12-07",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-80218-z"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-80218-z",
+    "PDF": "https://doi.org/10.1038/s41467-026-80218-z"
+   },
+   "score": 6,
+   "added": "2026-12-09T03:47+00:00",
+   "fl": false,
+   "tab": "nature",
    "graph": false
   },
   {
@@ -31067,59 +31369,6 @@
    "added": "2026-11-13T20:41+00:00",
    "fl": true,
    "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41586-026-11005-5",
-   "title": "Predicting genome-wide functional constraints with GPN-Star",
-   "authors": [
-    "Chengzhong Ye",
-    "Gonzalo Benegas",
-    "Carlos Albors",
-    "Jianan Canal Li",
-    "Sebastian Prillo",
-    "Peter D. Fields",
-    "Brian Clarke",
-    "Yun S. Song"
-   ],
-   "abstract": "Abstract Genomic language models have emerged as a powerful approach for learning genome-wide functional constraints directly from DNA sequences 1 . However, standard genomic language models adapted from natural language processing often require large model sizes and computational resources, yet still fall short of classical evolutionary models in predictive tasks 2\u20134 . Here we introduce a genomic pretrained network with species tree and alignment representations (GPN-Star), which is a biologically grounded genomic language model featuring a phylogeny-aware architecture that leverages whole-genome alignments and species trees to model evolutionary relationships explicitly. Trained on alignments spanning vertebrate, mammal and primate evolutionary timescales, GPN-Star achieves state-of-the-art performance across a wide range of variant effect prediction tasks in both coding and non-coding regions of the human genome. Analyses across timescales show task-dependent advantages of modelling more recent versus deeper evolution. To demonstrate its potential to advance human genetics, we show that GPN-Star substantially outperforms previous methods in prioritizing pathogenic and fine-mapped genome-wide association study variants, yields strong enrichments of complex trait heritability and improves power in rare variant association testing 5 . Extending beyond humans, we train GPN-Star for five model organisms\u2014 Mus musculus , Gallus gallus , Drosophila melanogaster , Caenorhabditis elegans and Arabidopsis thaliana \u2014demonstrating the robustness and generalizability of the framework. Taken together, these results position GPN-Star as a scalable, powerful and flexible tool for genome interpretation, well suited to leverage the growing abundance of comparative genomics data.",
-   "published": "2026-09-09",
-   "venue": "Nature",
-   "dois": [
-    "10.1038/s41586-026-11005-5"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41586-026-11005-5",
-    "PDF": "https://doi.org/10.1038/s41586-026-11005-5"
-   },
-   "score": 6,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77545-6",
-   "title": "Divergent Multimodal Age-Association Profiles Across the Human Brain",
-   "authors": [
-    "Gal Kepler",
-    "Shlomi Lifshits",
-    "Yaniv Assaf"
-   ],
-   "abstract": "Chronological age accounts for much of the variance in structural brain measures, yet aging is spatially distributed, modality-dependent and often nonlinear, features that conventional T1-only brain-age models overlook. We introduce a population-calibrated, multimodal framework in 2,796 adults that integrates gray-matter volume with diffusion-derived metrics to fit linear and quadratic age-association profiles across cortical and subcortical regions. We define the Age of Structural Transition (AST) as the vertex of the preferred trajectory, marking maximal macrostructural or microstructural refinement before age-related reduction. AST maps show early peaks in sensory-motor cortex and later peaks in association networks. Trajectory-based clustering uncovers distributed co-aging networks that group distant regions by shared multimodal trends rather than anatomy. A regionally stacked predictor improves age estimation (mean absolute error 3.45 years) and yields interpretable spatial importance maps. Sliding-window analyses show that brain-age-gap associations with phenotypes are age-dependent, weak in younger adults and amplified later in life.",
-   "published": "2026-09-09",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77545-6"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77545-6",
-    "PDF": "https://www.nature.com/articles/s41467-026-77545-6_reference.pdf"
-   },
-   "score": 7,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
    "graph": false
   },
   {
@@ -62703,83 +62952,6 @@
     "Publisher": "https://doi.org/10.1109/twc.2025.3639518"
    },
    "added": "2026-11-16T19:41+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tccn.2025.3641517",
-   "title": "Reinforcement Learning-Based Incentive Scheme for Federated Learning in Vehicular Networks",
-   "authors": [
-    "Axida Shan",
-    "Celimuge Wu",
-    "Yangfei Lin",
-    "Lei Zhong",
-    "Jie Li",
-    "Yusheng Ji",
-    "Jing Chen"
-   ],
-   "abstract": "Federated learning (FL) in vehicular networks faces significant challenges due to client nodes\u2019 limited resources and highly dynamic network conditions, which hider active participation and degrade model performance. This paper proposes a novel incentive mechanism that explicitly addresses these challenges by combining a fuzzy logic-based contribution estimation algorithm with a reinforcement learning-based rewarding module. The estimation algorithm evaluates each client\u2019s potential contribution by considering mobility patterns, link quality, and computational capacity, while the rewarding module dynamically adjusts incentives based on both estimated potential and actual performance. The estimation algorithm evaluates each client\u2019s potential contribution by considering mobility patterns, link quality, and computational capacity, while the rewarding module dynamically adjusts incentives based on both estimated potential and actual performance. Extensive simulations on realistic vehicular network scenarios show that our scheme increases client participation by approximately 37% and shortens the average convergence time by about 30 global epoches compared with traditional incentive approaches. These results demonstrate that our method effectively enhances cooperation and model performance in resource-constrained, dynamic vehicular FL environments.",
-   "published": "2025-12-08",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2025.3641517"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2025.3641517"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tccn.2025.3641522",
-   "title": "AchiFL: Efficient Asynchronous Hierarchical Federated Learning via Adaptive Edge Aggregation",
-   "authors": [
-    "Xiangyun Tang",
-    "Ruiqi Peng",
-    "Hao Li",
-    "Tao Zhang",
-    "Xiangwang Hou",
-    "Xiangzhi Liu"
-   ],
-   "abstract": "The rapid growth of unmanned aerial vehicles (UAVs) has increased the demand for secure and efficient training of Artificial General Intelligence models. The Low Altitude Economy (LAE), including precision agriculture, urban mobility, and logistics, further emphasizes the need for efficient machine learning frameworks due to the large volumes of heterogeneous data generated by UAVs and constraints in communication bandwidth and energy. In response, Federated Learning (FL) has emerged as a promising solution, offering privacy-preserving capabilities while enabling collaborative model training across distributed devices. This paper introduces an efficient Asynchronous Hierarchical Federated Learning (AHFL) framework, called AchiFL, which supports asynchronous model uploads by dynamically adjusting the clock and clusters clients with similar data distributions for hierarchical aggregation. Although the existing AHFL architecture mitigates prolonged server wait times through asynchronous clocks and alleviates communication bottlenecks via hierarchical aggregation, it remains susceptible to performance degradation due to convergence delays and data heterogeneity at the edge layers. To tackle these challenges, AchiFL incorporates a two-phase optimization approach. First, a clustering-based gradient pruning mechanism groups clients with similar data distributions under edge servers and resolves gradient conflicts using directional pruning and amplification, thereby accelerating convergence under non-Independent and Identically Distributed (non-IID) conditions. Furthermore, through rigorous proof, we identify the key metrics influencing model performance and convergence. By integrating model obsolescence, prediction accuracy, and client participation, we quantify the obsolescence effect at the edge servers and establish a dynamic edge weight penalty mechanism. This mechanism enables adaptive re-weighting of the edge models during the global aggregation process. Extensive experiments show that AchiFL achieves an accuracy improvement of 3.10% to 13.23% on non-IID datasets.",
-   "published": "2025-12-08",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2025.3641522"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2025.3641522"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/ton.2025.3636809",
-   "title": "Cooperative Decentralized Backdoor Attacks on Vertical Federated Learning",
-   "authors": [
-    "Seohyun Lee",
-    "Wenzhi Fang",
-    "Anindya Bijoy Das",
-    "Seyyedali Hosseinalipour",
-    "David J. Love",
-    "Christopher G. Brinton"
-   ],
-   "abstract": "Federated learning (FL) is vulnerable to backdoor attacks, where adversaries alter model behavior on target classification labels by embedding triggers into data samples. While these attacks have received considerable attention in horizontal FL, they are less understood for vertical FL (VFL), where devices hold different features of the samples, and only the server holds the labels. In this work, we propose a novel backdoor attack on VFL which (i) does not rely on gradient information from the server and (ii) considers potential collusion among multiple adversaries for sample selection and trigger embedding. Our label inference model augments variational autoencoders with metric learning, which adversaries can train locally. A consensus process over the adversary graph topology determines which datapoints to poison. We further propose methods for trigger splitting across the adversaries, with an intensity-based implantation scheme skewing the server towards the trigger. Our convergence analysis reveals the impact of backdoor perturbations on VFL indicated by a stationarity gap for the trained model, which we verify empirically as well. We conduct experiments comparing our attack with recent backdoor VFL approaches, finding that ours obtains significantly higher success rates for the same main task performance despite not using server information. Additionally, our results verify the impact of collusion on attack performance.",
-   "published": "2025-12-08",
-   "venue": "IEEE Transactions on Networking",
-   "dois": [
-    "10.1109/ton.2025.3636809"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ton.2025.3636809",
-    "PDF": "https://arxiv.org/pdf/2501.09320"
-   },
-   "added": "2026-11-16T19:07+00:00",
    "fl": true,
    "tab": "ieee-tx",
    "graph": false
