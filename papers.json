@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:16+00:00",
+ "updated": "2026-12-12T09:39+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -371,7 +371,11 @@
   "10.1109/tnsm.2026.3762507": "2026-12-11",
   "10.1109/tp.2026.3762031": "2026-12-11",
   "10.1109/tsc.2026.3761335": "2026-12-11",
-  "10.1109/tp.2026.3760941": "2026-12-11"
+  "10.1109/tp.2026.3760941": "2026-12-11",
+  "10.1109/tnse.2026.3762183": "2026-12-12",
+  "10.1109/tmc.2026.3762468": "2026-12-12",
+  "10.1109/tdsc.2026.3762489": "2026-12-12",
+  "10.1109/tmc.2026.3762740": "2026-12-12"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -486,9 +490,140 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-11",
+ "crossref_created": "2026-12-12",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1109/tnse.2026.3762183",
+   "title": "SLRMU: A Communication-Efficient Unlearning Method with Rekeying and Margin Suppression for Federated Split Learning",
+   "authors": [
+    "Jie Chen",
+    "Xiaolong Xu",
+    "Haolong Xiang",
+    "Shucun Fu",
+    "Muhammad Bilal",
+    "Mohammed Khaled Ameen"
+   ],
+   "abstract": "",
+   "published": "2026-12-11",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Network Science and Engineering",
+   "dois": [
+    "10.1109/tnse.2026.3762183"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tnse.2026.3762183"
+   },
+   "added": "2026-12-12T09:39+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3762468",
+   "title": "Mixture of Experts for Personalized Federated Learning under Mixture Data Distributions in Edge Computing Networks",
+   "authors": [
+    "Guozeng Xu",
+    "Xiuhua Li",
+    "Jinlong Hao",
+    "Qiang He",
+    "Xiaofei Wang",
+    "Victor C. M. Leung"
+   ],
+   "abstract": "",
+   "published": "2026-12-11",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3762468"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3762468"
+   },
+   "added": "2026-12-12T09:39+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tdsc.2026.3762489",
+   "title": "BR-FL: Provably Byzantine-Resilient Federated Learning Against Malicious Clients and Servers",
+   "authors": [
+    "Senmao Qi",
+    "Hao Ma",
+    "Yifei Zou",
+    "Yuan Yuan",
+    "Peng Li",
+    "Falko Dressler",
+    "Dongxiao Yu"
+   ],
+   "abstract": "",
+   "published": "2026-12-11",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Dependable and Secure Computing",
+   "dois": [
+    "10.1109/tdsc.2026.3762489"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tdsc.2026.3762489"
+   },
+   "added": "2026-12-12T09:39+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3762740",
+   "title": "Dropout-Resilient Federated K-Means with Recalibration of Differential Privacy Noise",
+   "authors": [
+    "Jong Wook Kim",
+    "Beakcheol Jang",
+    "Sae-Hong Cho"
+   ],
+   "abstract": "",
+   "published": "2026-12-11",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3762740"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3762740"
+   },
+   "added": "2026-12-12T09:39+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79929-0",
+   "title": "High-order tensor neural network for iteration-free structure relaxation",
+   "authors": [
+    "Shaobo Yu",
+    "Haoting Zhang",
+    "Yu Han",
+    "Zhennan Zhang",
+    "Zhiyue Guo",
+    "Junjie Wang",
+    "He Gao",
+    "J F Sun"
+   ],
+   "abstract": "Structure relaxation is important for the discovery of new materials, yet conventional ab initio optimization remains a major bottleneck in high-throughput screening workflows. Machine learning potentials have accelerated relaxation, but still rely on iterative optimization and DFT force labels. Here we present HotRelax, a high-order tensor message-passing neural network for one-shot, end-to-end prediction of relaxed structures. Trained directly on paired unrelaxed and relaxed structures, HotRelax requires no DFT force labels and predicts relaxed structures in a single forward pass, without iterative inference or post-processing. Across five diverse datasets spanning 3D bulk crystals, 2D materials and catalysts, HotRelax achieves accuracy comparable to state-of-the-art models while maintaining a compact model size and efficient inference. DFT calculations show that its predictions are close in energy to DFT-relaxed structures. In catalytic workflows, HotRelax also improves the accuracy and generalization of relaxed-state energy prediction models. These results support HotRelax as an efficient framework to accelerate high-throughput materials discovery.",
+   "published": "2026-12-11",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79929-0"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79929-0",
+    "PDF": "https://doi.org/10.1038/s41467-026-79929-0"
+   },
+   "score": 9,
+   "added": "2026-12-12T09:39+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
   {
    "id": "arxiv:2612.16802",
    "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
@@ -817,6 +952,182 @@
    },
    "score": 12,
    "added": "2026-12-11T09:16+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-80285-2",
+   "title": "SPROUT: a user-friendly and scalable toolkit for multi-class segmentation of volumetric images",
+   "authors": [
+    "Yichen He",
+    "Marco Camaiti",
+    "Lucy E. Roberts",
+    "James M. Mulqueeney",
+    "Eleftherios Ioannou",
+    "Marius Didziokas",
+    "Anjali Goswami"
+   ],
+   "abstract": "The manual segmentation of fine-grained, multi-class structures from 3D volumetric data remains a labour-intensive and subjective process. Furthermore, the transition to full automation is frequently hindered by the scarcity of annotated training data and the challenge of adapting complex AI models to specialised biomedical datasets. Here, we introduce SPROUT, an accessible and interpretable framework that uses expert knowledge of image intensity, connectivity and morphology to generate reproducible segmentations without training data. Its adaptive design facilitates parameter reuse across structurally related datasets, supporting both interactive 3D editing and scalable batch processing through an open-source Python library and interactive graphical interface, which can lower the technical barrier for domain experts. We applied the framework to datasets spanning different imaging modalities, anatomical complexities and specimen poses, demonstrating its applicability across selected 2D and 3D tasks. Together with the release of these curated datasets, quantitative benchmarking clarifies how SPROUT and alternative paradigms trade off accuracy against the manual interaction and training data they require. Finally, we show that SPROUT\u2019s results can serve as prompts for interactive AI frameworks, illustrating the potential for synergistic, hybrid segmentation workflows.",
+   "published": "2026-12-10",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-80285-2"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-80285-2",
+    "PDF": "https://www.nature.com/articles/s41467-026-80285-2_reference.pdf"
+   },
+   "score": 7,
+   "added": "2026-12-12T09:39+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-80211-6",
+   "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+   "authors": [
+    "Kexin Zhang",
+    "Yuanyuan Ma",
+    "Jiale Yu",
+    "Huiting Luo",
+    "J. Y. Lin",
+    "Yifan Qin",
+    "Xiangcheng Li",
+    "Qian Jiang",
+    "Fang Bai",
+    "Jiayi Dou",
+    "Jie Zheng",
+    "Jingyi Yu",
+    "Liping Sun"
+   ],
+   "abstract": "Accurate prediction of protein-ligand complexes remains a central challenge in structural biology. Traditional methods are often computationally inefficient and prone to local minima, while deep learning approaches struggle to capture structural flexibility and physical plausibility. We present PhysDock, a physics-guided diffusion model that integrates (i) all-atom diffusion to model ligand flexibility and protein precision-flexibility (i.e., conformational adjustments); (ii) physical priors as diffusion conditioning, alongside two-phase physics guidance during the denoising diffusion to ensure physical plausibility. PhysDock achieves state-of-the-art performance on redocking benchmarks and outperforms leading models by 15% on more challenging cross-docking tasks. Demonstrating practical utility, PhysDock resolves cannabinoid receptor selectivity across diverse molecules, with accuracy matching experimental observations. It also distinguishes most drug candidates from weak binders in virtual screening of TrkC kinase and identifies candidates with structural insights. PhysDock offers a versatile framework for protein-ligand complex prediction, with potential to accelerate structure-based drug discovery.",
+   "published": "2026-12-10",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-80211-6"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-80211-6",
+    "PDF": "https://doi.org/10.1038/s41467-026-80211-6"
+   },
+   "score": 9,
+   "added": "2026-12-12T09:39+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79665-5",
+   "title": "Workload composition smooths aggregate power demand but leaves short-horizon ramping elevated in AI data centers",
+   "authors": [
+    "Subir Majumder",
+    "Minlan Yu",
+    "Le Xie"
+   ],
+   "abstract": "The grid impacts of emerging large electricity loads cannot be inferred from annual electricity use alone, because power-system operation and planning also depend on how electricity demand varies over time. This issue is particularly relevant for artificial intelligence (AI) data centers. Using a trace-calibrated model of graphics processing unit (GPU) power demand in a data center serving both batch and inference workloads, we find that as the inference share of total GPU work increases, the coefficient of variation of GPU power follows a U-shaped pattern, whereas the short-horizon ramp rate follows a hump-shaped pattern. At intermediate workload mixes, queued batch jobs use GPU capacity left idle by fluctuating inference demand, thereby smoothing aggregate GPU power. Short-horizon ramping, by contrast, initially increases with the inference share because inference workloads produce larger ramps than batch workloads for equivalent amounts of GPU work, while changes in batch and inference power only partially offset one another. At higher inference workload shares, however, finite GPU capacity can prevent all inference demand from being served, so the aggregate ramp rate peaks at an intermediate share and then declines. Changes in AI data center workload composition can therefore reduce one dimension of GPU power variability while increasing another.",
+   "published": "2026-12-10",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79665-5"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79665-5",
+    "PDF": "https://www.nature.com/articles/s41467-026-79665-5_reference.pdf"
+   },
+   "score": 8,
+   "added": "2026-12-12T09:39+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79610-6",
+   "title": "Deep learning enables urban change profiling through alignment of historical maps",
+   "authors": [
+    "Sidi Wu",
+    "Yizi Chen",
+    "Maurizio Gribaudi",
+    "Konrad Schindler",
+    "Cl\u00e9ment Mallet",
+    "Julien Perret",
+    "Lorenz Hurni"
+   ],
+   "abstract": "Prior to modern Earth observation technologies, historical maps provide a unique record of long-term urban transformation and offer a lens on the evolving identity of cities. However, extracting consistent and fine-grained change information from historical map series remains challenging due to spatial misalignment, cartographic variation, and degrading document quality, limiting most analyses to small-scale or qualitative approaches. We propose a deep-learning-based framework for fine-grained urban change analysis from large collections of historical maps, built on a modular design that integrates spatial map alignment, multi-temporal object extraction, and change estimation. This framework shifts the analysis of historical maps from ad hoc visual comparison toward systematic, quantitative characterization of urban change. Experiments demonstrate the robust performance of the proposed alignment and object extraction methods. Applied to Paris between 1868 and 1937, the framework reveals the spatial and temporal heterogeneity in urban transformation, suggesting its potential relevance for research in the social sciences and humanities. The modular design of our framework provides flexibility for future adaptation to different cartographic contexts and downstream applications.",
+   "published": "2026-12-10",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79610-6"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79610-6",
+    "PDF": "https://doi.org/10.1038/s41467-026-79610-6"
+   },
+   "score": 11,
+   "added": "2026-12-12T09:39+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79653-9",
+   "title": "Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance",
+   "authors": [
+    "James K. Ruffle",
+    "Samia Mohinta",
+    "Guilherme Pombo",
+    "Asthik Biswas",
+    "Alan D. Campbell",
+    "Indran Davagnanam",
+    "David Doig",
+    "Ahmed Hammam",
+    "Harpreet Hyare",
+    "Farrah Jabeen",
+    "Emma Lim",
+    "Dermot Henry Mallon",
+    "Stephanie Owen",
+    "Sophie Wilkinson",
+    "Sebastian Brandner",
+    "Parashkev Nachev"
+   ],
+   "abstract": "Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI's balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from -0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement.",
+   "published": "2026-12-10",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79653-9"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79653-9",
+    "PDF": "https://www.nature.com/articles/s41467-026-79653-9.pdf"
+   },
+   "score": 11,
+   "added": "2026-12-12T09:39+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79539-w",
+   "title": "Deep learning enables high-fidelity 3D valency reconstruction of nanomaterials from sparse STEM-EELS tomography data",
+   "authors": [
+    "Shiqiang Feng",
+    "Yanming WANG",
+    "Chen Sun",
+    "Lili Han"
+   ],
+   "abstract": "Valency distribution of nanomaterials strongly influences their chemical and physical properties. The three-dimensional (3D) valency reconstruction at the nano and atomic scales can intuitively and accurately convey the complexity of spatial distribution and facilitate better material design. However, conventional reconstruction techniques face several challenges, including sample damage from prolonged data collection, difficulties in extracting precise valency maps in batches, and reconstruction inaccuracies due to elongation and artifacts. To address these limitations, this study proposes a full-angle fitting ( \u2212 90\u00b0 to 90\u00b0) high-resolution reconstruction method. By combining quasi-3D conditional generative adversarial network (cGAN) models and a spatial-voxel-expansion algorithm, this method achieves 3D valency imaging of various nanomaterials via only three electron energy-loss spectrum images. The performance of the proposed method is validated through 3D valency reconstructions of a partially oxidized nickel-cobalt alloy nanoparticle and a cuprous oxide nanocube. Results indicate that the cGAN models transformed heavily distorted three-image valency reconstructions into high-resolution volumes, bolstering the average two-dimensional slice correlation coefficient and 3D structural similarity index values from initial maxima of 0.67 and 0.71 to over 0.90 and 0.94, respectively, compared to twenty-one-image reconstructions. This work provides an efficient pathway toward high-quality 3D valency imaging of nanomaterials.",
+   "published": "2026-12-10",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79539-w"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79539-w",
+    "PDF": "https://doi.org/10.1038/s41467-026-79539-w"
+   },
+   "score": 8,
+   "added": "2026-12-12T09:39+00:00",
    "fl": false,
    "tab": "nature",
    "graph": false
@@ -31671,120 +31982,6 @@
    "date_q": 3
   },
   {
-   "id": "10.1038/s41467-026-77557-2",
-   "title": "Functional alignment of protein language models via reinforcement learning",
-   "authors": [
-    "Nathaniel Blalock",
-    "Srinath Seshadri",
-    "Kensuke Nakamura",
-    "Agrim Babbar",
-    "Sarah A. Fahlberg",
-    "Ameya Kulkarni",
-    "Philip A. Romero"
-   ],
-   "abstract": "Protein language models (pLMs) enable generative design of novel protein sequences but remain fundamentally misaligned with protein engineering goals, as they lack explicit understanding of function and often fail to improve properties beyond those found in nature. We introduce Reinforcement Learning from eXperimental Feedback (RLXF), a general framework that aligns protein language models with experimentally measured functional objectives, drawing inspiration from the methods used to align large language models like ChatGPT. Applied across five diverse protein families, RLXF improves generation of high-functioning variants beyond pre-trained baselines. We demonstrate this with CreiLOV, an oxygen-independent fluorescent protein, where RLXF-aligned models generate sequences with significantly enhanced fluorescence, including the most fluorescent CreiLOV variants reported to date. Our results indicate that RLXF-aligned models effectively integrate the evolutionary knowledge encoded in pre-trained pLMs with experimental observations, improving the success rate of generated sequences and enabling the discovery of synergistic mutation combinations that are difficult to identify through zero-shot or evolutionary approaches. RLXF provides a scalable and accessible approach to steer generative models toward desired biochemical properties, enabling function-driven protein design beyond the limits of natural evolution. Protein language models are powerful tools for generative protein design, but because they are trained solely on natural sequences, they often struggle to generate proteins with enhanced or non-natural functions. This work a general framework that aligns generative protein language models with experimentally defined functional objectives.",
-   "published": "2026-09-12",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77557-2"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77557-2",
-    "PDF": "https://www.nature.com/articles/s41467-026-77557-2_reference.pdf"
-   },
-   "score": 10,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77657-z",
-   "title": "Leveraging high-throughput proteomics and AI-based protein folding to accelerate VAV1 molecular glue discovery",
-   "authors": [
-    "Hanfeng Lin",
-    "Xin Yu",
-    "Haiyang",
-    "Ran Cheng",
-    "Min Zhang",
-    "Xiaoli Qi",
-    "Yen\u2010Yu Yang",
-    "Shengmin Zhou",
-    "Rui Qi",
-    "Ly Le",
-    "Andrea Bortolato",
-    "Semen O. Yesylevskyy",
-    "\u0410\u043b\u0430\u043d \u041d\u0430\u0444\u0456\u0454\u0432",
-    "Xing Che",
-    "Jin Wang"
-   ],
-   "abstract": "This study reports a series of CRBN molecular glues that selectively induce proteasomal degradation of VAV1, a hematopoietic-specific signaling protein and key target in hematological malignancies and autoimmune diseases. Using unbiased global proteomics, we identify phenyl-glutarimide derivatives (e.g., NGT-201-12) as effective VAV1 degraders that engage its C-terminal SH3 domain (SH3-2). We elucidate a non-canonical RT-loop degron (RDxS motif, residues 796\u2013799) in SH3-2, distinct from previously characterized G-loop degrons, supported by the physics- and AI-driven GluePlex workflow and site-directed mutagenesis. Applying Free Energy Perturbation (FEP) to predicted ternary structures yields cooperativity metrics that correlate with degradation potency, overcoming limitations of standard docking and enabling prospective ranking of analogs\u2014even from weak initial binders. We further show that conformational restriction via halogen substitution (e.g., NGT-201-18) potentiates degradation, a principle rationalized by DFT calculations, while comprehensive SAR studies chart a roadmap for next-generation degraders. Dose-response proteomics confirms VAV1 as the primary target and reveals LIMD1, bearing a canonical G-loop, as an off-target, showing that one glue can engage disparate degrons. These findings expand the landscape of CRBN neosubstrate recognition and offer a therapeutic strategy for targeting VAV1. VAV1 is a blood-cell signaling protein linked to leukemia and autoimmune disease. Here, the authors discover CRBN molecular glues that degrade VAV1 via a non-canonical degron, using proteomics and AI-based structural modeling to guide the design of more potent degraders.",
-   "published": "2026-09-12",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77657-z"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77657-z",
-    "PDF": "https://www.nature.com/articles/s41467-026-77657-z_reference.pdf"
-   },
-   "score": 6,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s44387-026-00156-5",
-   "title": "Specialized and effective neural architecture search for differentially private stochastic gradient descent",
-   "authors": [
-    "Daxuan Xue",
-    "Yuncheng Wu",
-    "Dengfeng Zhao",
-    "Haichao Sha",
-    "Hong Chen",
-    "Cuiping Li"
-   ],
-   "abstract": "Differential privacy (DP) provides rigorous protection against information leakage in deep learning, yet it can substantially compromise model utility by distorting optimization through gradient clipping and noise injection. While most prior work has focused on improving private optimizers, architecture-level studies under DP remain largely manual or fragmented, lacking a systematic framework for designing architectures optimized for private training. Here we introduce SENAS (Specialized and Effective Neural Architecture Search for Differentially Private Stochastic Gradient Descent), which uses a public proxy subset to identify architectures tailored to DPSGD without accessing sensitive data during search. This separation avoids repeated private architecture evaluations and preserves a clear privacy accounting boundary for final DPSGD training. SENAS favors structurally efficient architectures that reduce redundant transformations and improve training stability under clipped and noised gradients. Across four benchmark datasets and privacy budgets \u03b5 ranging from 1 to 3, SENAS achieves competitive accuracy, with paired tests indicating statistically significant improvements under several experimental settings. On CIFAR-100 and Imagenette, SENAS further achieves higher accuracy with fewer parameters and lower training cost, demonstrating its scalability to more challenging private learning settings. These findings indicate that architecture design can provide a practical direction for improving the trade-off between privacy and utility in differentially private deep learning.",
-   "published": "2026-09-12",
-   "venue": "npj Artificial Intelligence",
-   "dois": [
-    "10.1038/s44387-026-00156-5"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s44387-026-00156-5",
-    "PDF": "https://www.nature.com/articles/s44387-026-00156-5_reference.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s44387-026-00154-7",
-   "title": "Latent persona coordination as an attack surface in large language models",
-   "authors": [
-    "Giuseppe Riva",
-    "Stefania La Rocca"
-   ],
-   "abstract": "Large language models are often secured primarily at the level of outputs. This Perspective argues that unauthorized use and manipulation should also be treated as attacks on latent persona coordination: a relational property of the internal state, comprising the relative dominance of assistant-like, truth-preserving, and safety-preserving representations over competing dispositions, the conflict between incompatible dispositions that are active at once, and the stability of that configuration under perturbation. Reframing jailbreaks, malicious fine-tuning, hidden-signal training and uncensoring as reweightings of this control state yields a testable prediction: that latent measurements taken after different attacks are better explained by a general drift component plus pathway-specific residuals than by pathway-specific effects alone, and that the resulting signatures could flag manipulation before unsafe outputs appear. We state what would refute this.",
-   "published": "2026-09-12",
-   "venue": "npj Artificial Intelligence",
-   "dois": [
-    "10.1038/s44387-026-00154-7"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s44387-026-00154-7",
-    "PDF": "https://www.nature.com/articles/s44387-026-00154-7_reference.pdf"
-   },
-   "score": 9,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
    "id": "10.1109/tnnls.2026.3722372",
    "title": "Federated Prototype Learning for Cardiovascular Diseases Recognition Under Non-Independent and Non-Identically Distributed Heart Sounds",
    "authors": [
@@ -40720,30 +40917,6 @@
    "graph": false,
    "date_checked": true,
    "date_q": 2
-  },
-  {
-   "id": "arxiv:2606.28364",
-   "title": "LLM based Knowledge Graph Approach to Automating Medical Device Regulatory Compliance",
-   "authors": [
-    "Subhankar Chattoraj",
-    "Karuna Pande Joshi"
-   ],
-   "abstract": "Advanced medical devices increasingly rely on AI-driven frameworks to automate compliance processes, ensuring safety and efficacy while reducing regulatory burdens. In the United States, software-based medical devices, including those utilizing AI/ML models, are regulated by the FDA's Center for Devices and Radiological Health (CDRH) under the Code of Federal Regulations (CFR) Title 21. These regulations are extensive, cross-referenced documents that require significant human effort to parse, leading to high compliance costs for manufacturers. We propose a novel, semantically rich framework that extracts regulatory knowledge from FDA documents and translates it into a machine-processable format. Our system encodes regulatory knowledge into an OWL/RDF-based knowledge graph and uses the Mistral 7B Instruct model to dynamically generate SPARQL queries, perform compliance reasoning, and produce structured reports. This enables automated device classification (Class I, II, or III) and real-time regulatory evaluation. Validated through real-world use cases, our framework significantly reduces manual review effort, enhances interpretability, and accelerates time-to-market. The proposed approach integrates AI reasoning and semantic technologies to achieve scalable, transparent, and automated regulatory compliance.",
-   "published": "2026-06-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2606.28364"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2606.28364v1",
-    "PDF": "https://arxiv.org/pdf/2606.28364v1"
-   },
-   "added": "2026-06-14",
-   "note": "Published in 2025 IEEE International Conference on Big Data (BigData), 2025, pp. 321-328",
-   "fl": true,
-   "tab": "preprint",
-   "graph": true,
-   "date_q": 3
   },
   {
    "id": "10.1109/tdsc.2026.3703139",
@@ -62902,148 +63075,6 @@
     "PDF": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.174681464.48021468/v1"
    },
    "added": "2026-11-16T19:41+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tccn.2025.3642816",
-   "title": "Joint Intelligence Distribution and Fine-Tuning for Multi-Agent Intelligence Manufacturing",
-   "authors": [
-    "Renchao Xie",
-    "Anqi Zhou",
-    "Qinqin Tang",
-    "Tao Huang",
-    "Tianjiao Chen",
-    "Zehui Xiong"
-   ],
-   "abstract": "The intelligent manufacturing environment imposes extremely high requirements on real-time performance and accuracy. However, due to the dual constraints of communication and computing resources, meeting these requirements poses significant challenges. In this paper, we investigate how to achieve joint optimization of intelligence distribution and fine-tuning in the process of acquiring and applying intelligent models by agents. The framework efficiently provides intelligent models to the agents at a low cost while optimizing the intelligent models to ensure the overall performance of the system. Firstly, to achieve ubiquitous collaboration across computing resources driven by network awareness, we propose a multi-agent intelligent manufacturing architecture based on Computing Power Network (CPN). Secondly, to balance computing and communication resources and enhance model accuracy performance, we formulate a hierarchical optimization framework based on a dual spatial scale approach, combining intelligence distribution and fine-tuning. We further design a joint optimization algorithm based on the Differential Evolutionary (DE) framework and a synergy between Coalition Game Theory (CGT) and Federated Learning (FL) to effectively solve this problem. Finally, extensive simulation experiments validate the effectiveness and superiority of the proposed solution.",
-   "published": "2025-12-11",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2025.3642816"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2025.3642816",
-    "PDF": "https://pure.qub.ac.uk/en/publications/e7f4026b-2101-43f4-b5ac-a3f9aa1d875d"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tim.2025.3643056",
-   "title": "A Federated Multiscale Diagnostic Strategy for Bearing Compound Faults With Dynamic Privacy Preservation",
-   "authors": [
-    "Cunsong Wang",
-    "Jiangle Yu",
-    "Mingyu Xu",
-    "Moshu Qian",
-    "Senlin Wang"
-   ],
-   "abstract": "As critical components of rotating machinery, bearings play a vital role in mechanical systems, making their health management and maintenance highly significant. However, current data-driven fault diagnosis techniques for bearings face three major challenges: difficulty in extracting fault features under variable-speed conditions, challenges in isolating compound fault characteristics, and insufficient data protection mechanisms. To address these issues, this paper proposes a Secure Federated Learning framework integrating a Dual-channel Convolutional Neural Network with a Transformer (SFLDFormer), which enables effective extraction of compound fault features under variable speeds and achieves accurate fault diagnosis. In terms of data protection, a noise-injection-based secure aggregation mechanism is introduced to effectively defend against data reconstruction attacks during the early stages of federated learning, ensuring the privacy and security of rotating component fault data throughout the distributed modeling process. Experimental results demonstrate that the proposed method maintains high diagnostic accuracy for compound faults under both constant and variable speed conditions. This work paves a feasible path toward building a secure and trustworthy cross-enterprise collaborative diagnostic system.",
-   "published": "2025-12-11",
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2025.3643056"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2025.3643056"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tce.2025.3642942",
-   "title": "Adversarial Attack-Resistant AI-Enabled Wearable EEG Systems for Real-Time Migraine Monitoring in Consumer Health Devices",
-   "authors": [
-    "Wei Liu",
-    "Xiaoyu Zhou",
-    "Jianbang Gu",
-    "Yingying Lin"
-   ],
-   "abstract": "In the recent past, wearable consumer health devices have increasingly integrated AI-driven neuro-monitoring systems for real-time migraine detection using EEG signals. However, existing methodologies rely heavily on centralized deep learning models and static classifiers that are computationally intensive and highly vulnerable to adversarial attacks, signal noise, and inter-subject variability. These limitations result in degraded performance in real-world environments, poor generalization, and high latency\u2014making them unsuitable for continuous health monitoring in resource-constrained wearable devices. To overcome these limitations, this paper proposes a novel, Adversarial Attack-Resistant AI-enabled Wearable EEG Framework for real-time migraine monitoring. The proposed system introduces a Dual-Defense Adversarial Learning Network (DD-ALNet), which integrates a Lightweight Temporal Convolutional Network (L-TCN) for efficient signal modeling and an Adversarial Noise Discriminator (AND) trained via generative adversarial learning to detect and suppress perturbations. Furthermore, a Low-Power Federated Incremental Learning Algorithm (L-FILA) has been developed to enable adaptive learning on-device, ensuring privacy preservation and reducing communication overhead. The framework achieves a 21% improvement in adversarial robustness, an 18% reduction in false positive rate, and a 26% decrease in power consumption, validated across real-time migraine EEG datasets under both clean and adversarial conditions. These findings show that the suggested structure greatly improves the sustainability and dependability of medical monitoring systems. Clinical decision-making and patient confidence are enhanced by the 18% decrease in false positive rate, which reduces needless alarms and diagnostic errors. Longer device uptime and continuous, non-intrusive patient monitoring in wearable applications are made possible by the 26% reduction in power consumption. The novelty lies in the fusion of dual-layer adversarial defense, on-device federated adaptation, and energy-efficient AI deployment. Deliverables include comparative tables for performance metrics (accuracy, FPR, robustness), adversarial resistance evaluation, and smooth spline graphs showing model trends under varying attack intensities.",
-   "published": "2025-12-11",
-   "venue": "IEEE Transactions on Consumer Electronics",
-   "dois": [
-    "10.1109/tce.2025.3642942"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tce.2025.3642942"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tce.2025.3643134",
-   "title": "Consumer-Centric Decentralized Federated Reinforcement Learning for Energy Scheduling in Community Integrated Energy System",
-   "authors": [
-    "Hao Yang",
-    "Fanghong Guo",
-    "Xinwen Zhu",
-    "Lei Wang",
-    "Zheng\u2010Guang Wu"
-   ],
-   "abstract": "This paper presents a consumer-centric decentralized federated reinforcement learning (DFRL)-based energy scheduling strategy for community integrated energy systems (CIES). In this strategy, each region assigns one agent that can independently manage the CIES by training its own local network. Different from both the multi-agent deep deterministic policy gradient algorithm, which relies on a shared experience pool, and the traditional federated learning reinforcement learning method, where a central server (CS) is required for parameter aggregation, our proposed DFRL algorithm allows the local agent only to share and update network parameters in a round-robin sequence without the need for a CS. This leads to simple algorithm design and easy implementation, and privacy is also preserved, as no agent has access to the local data of other agents, while still enabling cooperative optimization among the CIESs. In addition, as no CS is required, the single-point failure risk can be avoided. Experimental evaluations on a 4-region 5-equipment CIES show that RR-DFRL achieves a total operating cost of $201,250.39, which is within 8.46% of the Gurobi optimum ($185,556.65), and requires 0.636 s online computing time versus 6.37 s for Gurobi. The total communication overhead in training is 42.50 MiB, lower than CFRL (85.00 MiB) and far below MADDPG (2404.74 MiB), all while maintaining data privacy.",
-   "published": "2025-12-11",
-   "venue": "IEEE Transactions on Consumer Electronics",
-   "dois": [
-    "10.1109/tce.2025.3643134"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tce.2025.3643134"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tmm.2025.3642916",
-   "title": "P$^{2}$U: Progressive Precision Update for Efficient Model Distribution",
-   "authors": [
-    "Homayun Afrabandpey",
-    "Hamed R. Tavakoli"
-   ],
-   "abstract": "Efficient model distribution is becoming increasingly critical in bandwidth-constrained environments. In this paper, we propose a simple yet effective approach called Progressive Precision Update (P2U) to address this problem. Instead of directly transmitting the original high-precision model, P2U transmits a lower-bit precision model, coupled with a model update representing the difference between the original high-precision model and the transmitted low precision version. With extensive experiments on various model architectures, ranging from small models ($1 - 6$million parameters) to a large model (more than 100 million parameters) and using three different data sets, e.g., chest X-Ray, PASCAL-VOC, and CIFAR-100, we demonstrate that P2U consistently achieves a better tradeoff between accuracy, bandwidth usage, and startup latency, i.e., the time it takes for the receiver to start inference. Moreover, we show that when bandwidth or startup time is the priority, aggressive quantization (e.g., 4-bit) can be used without severely compromising performance. These results establish P2U as a practical solution for scalable and efficient model distribution across distributed environments such as federated learning, edge computing, and IoT deployments. Given that P2U complements existing compression techniques and can be implemented alongside many compression methods, e.g., sparsification, quantization, pruning, etc., the potential for improvement is even greater.",
-   "published": "2025-12-11",
-   "venue": "IEEE Transactions on Multimedia",
-   "dois": [
-    "10.1109/tmm.2025.3642916"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmm.2025.3642916",
-    "PDF": "https://arxiv.org/pdf/2506.22871"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tifs.2025.3643162",
-   "title": "FLgym: Toward Robust and Byzantine-Resilient Federated Learning",
-   "authors": [
-    "Ke Xiao",
-    "Qiyuan Wang",
-    "Christos B. Anagnostopoulos"
-   ],
-   "abstract": "Federated learning (FL) has emerged as a popular paradigm for collaborative model training across decentralised data clients while preserving data privacy. However, FL is inherently vulnerable to poisoning attacks. As these attacks grow more sophisticated, various defence mechanisms are proposed to mitigate the threats. Most existing defences adopt a single perspective on Byzantine client detection resulting in both false positives and false negatives. We propose FLgym, a two-stage framework for Byzantine-resilient FL that integrates three components: a model similarity-based detection mechanism, a validation mechanism based on similarity estimation of clients\u2019 local data, and a weight recovery mechanism for identified Byzantine clients. Extensive experiments show that FLgym consistently outperforms state-of-the-art baselines achieving the highest model accuracy, true positive rate of 90.95%, and lowest false positive rate of 6.3%.",
-   "published": "2025-12-11",
-   "venue": "IEEE Transactions on Information Forensics and Security",
-   "dois": [
-    "10.1109/tifs.2025.3643162"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tifs.2025.3643162",
-    "PDF": "https://eprints.gla.ac.uk/373875/"
-   },
-   "added": "2026-11-16T19:07+00:00",
    "fl": true,
    "tab": "ieee-tx",
    "graph": false
