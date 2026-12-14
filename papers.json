@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:35+00:00",
+ "updated": "2026-12-14T07:59+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -10,12 +10,12 @@
  ],
  "full_sweep": {
   "nature": "2026-12-13",
-  "ieee-tx": "2026-12-13",
   "nature-days": 90,
-  "ieee-tx-days": 365
+  "ieee-tx-days": 365,
+  "ieee-tx": "2026-12-14"
  },
  "ieee_sources": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "version": 2,
   "ids": [
    "S100142436",
@@ -26,6 +26,7 @@
    "S111326731",
    "S115173108",
    "S116977442",
+   "S119074828",
    "S120877133",
    "S126824455",
    "S128536549",
@@ -54,9 +55,11 @@
    "S192268925",
    "S193624734",
    "S196647941",
+   "S198879913",
    "S199944782",
    "S201762130",
    "S201921491",
+   "S202289667",
    "S203966947",
    "S204223317",
    "S207741693",
@@ -118,6 +121,7 @@
    "S64770346",
    "S68937846",
    "S69141925",
+   "S7407056628",
    "S80299757",
    "S8351582",
    "S84775595",
@@ -131,7 +135,7 @@
   ]
  },
  "nature_sources": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "names": [
    "Nature",
    "Nature Communications",
@@ -389,6 +393,7 @@
   "S111326731",
   "S115173108",
   "S116977442",
+  "S119074828",
   "S120877133",
   "S126824455",
   "S128536549",
@@ -417,9 +422,11 @@
   "S192268925",
   "S193624734",
   "S196647941",
+  "S198879913",
   "S199944782",
   "S201762130",
   "S201921491",
+  "S202289667",
   "S203966947",
   "S204223317",
   "S207741693",
@@ -481,6 +488,7 @@
   "S64770346",
   "S68937846",
   "S69141925",
+  "S7407056628",
   "S80299757",
   "S8351582",
   "S84775595",
@@ -492,7 +500,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-13",
+ "crossref_created": "2026-12-14",
  "crossref_version": 2,
  "papers": [
   {
@@ -545,6 +553,44 @@
    "graph": false
   },
   {
+   "id": "10.1038/s41467-026-79583-6",
+   "title": "GigaHeart: a cardiac-specific CT foundation model for heart sizing",
+   "authors": [
+    "Hanwen Xu",
+    "Addie Woicik",
+    "Sanaz Asadian",
+    "Junbo Shen",
+    "Zhengyan Zhang",
+    "Ali Nabipoor",
+    "J. Peter Musi",
+    "Jeffrey E. Keenan",
+    "Maziar Khorsandi",
+    "Bassel Suffian Al-Alao",
+    "Ioannis Dimarakis",
+    "Hamid Chalian",
+    "Yiing Lin",
+    "Daniel Fishbein",
+    "Jay D. Pal",
+    "Sheng Wang",
+    "Shin Lin"
+   ],
+   "abstract": "Heart size matching is critical for heart transplantation. Current approaches rely on predicted heart mass (PHM) equations derived from demographic variables like height, weight, sex and age and can be improved upon by personalized information from chest computed tomography images. Here, we develop GigaHeart, a cardiac-specific foundation model pretrained on 180,897 chest CT volumes from 56,607 patients using a self-supervised learning strategy that directs representation learning toward cardiac features. GigaHeart is fine-tuned for cardiac volume segmentation and normal heart-volume prediction. Compared with predicted heart mass, CT-derived total cardiac volumes achieves a 33.3% improvement in explained variance over PHM (R 2 = 0.36 versus R 2 = 0.27). The model reduces mean squared error by 57% compared with PHM (1.6 x 10 4 versus 3.7 x 10 4 respectively, p = 1.2 x 10 \u22126 ) in predicting normal cardiac volumes. Across eight cardiac classification tasks and multiple cross-device and cross-cohort evaluations, GigaHeart outperforms existing CT foundation models, demonstrating the value of organ-specific foundation models for cardiac imaging and transplantation.",
+   "published": "2026-12-12",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79583-6"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79583-6",
+    "PDF": "https://www.nature.com/articles/s41467-026-79583-6_reference.pdf"
+   },
+   "score": 11,
+   "added": "2026-12-14T07:59+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
    "id": "10.1109/tnse.2026.3762183",
    "title": "SLRMU: A Communication-Efficient Unlearning Method with Rekeying and Margin Suppression for Federated Split Learning",
    "authors": [
@@ -555,7 +601,7 @@
     "Muhammad Bilal",
     "Mohammed Khaled Ameen"
    ],
-   "abstract": "",
+   "abstract": "Foundation models are increasingly adapted using private and domain-specific data distributed across clients. Federated split learning (FSL) reduces client-side computation through vertical model partitioning, making it attractive for resource-constrained fine-tuning. However, adapting optimization-based federated unlearning to this setting can require repeated activation and gradient exchanges across the cut layer, particularly when multiple clients participate in utility recovery. To reduce this interaction cost, we propose SLRMU, an ownership-aligned unlearning framework for FSL. It requires only one upload of forget and retain activations during unlearning. Before the upload, the requesting client selectively rekeys the cut-layer features, changing forget representations while preserving retain behavior. The server then uses the cached activations to recover retain utility and suppress true-class margins. All remaining updates run on the server, so no further client interaction or repeated cut-layer exchanges are needed. This workflow follows the execution and data ownership structure of FSL while reducing the communication required for sample-level unlearning. Experiments on CIFAR-10 and CIFAR-100 with ViT-S/16 show that SLRMU improves sample-level forgetting while reducing cut-layer communication in the evaluated settings.",
    "published": "2026-12-11",
    "date_q": 2,
    "venue": "IEEE Transactions on Network Science and Engineering",
@@ -581,7 +627,7 @@
     "Xiaofei Wang",
     "Victor C. M. Leung"
    ],
-   "abstract": "",
+   "abstract": "Personalized federated learning (PFL) is essential for edge computing networks with heterogeneous clients. In practice, client data exhibit complex and non-stationary input distributions with marginal drift, and many clients may be absent due to network instability and resource constraints. Existing approaches mainly focus on conditional distribution personalization, while ignoring marginal drift and intermittent participation. In this paper, we model each client's data as a mixture of shared latent base distributions, reducing personalization to learning conditional predictors and client-specific mixture weights. We adopt a lightweight mixture of experts (MoE) model with a shared backbone and multiple expert heads, where each expert captures a base-wise conditional distribution, shared batch normalization mitigates marginal distribution shift, and the PFL objective becomes a linear mixture maximum likelihood. Furthermore, we propose a PFL algorithm via MoE under mixture data distributions (pFedMM) which incorporates prior information to jointly update model parameters and mixture weights. Within the same PFL task,pFedMMenables personalization for absent clients through one step mixture weight evaluation without additional training. Extensive experiments demonstrate that pFedMM improves accuracy by about 8.8% over baselines, achieves up to 5.8% gains for absent clients, and exhibits larger advantages on more complex datasets. Our code is available athttps://github.com/Archipes/pFedMM.",
    "published": "2026-12-11",
    "date_q": 2,
    "venue": "IEEE Transactions on Mobile Computing",
@@ -608,7 +654,7 @@
     "Falko Dressler",
     "Dongxiao Yu"
    ],
-   "abstract": "",
+   "abstract": "Federated learning (FL) is vulnerable to Byzantine attacks, especially in open multi-server settings where both clients and parameter servers (PSs) may be compromised. Existing Byzantine-resilient FL methods usually rely on one-sided trust assumptions and provide limited protection in this dual-sided threat model. This paper first introduces a tight threshold on the ratios of Byzantine PSs and clients as the necessary and sufficient condition for solving the dual-sided Byzantine-resilient FL problem under mainstream similarity-based and statistics-based filtering mechanisms. Based on this threshold, we propose BR-FL, a communication-efficient multi-server FL algorithm that combines balanced sparse upload, adaptive broadcast, and dual-sided trimmed-mean filtering to suppress malicious models from both sides. We prove that BR-FL converges linearly to a neighborhood of the optimum under strongly convex objectives and achieves an$\\mathcal {O}(1/\\sqrt{T})$stationarity rate under smooth non-convex objectives when the threshold condition holds. Experiments on MNIST and CIFAR-10 show that BR-FL consistently outperforms mainstream single-sided defenses under hybrid attacks and improves test accuracy by 6 to 63 percentage points over a state-of-the-art dual-sided defense under representative dual-sided attack scenarios.",
    "published": "2026-12-11",
    "date_q": 2,
    "venue": "IEEE Transactions on Dependable and Secure Computing",
@@ -631,7 +677,7 @@
     "Beakcheol Jang",
     "Sae-Hong Cho"
    ],
-   "abstract": "",
+   "abstract": "Federated k-means (FKM) allows mobile and IoT edge clients to collaboratively identify meaningful clusters without explicitly sharing their raw data. To rigorously protect user privacy, existing FKM protocols integrate differential privacy (DP) by injecting calibrated noise into local client statistics. However, in mobile and edge deployments with intermittent connectivity and resource constraints, DP noise calibrated before the actual number of surviving clients is known can become mismatched with the realized participation level: conservative calibration leads to excessive noise and degrades clustering accuracy, whereas optimistic calibration can leave insufficient noise to satisfy the target privacy guarantee. In this paper, we propose a dropout-resilient FKM protocol equipped with a lightweight adaptive noise recalibration framework that does not rely on historical client-dropout records. The framework combines bucket-based DP recalibration with a retained-variance-aware centroid update tailored to the noisy count\u2013sum ratio structure of FKM. Each client adds multiple Gaussian noise buckets with geometrically varying variances. After secure aggregation, the server selectively removes non-retained noise buckets according to the realized number of surviving clients, ensuring that the retained aggregate variance remains within a provable multiplicative factor of the target variance. The retained variance then modulates the subsequent centroid update to reduce the influence of noisier centroid estimates. Our approach integrates with existing secure aggregation frameworks without introducing additional communication rounds. Extensive empirical evaluations on benchmark datasets demonstrate that our approach consistently improves clustering accuracy and reduces unnecessary privacy noise compared with static-calibration baselines across varying privacy and dropout settings.",
    "published": "2026-12-11",
    "date_q": 2,
    "venue": "IEEE Transactions on Mobile Computing",
@@ -674,6 +720,144 @@
    "fl": false,
    "tab": "nature",
    "graph": false
+  },
+  {
+   "id": "arxiv:2612.18877",
+   "title": "FHT: Federated Hoeffding Trees for Distributed Stream Mining",
+   "authors": [
+    "George Savva",
+    "Mohammed S. Elbamby",
+    "Herodotos Herodotou"
+   ],
+   "abstract": "Learning from distributed, high-velocity data streams is increasingly constrained by privacy regulations and performance considerations that preclude centralized processing. To address these challenges, we propose the Federated Hoeffding Tree (FHT), a novel framework for structural model aggregation in distributed streaming environments. We investigate the trade-offs between two network topologies, a global aggregation star and a decentralized bidirectional P2P ring. Extensive evaluations across five different benchmarks demonstrate that our federated learning approach consistently recovers performance lost to data fragmentation, approaching the theoretical centralized upper bound. We further show that FHT effectively handles label-skew, non-IID data by aggregating the leaf statistics of the local trees into one shared tree, whose Macro F1 remains stable from IID to extreme label skew. FHT also outperforms batch-based federated tree baselines, improving Macro F1 by up to 38% over FedTree and 54% over Federated Random Forest. It also achieves a higher Macro F1 than two federated streaming baselines across all configurations, by up to 28% over Fed-VFDT and 19% over a voting ensemble. Finally, we confirm that the decentralized P2P topology achieves the same predictive accuracy as the global star model, offering a robust alternative that eliminates single points of failure while maintaining scalability.",
+   "published": "2026-12-11",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.18877"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.18877v1",
+    "PDF": "https://arxiv.org/pdf/2612.18877v1"
+   },
+   "added": "2026-12-14T07:59+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.18712",
+   "title": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
+   "authors": [
+    "Weiying Zheng",
+    "Pengxin Guo",
+    "Zhiqi Yu",
+    "Jinkai Zheng",
+    "Mengting Liu",
+    "Liangqiong Qu"
+   ],
+   "abstract": "Federated fine-tuning offers a privacy-preserving way to adapt Vision-Language Models (VLMs), but its prohibitive communication overhead remains a pressing challenge. Existing communication-efficient FL methods treat parameter reduction as an isolated optimization problem, applying uniform compression or static selection rules that ignore the internal adaptation dynamics of VLMs. We challenge this view and ask: can federated communication be allocated according to which VLM modules are actually adapting, how important they are for downstream performance, and when their updates become redundant? To answer this question, we conduct an empirical study of federated VLM fine-tuning and reveal three consistent asymmetries: adaptation concentrates in deeper layers, attention value projections and FFN up-projections are more performance-critical, and LoRA A matrix stabilizes earlier than B matrix. Guided by these findings, we propose Anatomy-Aware Federated Fine-Tuning (AAFT), a communication-efficient framework that aligns communication with module-level adaptation dynamics. AAFT uses Dual-Factor Stability Gating to identify stable modules, Adaptive Asynchronous Freezing to stop synchronizing redundant updates, and Energy-Preserving Rank Slicing to remove unnecessary LoRA ranks while preserving dominant parameter energy. Experiments on comprehensive multimodal federated benchmarks show that AAFT reduces average communication overhead by 63% compared with full LoRA transmission, while matching or improving baseline performance.",
+   "published": "2026-12-11",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.18712"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.18712v1",
+    "PDF": "https://arxiv.org/pdf/2612.18712v1"
+   },
+   "note": "Accepted to AAAI 2027",
+   "added": "2026-12-14T07:59+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.18456",
+   "title": "AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63",
+   "authors": [
+    "Giebel Gregor",
+    "Drax Caroline",
+    "M{\u00f6}hrlen Corinna",
+    "Frank Helmut",
+    "Georges Kariniotakis",
+    "Browell Jethro",
+    "Bessa Ricardo Jorge",
+    "Lenaghan David",
+    "Yan Jie",
+    "Schicker Irene",
+    "Helist{\u00f6} Niina",
+    "Holttinen Hannele"
+   ],
+   "abstract": "This paper reports the findings of a workshop on AI in the Energy System held in April 2026 in Paris and organised jointly by IEA Wind Tasks 51 and 25/63. Electric grid systems aiming to operate with high penetrations of weatherdriven renewable generation and other weather-related components need interdisciplinary forecasting approaches to optimise system economics and reliability. Both Tasks are anchored in the IEA Wind Technology Collaboration Programme. Task 51 'Forecasting for the Weather Driven Energy System' maximises forecasting performance and value across a wider scope that includes PV, hydro, biomass, hydrogen, storage and collaboration with other IEA Technology Collaboration Programmes and IEC standardisation. Task 25/63 focuses on large-scale integration of variable renewables into power systems. The workshop addressed topics from AI weather prediction and AI-assisted downscaling to power-system management, privacy-preserving data sharing through federated learning, and opportunities for collaboration.",
+   "published": "2026-12-11",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.18456"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.18456v1",
+    "PDF": "https://arxiv.org/pdf/2612.18456v1"
+   },
+   "note": "Published in 25th Wind \\& Solar Integration Workshop, EnergyNautics, Sep 2026, Porto, Portugal",
+   "added": "2026-12-14T07:59+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.17989",
+   "title": "SplitFT: Device-Server Pipeline Parallelism for Heterogeneity-Aware Split Federated Fine-Tuning",
+   "authors": [
+    "Yunming Liao",
+    "Junhao Cheng",
+    "Hongli Xu",
+    "Yang Xu"
+   ],
+   "abstract": "The resource and privacy constraints of edge devices make split federated fine-tuning a promising approach for adapting large language models (LLMs) to downstream tasks. In conventional approaches, devices perform forward propagation and upload features to the server, which completes the remaining forward/backward propagation and returns gradients for the device's next backward pass. This forward-backward dependency serializes device and server execution, increasing fine-tuning time. To address this challenge, we propose SplitFT, a split federated fine-tuning framework that allows pipeline parallelism by removing on-device backward propagation in fine-tuning. However, statistical heterogeneity skews feature distributions, while system heterogeneity leads to diverse generation rates that further amplify this skew. SplitFT adaptively adjusts the split layer to balance feature generation rates and employs feature patching to organize layer-specific features for effective fine-tuning. By jointly optimizing the model splitting strategy and progressive feature patching mechanism, SplitFT balances fine-tuning efficiency and model accuracy. Extensive experiments on a physical testbed of 80 NVIDIA Jetson devices show that SplitFT accelerates fine-tuning by 1.65x-2.98x and improves model accuracy by 1.9%-3.7% over baselines under heterogeneous scenarios.",
+   "published": "2026-12-11",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.17989"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.17989v1",
+    "PDF": "https://arxiv.org/pdf/2612.17989v1"
+   },
+   "added": "2026-12-14T07:59+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.17887",
+   "title": "FedHyperM: Modality-Sensitive Federated Hypergraph Learning for Heterogeneous Multimodal Edge Intelligence",
+   "authors": [
+    "Qibin Zhou",
+    "Jianqi Shi",
+    "Boon Xian Chai",
+    "Rifai Chai",
+    "Xin Li",
+    "Di Guo"
+   ],
+   "abstract": "Federated learning enables edge devices to collaboratively train models in edge-cloud environments without sharing raw sensor data. In practical edge deployments, however, devices often have access to different subsets of modalities due to hardware heterogeneity, varying sensing conditions, or temporary sensor failures. Such modality heterogeneity makes conventional federated aggregation unreliable, as parameters learned from different modality evidence may not be directly comparable. Meanwhile, this setting also raises privacy concerns, since image, depth, and signal data may reveal sensitive user or environmental information. To address these challenges, we propose FedHyperM, a privacy-preserving federated multimodal learning framework for edge devices. FedHyperM performs hypergraph-based multimodal prediction by treating modality-specific features as nodes and adaptively constructing hyperedges to capture high-order correlations among multimodal features. On the cloud server, FedHyperM further introduces modality-sensitive aggregation (MSA), which uses the minimum edit distance (MinED) between available modality names to weight uploaded hypergraph learning parameters during aggregation. Experiments on the UR-FALL dataset under different modality existence rate (MER) settings demonstrate that FedHyperM consistently outperforms representative federated multimodal baselines, including FedAvg, FedCor, FedProx, AutoFed, and FedInMM. Compared with the five baselines, FedHyperM improves average accuracy by 3.64% to 22.33% and average F1-score by 2.91% to 26.82%.",
+   "published": "2026-12-11",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.17887"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.17887v1",
+    "PDF": "https://arxiv.org/pdf/2612.17887v1"
+   },
+   "added": "2026-12-14T07:59+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": true
   },
   {
    "id": "arxiv:2612.16802",
@@ -1210,6 +1394,55 @@
    "date_q": 2,
    "fl": true,
    "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.17610",
+   "title": "CoMask: Collaborative Masking in Cluster-based Decentralized Learning",
+   "authors": [
+    "Saul Urso",
+    "Emanuele Carlini",
+    "Patrizio Dazzi",
+    "Matteo Mordacchini"
+   ],
+   "abstract": "Two fundamental challenges in Federated Learning (FL) are handling non-IID data and reducing communication overhead. To address these, we introduce CoMask (Collaborative Masking), a decentralized FL framework that combines autonomous client clustering with collaborative cluster-level model pruning. Clients self-organize into clusters based on the semantic dissimilarity of local data embeddings and elect a cluster leader via decentralized protocols. Within clusters, CoMask collaboratively constructs a pruning mask to derive a unified, communication-efficient cluster model, significantly reducing the size of transmitted model updates. Extensive experiments on HARBox, FEMNIST, and CIFAR-10 show that CoMask improves the accuracy-communication trade-off across heterogeneous settings. In its default configuration, CoMask reduces communication costs substantially with limited accuracy degradation, and in some settings it also improves global accuracy over standard baselines. The benefits are particularly evident when client data exhibit meaningful semantic clusters, highlighting the potential of cluster-level collaborative masking for resource-constrained decentralized learning.",
+   "published": "2026-12-10",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.17610"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.17610v1",
+    "PDF": "https://arxiv.org/pdf/2612.17610v1"
+   },
+   "note": "Accepted at IEEE ICPADS 2026",
+   "added": "2026-12-14T07:59+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.17569",
+   "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+   "authors": [
+    "Ripu Daman Singh Bankawat",
+    "Bikash Santra"
+   ],
+   "abstract": "One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification. We propose FedLatMix, a generator-free framework combining budgeted latent mixing with knowledge distillation. Clients train affine classifiers on normalized frozen-encoder features and transmit sampled feature midpoints with classifier parameters. The server generates source-client soft targets and trains a global classifier through confidence-weighted distillation, without public proxy data or synthetic-example optimization. Across six datasets, three CNN encoders, and three heterogeneity levels, FedLatMix achieves the highest mean accuracy in 48 of 54 settings against three statistical baselines. On CIFAR-100 with ResNet-18 under severe heterogeneity, it reaches 67.17%, exceeding the strongest of these baselines by 10.59 percentage points. Controlled comparisons show that randomized interpolation approaches unmixed-transfer accuracy, while fixed midpoints reduce measured information leakage at an accuracy cost. Non-private FedLatMix remains vulnerable to membership inference; optional differential privacy extensions quantify additional privacy--utility trade-offs.",
+   "published": "2026-12-10",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.17569"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.17569v1",
+    "PDF": "https://arxiv.org/pdf/2612.17569v1"
+   },
+   "added": "2026-12-14T07:59+00:00",
+   "fl": true,
+   "tab": "preprint",
    "graph": false
   },
   {
@@ -31831,243 +32064,6 @@
     "PDF": "https://www.nature.com/articles/s41467-026-77619-5_reference.pdf"
    },
    "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.15625",
-   "title": "FedLTLib: A Comprehensive Benchmark for Federated Long-Tail Learning",
-   "authors": [
-    "Changkun Lin",
-    "Junxiao Wang"
-   ],
-   "abstract": "Driven by the escalating demand for privacy-preserving computing, Federated Learning (FL) has witnessed remarkable progress, becoming a cornerstone technology for bridging distributed data silos in mobile edge networks. However, in real-world mobile computing environments, data is generated by heterogeneous mobile devices with varying user behaviors, leading to a significant Long-Tail Distribution. Unlike idealized balanced datasets, data in the wild manifests an acute imbalance where a minority of head classes dominate the sample space while a vast number of tail classes, often representing rare but critical edge-case events, are extremely scarce. This data heterogeneity, which we formally characterize as \"Double Heterogeneity\", referring to the superposition of global class imbalance and local statistical skew, precipitates severe performance deterioration on tail classes, thereby spurring the vital research direction of Federated Long-Tail Learning (FL-LT). To standardize evaluation and accelerate research in this field, we introduce FedLTLib, a comprehensive benchmark tailored for FL-LT. Addressing the critical issues of inconsistent experimental configurations and unfair comparisons in prior work, FedLTLib establishes a standardized evaluation framework. The platform not only incorporates diverse benchmark datasets reflecting mobile data characteristics but also implements 13 state-of-the-art FL algorithms (4 traditional FL algorithms and 9 FL-LT algorithms). By leveraging FedLTLib, researchers can perform fair and reproducible evaluations of algorithm robustness and generalization capabilities under a unified experimental protocol, ultimately advancing the deployment of robust intelligence in mobile computing ecosystems.",
-   "published": "2026-09-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.15625"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.15625",
-    "PDF": "https://arxiv.org/pdf/2609.15625"
-   },
-   "added": "2026-09-14",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.15950",
-   "title": "Privacy-Aligned Personalized Federated Learning with Compact Adaptation and Variable-Length Gaussian Communication",
-   "authors": [
-    "Yilin Xu",
-    "Chun Hei Michael Shiu",
-    "Chih Wei Ling",
-    "Linqi Song"
-   ],
-   "abstract": "Record-level differential privacy exposes a structural misalignment in personalized federated learning when client-specific variation is low-dimensional while training repeatedly releases high-dimensional updates. In this paper, we address this misalignment by releasing a private client context once and confining repeated adaptation to a fixed coefficient space. Beyond dimensionality reduction, the factorized generator induces an adaptive optimization geometry that reshapes noisy updates, and controlled ablations show that most of its private-training gain is retained by radial evolution. To further reduce the communication cost, we realize the Gaussian mechanism for coefficient updates directly through variable-length quantization with finite expected code length, so that the quantization error itself serves as the required privacy perturbation rather than extra distortion. Across MNIST and CIFAR-10, our design matches or outperforms full-model private adaptation across privacy budgets and client heterogeneity, while reducing protected uplink by a factor of 2.67 at \\(\\varepsilon=16\\) on CIFAR-10 with comparable future-client accuracy.",
-   "published": "2026-09-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.15950"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.15950",
-    "PDF": "https://arxiv.org/pdf/2609.15950"
-   },
-   "added": "2026-09-14",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.15521",
-   "title": "End-to-End Verifiable and Robust Federated Learning",
-   "authors": [
-    "Doryan Lesaignoux",
-    "Enrique M\u00e1rmol Campos",
-    "Gabriele Spini",
-    "Jos\u00e9 L. Hern\u00e1ndez-Ramos",
-    "Stephan Krenn"
-   ],
-   "abstract": "Federated learning enables multiple parties to train a shared model without centralizing raw data with the help of an aggregator, but introduces integrity risks once participants or infrastructure are not fully trustworthy. Two requirements are particularly important: robustness to poisoned or Byzantine client updates, and verifiability of the aggregator so that clients or third parties can audit the reported aggregation without learning individual updates. Existing work has largely treated these goals separately, and efficient public verifiability for robust, outlier-excluding aggregation remains limited. We present a verifiable federated learning protocol that makes a robust aggregation pipeline publicly auditable. Our design combines cryptographic commitments with non-interactive zero-knowledge proofs to certify both (i) cosine-similarity-based outlier exclusion and (ii) aggregation over the selected set, without revealing individual client updates to verifiers. In experiments under representative poisoning attacks, our method maintains high accuracy, with an average accuracy loss below 4\\% across the evaluated configurations, while keeping verification overhead practical: proof artifacts can be generated and verified within minutes at the scale studied. In summary, our results show that robust outlier exclusion and public verifiability can be jointly achieved in a federated learning setting.",
-   "published": "2026-09-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.15521"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.15521",
-    "PDF": "https://arxiv.org/pdf/2609.15521"
-   },
-   "added": "2026-09-14",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.15671",
-   "title": "Don't Send What You Don't Need: Question-Guided Token Pruning as a Privacy Defense for Vision-Language Models",
-   "authors": [
-    "Md Khalid Syfullah",
-    "Alvi Ataur Khalil"
-   ],
-   "abstract": "Visual Question Answering (VQA) with Vision-Language Models (VLMs) is increasingly used in privacy-sensitive and bandwidth-constrained settings. Federated Learning (FL), Split Learning (SL), and U-Shaped Split Learning (USL) keep raw data local, but transmitting all visual tokens across a model partition remains costly and can expose private information. We propose QPriv-VL, a question-guided, privacy-aware token-pruning framework for FL, SL, and USL that prunes visual tokens before transmission based on task utility and privacy sensitivity. Its core component is a lightweight Dynamic Threshold Predictor (DTP) that jointly estimates a sample-specific pruning ratio and a token-level retention mask in one forward pass. DTP combines question relevance, computed from cross-modal similarity between visual patches and the pooled question embedding, with a sensitivity signal derived from frozen DINOv2 features. This allows the model to suppress potentially sensitive regions while preserving patches useful for answering the question, without requiring sensitivity labels. We evaluate QPriv-VL on GQA, OK-VQA, VQAv2, SLAKE, VQA-RAD, and PathVQA against four privacy attack families: FSHA, FORA, iDLG, and attribute-inference membership inference attacks. DTP matches or outperforms fixed-ratio pruning while using substantially fewer transmitted tokens. On VQA-RAD, it reduces membership-inference attack success from 0.99 to 0.76-0.79, lowers FSHA and FORA reconstruction PSNR relative to fixed-ratio pruning, and preserves competitive VQA accuracy using about 40% of the original visual-token budget. A sensitivity exclusion ratio of 1.20 +/- 0.18 indicates preferential removal of privacy-sensitive patches, while explainability analysis shows that retention adapts to question semantics rather than generic visual saliency.",
-   "published": "2026-09-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.15671"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.15671",
-    "PDF": "https://arxiv.org/pdf/2609.15671"
-   },
-   "added": "2026-09-14",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.15871",
-   "title": "LLM-Based Schema-Aware Split Learning for Privacy-Preserving Mental Distress Prediction Across Heterogeneous Surveys",
-   "authors": [
-    "Md Khalid Syfullah",
-    "Alvi Ataur Khalil"
-   ],
-   "abstract": "Rising societal and lifestyle complexity has been linked to a growing prevalence of mental distress worldwide. Educational institutions, workplaces, clinics, etc. collect large volumes of mental health survey data to understand and reduce this burden. Collaborative analysis of such data could yield effective generalizable predictive models. Privacy constraints and varied survey designs (i.e., different questions, scales, and formats) hinder direct integration. We propose a schema-aware split learning (SL) framework that preserves privacy, using a large language model (LLM) as a shared semantic encoder to harmonize heterogeneous survey schemas across institutions. We serialize each survey record into a natural-language description, unifying disparate survey schemas into a common format. The LLM is fine-tuned for mental distress assessment via Low-Rank Adaptation (LoRA) and partitioned across client and server. Clients retain the raw survey responses locally and run only a lightweight front-end, so original records never leave the institution that collected them. The resource-intensive backbone runs on the server, minimizing client-side computation. Using LLaMA-3.2-3B-Instruct, the framework attains an average ANLS of 0.708 with only 2,000 training samples, surpasses federated learning (FL) in eight of nine settings, and cuts per-client computation by three orders of magnitude, while generalizing to unseen datasets. Overall, it enables accurate, privacy-preserving, and resource-efficient collaborative learning from heterogeneous mental health survey data.",
-   "published": "2026-09-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.15871"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.15871",
-    "PDF": "https://arxiv.org/pdf/2609.15871"
-   },
-   "added": "2026-09-14",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.15389",
-   "title": "A Game-Theoretic Framework for Incentive-Compatible AI training Under Renewable-Energy Constraints",
-   "authors": [
-    "Konstantinos Varsos",
-    "Ramin Khalili",
-    "Adamantia Stamou",
-    "George D. Stamoulis",
-    "Vasillios A. Siris"
-   ],
-   "abstract": "As artificial intelligence systems increasingly rely on distributed and collaborative training, the energy footprint of these processes becomes a shared responsibility. Modern AI training often unfolds across heterogeneous compute nodes-ranging from cloud clusters to edge devices-whose energy availability is spatially and temporally variable. At the same time, renewable energy grids experience growing levels of excess generation, creating opportunities to align computational workloads with low-carbon energy supply. In this work, we develop a game-theoretic model of carbon-aware AI training in which autonomous agents strategically choose whether to participate and how intensively to train under limited renewable energy availability. Each agent balances diminishing learning returns, rewards for remaining within green-energy budgets, and penalties for grid consumption. While our framework applies broadly to distributed AI training, we examine Federated Learning as a representative case study due to its decentralized structure and flexible scheduling. We analyze equilibrium existence, efficiency, and adaptive dynamics, and provide simulation evidence that appropriately designed incentives can eliminate grid-based energy usage while preserving model performance. Our findings demonstrate how incentive-compatible training mechanisms can enhance energy efficiency and sharply reduce carbon emissions under renewable-energy constraints.",
-   "published": "2026-09-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.15389"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.15389",
-    "PDF": "https://arxiv.org/pdf/2609.15389"
-   },
-   "added": "2026-09-14",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.16373",
-   "title": "Certified Uncertainty Propagation in One-Shot Federated Bayesian Models via Posterior Event Transport",
-   "authors": [
-    "Mahyar Mohammadi",
-    "Mohammad Hossein Badiei",
-    "Abolfazl Yaghmaei",
-    "Hamed Kebriaei"
-   ],
-   "abstract": "Probabilistic certification of Bayesian neural networks lower-bounds the posterior probability that a model satisfies a verifier-defined safety property. In one-shot federated Bayesian learning, however, the deployed model is obtained by aggregating parameters drawn from client-specific posterior distributions, so local certificates do not directly guarantee safety of the aggregated model. This paper develops a deployment-consistent certification framework by propagating local posterior events through the deployment aggregation rule, with an exact geometric characterization for Federated Averaging (FedAvg). Each client constructs disjoint hyper-rectangular regions in parameter space and computes their probability masses. The server forms Cartesian products of these regions, maps them through the deployment rule, and retains a product event only when its aggregation image is verified to satisfy the safety property. Under independent client posteriors, each product-event probability factorizes into local masses, and summing verified disjoint events yields a lower bound on safety probability of the deployed model. For FedAvg with nonnegative aggregation coefficients, the image of a Cartesian product of axis-aligned hyper-rectangles is exactly a weighted hyper-rectangle, introducing no set over-approximation. We distinguish the proposed transported-event certificate from direct certification under posterior distributions induced by FedAvg and Product-of-Gaussians aggregation. Experiments on MNIST and Fashion-MNIST under label-Dirichlet heterogeneity show that the transported FedAvg certificate ranges from 22.51% to 46.89%, while direct global certificates range from 72.05% to 91.39%. Results show that predictive accuracy and certifiable safety do not necessarily follow the same trend, and that global posterior constructions can exhibit distinct certification behavior across architectures.",
-   "published": "2026-09-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.16373"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.16373",
-    "PDF": "https://arxiv.org/pdf/2609.16373"
-   },
-   "added": "2026-09-14",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.16099",
-   "title": "SWB-DM: A Calibrated Sliced-Wasserstein-Barycenter Aggregator with Delayed-Momentum Caching for Byzantine-Robust Federated Learning under Partial Participation",
-   "authors": [
-    "Saranraj S",
-    "Saranya M S",
-    "Alex David S",
-    "Ajay Kumar A"
-   ],
-   "abstract": "Robust aggregation methods for federated learning quietly rest on a fragile assumption: that whoever shows up in a given round is a fair sample of the full population. In practice, they rarely are. When only a handful of clients participate per round, even a modest fraction of adversaries can dominate that sample and silently invalidate the finite-sample guarantees that coordinate-wise median, Krum, Bulyan, and trimmed mean all depend on. We introduce SWB-DM to address this directly. SWB treats each slice of a client update as a one-dimensional distribution, computes a trimmed Wasserstein barycenter across clients, and recovers coordinate identity via a medoid-based gauge-fixing step -- a heuristic we developed and do not claim it belongs to standard optimal-transport theory. DeMoA-style delayed momentum then caches updates across the full client population each round, decoupling robustness from whoever happened to be sampled. Trim ratio calibration is not cosmetic: under-trimming causes collapse at corruption levels a properly calibrated model survives. Across 448 CIFAR-10 configurations, plus CIFAR-100, FEMNIST, and a 500-client scalability run, we find several mechanistically distinct failure modes. Even-sample coordinate-wise median degrades to a deterministic wrong answer. Krum silently violates its own n greater than 2f+2 precondition and diverges without warning. Bulyan's n greater than or equal to 4f+3 threshold produces a sharp pass/fail boundary. On attacks, IPM defeats order-statistic defenses -- including SWB -- more reliably than ALIE, confirmed through delta-space measurements against a convergence bound. SWB-DM's cache carries a real warm-up cost, but extending all baselines to the same round budget shows its CIFAR-10 gains are disproportionately large. On CIFAR-100, FLTrust benefits more -- for reasons entirely unrelated to caching.",
-   "published": "2026-09-14",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.16099"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.16099",
-    "PDF": "https://arxiv.org/pdf/2609.16099"
-   },
-   "added": "2026-09-14",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77381-8",
-   "title": "GLM-Prior: a genomic language model for transferable sequence-derived priors in gene regulatory network inference",
-   "authors": [
-    "Claudia Skok Gibbs",
-    "Angelica Chen",
-    "Richard Bonneau",
-    "Kyunghyun Cho"
-   ],
-   "abstract": "Gene regulatory network inference depends on high-quality prior knowledge, yet curated priors are often incomplete or unavailable across species and cell types. We present GLM-Prior, a genomic language model fine-tuned to predict transcription factor-target gene interactions from nucleotide sequence. We integrate GLM-Prior with PMF-GRN in a dual-stage pipeline that combines sequence-derived priors with single-cell expression data for prior-conditioned GRN inference. Across six cell-line contexts, GLM-Prior performance scales with positive label abundance and TF coverage, showing above-chance agreement with reference networks in well-annotated mammalian settings. Single-species, species-transfer, and multi-species training show that GLM-Prior can construct informative priors across related mammalian species. Compared with accessibility-based priors, GLM-Prior achieves the highest prior performance in four of five mammalian cell lines. These benchmarks show that prior quality largely constrains GRN inference performance, positioning GLM-Prior as a transferable workflow for sequence-derived prior construction when matched experimental assays are unavailable. Gene regulatory network inference depends on high-quality prior knowledge, yet curated priors are often incomplete or unavailable across species and cell types. Here, authors present GLM-Prior, a genomic language model to predict transcription factor-target gene interactions from nucleotide sequence.",
-   "published": "2026-09-14",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77381-8"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77381-8",
-    "PDF": "https://www.nature.com/articles/s41467-026-77381-8_reference.pdf"
-   },
-   "added": "2026-09-14",
-   "score": 9,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77591-0",
-   "title": "Privacy-preserving pangenome graphs",
-   "authors": [
-    "Jacob Blindenbach",
-    "Shaunak Soni",
-    "Gamze G\u00fcrsoy"
-   ],
-   "abstract": "The human pangenome reference, often represented as a graph, promises to capture genetic diversity across populations, but open release of individual haplotypes raises significant privacy concerns, including risks of re-identification and inference of sensitive traits. To address these challenges, we introduce PanMixer, a framework for privacy-preserving pangenome graph releases that selectively obfuscates an individual's haplotypes while retaining the utility of the reference graph. PanMixer formulates the privacy-utility trade-off as a knapsack problem, where privacy risk is quantified using information-theoretic measures and utility is measured using graph properties. Using the recently released draft human pangenome graphs, we show that PanMixer robustly reduces re-identification risk under linkage attacks and genome reconstruction attempts. We also show that PanMixer preserves the accuracy of key downstream applications, including allele frequency estimation, linkage disequilibrium analysis, and read mapping. By addressing privacy concerns, PanMixer enables the inclusion of individuals, particularly those from underrepresented populations, who might otherwise be reluctant to contribute but seek representation in future genomic studies. Our results provide both a practical tool and a generalizable framework for balancing privacy and utility in future large-scale pangenome references.",
-   "published": "2026-09-14",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77591-0"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77591-0",
-    "PDF": "https://www.nature.com/articles/s41467-026-77591-0_reference.pdf"
-   },
-   "score": 6,
    "added": "2026-11-13T20:41+00:00",
    "fl": false,
    "tab": "nature",
