@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:59+00:00",
+ "updated": "2026-12-15T01:57+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -152,10 +152,10 @@
   }
  },
  "abs_tried": {
-  "10.1109/tits.2026.3705379": "2026-12-07",
+  "10.1109/tits.2026.3705379": "2026-12-15",
   "10.1109/tetc.2026.3696330": "2026-11-21",
   "10.1109/tsg.2026.3707150": "2026-11-21",
-  "10.1109/tpds.2026.3725682": "2026-12-07",
+  "10.1109/tpds.2026.3725682": "2026-12-15",
   "10.1109/tii.2025.3649540": "2026-12-02",
   "10.1109/tce.2026.3661887": "2026-11-24",
   "10.1109/tce.2026.3688316": "2026-12-02",
@@ -381,7 +381,17 @@
   "10.1109/tdsc.2026.3762489": "2026-12-12",
   "10.1109/tmc.2026.3762740": "2026-12-12",
   "10.1145/3862739.3863232": "2026-12-13",
-  "10.1145/3862739.3863358": "2026-12-13"
+  "10.1145/3862739.3863358": "2026-12-13",
+  "10.1109/tmc.2026.3763012": "2026-12-15",
+  "10.1109/tdsc.2026.3761744": "2026-12-15",
+  "10.1109/ton.2026.3762979": "2026-12-15",
+  "10.1109/tpds.2026.3763531": "2026-12-15",
+  "10.1109/tip.2026.3761530": "2026-12-15",
+  "10.1109/tii.2026.3756557": "2026-12-15",
+  "10.1109/tifs.2026.3763676": "2026-12-15",
+  "10.1109/tmlcn.2026.3763314": "2026-12-15",
+  "10.1109/tdsc.2026.3763479": "2026-12-15",
+  "10.1109/tii.2026.3754189": "2026-12-15"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -500,9 +510,259 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-14",
+ "crossref_created": "2026-12-15",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1109/tmc.2026.3763012",
+   "title": "Clustered Federated Learning with Serial Global Training and Personalized Fine-Tuning",
+   "authors": [
+    "Wenfeng Du",
+    "Bowen Huang",
+    "Wenlin Song",
+    "Haodi Zhang",
+    "Kaishun Wu"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3763012"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3763012"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tdsc.2026.3761744",
+   "title": "Clean-Label Backdoor Attack and Unlearning-Based Defense in Federated Partial Label Learning",
+   "authors": [
+    "Xinyi Sheng",
+    "Wei Bao",
+    "Yuqin Liu",
+    "Youqi Shen",
+    "Sen Fu"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Dependable and Secure Computing",
+   "dois": [
+    "10.1109/tdsc.2026.3761744"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tdsc.2026.3761744"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/ton.2026.3762979",
+   "title": "Optimization Trade-offs in Asynchronous Federated Learning: A Stochastic Networks Approach",
+   "authors": [
+    "Abdelkrim Alahyane",
+    "C\u00e9line Comte",
+    "Matthieu Jonckheere"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Networking",
+   "dois": [
+    "10.1109/ton.2026.3762979"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/ton.2026.3762979"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tpds.2026.3763531",
+   "title": "LINDA: Memory-Aware Dynamic Allocation for Horizontal and Hierarchical Split Federated Learning of LLMs",
+   "authors": [
+    "Marcio Lopes",
+    "Eric Samikwa",
+    "Torsten Braun",
+    "Luiz Bittencourt"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Parallel and Distributed Systems",
+   "dois": [
+    "10.1109/tpds.2026.3763531"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tpds.2026.3763531"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tip.2026.3761530",
+   "title": "Robust Balance Between Generalization and Personalization in Federated Parameter-Efficient Fine-Tuning",
+   "authors": [
+    "Yizhou Lu",
+    "Yawen Huang",
+    "Ziyun Cai",
+    "Tengfei Zhang",
+    "Xiaoyuan Jing",
+    "Xian Wu",
+    "Ling Shao"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Image Processing",
+   "dois": [
+    "10.1109/tip.2026.3761530"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tip.2026.3761530"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tii.2026.3756557",
+   "title": "Peer-to-Peer Energy Sharing With Federated Forecasting Over Directed Communication Topologies",
+   "authors": [
+    "Qiutong Ji",
+    "Meng Luan",
+    "Guanghui Wen"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "dois": [
+    "10.1109/tii.2026.3756557"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tii.2026.3756557"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tifs.2026.3763676",
+   "title": "Federated Learning Nodes Can Reconstruct Peers\u2019 Image Data",
+   "authors": [
+    "Ethan Wilson",
+    "Kai Yue",
+    "Chau-Wai Wong",
+    "Huaiyu Dai"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Information Forensics and Security",
+   "dois": [
+    "10.1109/tifs.2026.3763676"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tifs.2026.3763676"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmlcn.2026.3763314",
+   "title": "Quantum GAN-Assisted Peer-to-Peer Federated Learning for Decentralized O-RAN DDoS Attack Detection",
+   "authors": [
+    "Fahdah Alalyan",
+    "Franco Cirillo",
+    "Christian Esposito",
+    "Wael Jaafar",
+    "Rami Langar"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Machine Learning in Communications and Networking",
+   "dois": [
+    "10.1109/tmlcn.2026.3763314"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmlcn.2026.3763314"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tdsc.2026.3763479",
+   "title": "PrivOPFL: Private and Robust Federated Learning based on Crypto-friendly OPTICS Clustering",
+   "authors": [
+    "Xinghui Zhu",
+    "Ke Cheng",
+    "Xiaoke Zhou",
+    "Fengkai Xiang",
+    "Qingyang Zhang",
+    "Zhilou Yu",
+    "Yulong Shen"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Dependable and Secure Computing",
+   "dois": [
+    "10.1109/tdsc.2026.3763479"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tdsc.2026.3763479"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tii.2026.3754189",
+   "title": "Collaborative Continual Intelligence for Battery Manufacturing: A Federated-Split Continual Learning Approach",
+   "authors": [
+    "Xiaocan Chai",
+    "Wanpeng Zhao",
+    "Song Luo",
+    "Lingguo Cui",
+    "Runqi Chai",
+    "Yuanqing Xia",
+    "Senchun Chai"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "dois": [
+    "10.1109/tii.2026.3754189"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tii.2026.3754189"
+   },
+   "added": "2026-12-15T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
   {
    "id": "10.1145/3862739.3863232",
    "title": "Federated Sample Unlearning without Collaboration from Other Clients",
@@ -550,6 +810,46 @@
    "added": "2026-12-13T07:35+00:00",
    "fl": true,
    "tab": "conf",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79853-3",
+   "title": "MuScaRi: Multi-scale species richness estimation with deep learning",
+   "authors": [
+    "Victor Boussange",
+    "Bert Wuyts",
+    "Philipp Brun",
+    "Johanna Malle",
+    "Gabriele Midolo",
+    "Jeanne Portier",
+    "Th\u00e9ophile Sanchez",
+    "Niklaus E. Zimmermann",
+    "Irena Axmanov\u00e1",
+    "Helge Bruelheide",
+    "Milan Chytr\u00fd",
+    "Stephan Kambach",
+    "Zde\u0148ka Lososov\u00e1",
+    "Martin Ve\u010de\u0159a",
+    "Idoia Biurrun",
+    "Klaus Ecker",
+    "Jonathan Lenoir",
+    "Jens\u2010Christian Svenning",
+    "Dirk Nikolaus Karger"
+   ],
+   "abstract": "Species richness, the number of distinct species within a given area, is a fundamental indicator of ecosystem health, yet it remains difficult to assess. Biodiversity surveys typically sample areas far smaller than those relevant to ecosystem processes and biodiversity conservation, requiring upscaling methods. However, these methods fail to deliver reliable estimates in data-sparse regions or across spatial units of varying size, limiting their broader application. Here, we present a deep learning approach to estimating species richness across spatial scales from existing small-scale biodiversity surveys. Our model, MuScaRi, learns how species richness varies with sampling effort and environmental conditions, using information from well-sampled regions to improve richness estimates in environmentally similar but data-sparse ones. Once trained, MuScaRi can estimate total species richness under asymptotic sampling effort for spatial units of arbitrary size. We apply MuScaRi to ~350k vegetation plots across Europe. Validated against independent regional inventories, MuScaRi reduces estimation error of vascular plant richness by 55% relative to conventional estimators and delivers multi-scale richness maps alongside estimates of the local species accumulation rate, a key indicator for biodiversity conservation. By leveraging upscaling methods with deep learning, MuScaRi provides a unifying framework to map macroecological properties of ecosystems from sparse biodiversity data.",
+   "published": "2026-12-13",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79853-3"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79853-3",
+    "PDF": "https://doi.org/10.1038/s41467-026-79853-3"
+   },
+   "score": 7,
+   "added": "2026-12-15T01:57+00:00",
+   "fl": false,
+   "tab": "nature",
    "graph": false
   },
   {
@@ -31855,218 +32155,6 @@
    "added": "2026-09-15",
    "fl": true,
    "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.16446",
-   "title": "Adaptive Bayesian Partner Selection for Federated Clinical Centers",
-   "authors": [
-    "Navid Seidi",
-    "Satyaki Roy",
-    "Sajal K. Das"
-   ],
-   "abstract": "Federated learning (FL) in healthcare faces pronounced heterogeneity and temporal concept drift across clinical centers, where evolving patient populations and care practices shift data distributions. Existing approaches rely on persistent global communication, incurring substantial bandwidth overhead while risking negative transfer from poorly aligned peers. We propose Adaptive Bayesian Partner Selection (ABPS), a peer-to-peer framework that governs who collaborates, when, and at what cost. Each center maintains a Beta-Bernoulli posterior over prospective peers' Shapley marginal utility, ranks candidates with an Upper Confidence Bound (UCB) criterion, and forms collaborations through a lightweight propose-reject mechanism, with the option to abstain from communication when no mutually beneficial partner exists. The framework admits a stochastic decision interpretation, yielding finite-sample concentration guarantees and O(kappa log T) regret in partner selection, along with conditions under which intentional isolation is optimal under negative transfer. Lightweight extensions (head personalization, bfloat16 quantized communication, and a tunable active-set size) further improve efficiency, and a goal-aware metadata filter enables institution-specific collaboration strategies. On binary in-hospital mortality prediction over the first 24 hours of an ICU stay, with 230 non-IID clinical centers drawn from MIMIC-IV, the full ABPS-X variant matches the strongest federated baseline (FedDyn, AUROC 0.758) at 0.09x the communication cost of FedAvg, with reduced variability. A diversity-driven configuration activates intentional isolation for a substantial fraction of centers. These results show that adaptive, utility-aware collaboration reduces communication without sacrificing accuracy when centers are numerous and small, offering a scalable paradigm for healthcare FL.",
-   "published": "2026-09-15",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.16446"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.16446",
-    "PDF": "https://arxiv.org/pdf/2609.16446"
-   },
-   "added": "2026-09-15",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.17284",
-   "title": "Personalized Federated Learning through Global Knowledge Distillation and Local Head Adaptation",
-   "authors": [
-    "Polycarpo Souza Neto",
-    "Jos\u00e9 Mairton B. da Silva",
-    "Charles C. Cavalcante"
-   ],
-   "abstract": "Statistical heterogeneity limits federated learning when a single global classifier cannot represent client-specific label distributions. In this work, we propose Personalized Federated Knowledge Distillation with Head Adaptation (pFedKDH), which aggregates only the shared backbone, keeps persistent client-specific heads, and uses a recalibrated global head as a teacher during local training. Across MNIST, Fashion-MNIST, CIFAR10, and CIFAR100 under class-wise Dirichlet partitions, pFedKDH obtains the best accuracy in most settings, with accuracy gaps up to 37.67\\% over the weakest baseline and consistently low standard deviation across repetitions. Component-wise diagnostics and convergence results support the role of persistent heads and distillation-guided local optimization under label-skewed data.",
-   "published": "2026-09-15",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.17284"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.17284",
-    "PDF": "https://arxiv.org/pdf/2609.17284"
-   },
-   "added": "2026-09-15",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.17685",
-   "title": "Local Epochs, Averaging, and Variable Selection in Federated Lasso",
-   "authors": [
-    "Keivan Bolouri"
-   ],
-   "abstract": "Theoretical analysis and Monte Carlo simulation separate local-epoch effects from averaging and tuning effects in federated Lasso. How much local work should precede averaging when fitting a sparse regression? An orthogonal calculation shows that extra epochs can have no effect while averaging still enlarges the selected set. A correlated two-site construction gives an exact, nonmonotone limiting objective gap and its minimizing epoch count. We then compare coordinate-descent averaging, two thresholding modifications, and adapted FedDualAvg across twelve scenarios and 600 replicates. Methods share a penalty, independent validation samples, selection rules, and resource limits. FedDualAvg generally achieves smaller objective gaps but does not always recover variables better. Thresholding gains depend strongly on selection rules. Epoch effects vary with correlation, signal strength, site allocation, and the outcome measured. These results distinguish faster iteration from better optimization, prediction, and variable selection.",
-   "published": "2026-09-15",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.17685"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.17685",
-    "PDF": "https://arxiv.org/pdf/2609.17685"
-   },
-   "added": "2026-09-15",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77855-9",
-   "title": "Plasma autoantibody profiling via PhIP-seq and machine learning for diagnosis of esophageal squamous cell carcinoma",
-   "authors": [
-    "Ming-Jun Jin",
-    "Yi\u2010Wei Xu",
-    "Xiong-Xing He",
-    "Ming\u2010liang Ma",
-    "Wen-Zhi Wu",
-    "Jun-Feng Zhang",
-    "Pan De-yuan",
-    "Shu-Xian Chen",
-    "Geng Wang",
-    "Qingfeng Huang",
-    "Su-Zuan Chen",
-    "He-Cheng Huang",
-    "Yu\u2010Hui Peng",
-    "Sheng\u2010ce Tao",
-    "Yang Li",
-    "En\u2010Min Li",
-    "Li\u2010Yan Xu"
-   ],
-   "abstract": "Early diagnosis of esophageal squamous cell carcinoma (ESCC) is crucial for improving patient survival. This study employed phage immunoprecipitation sequencing (PhIP-Seq) to comprehensively profile circulating autoantibodies using 1039 plasma samples from a multicenter cohort. Through integrated machine learning approaches, we identified a panel of core antigenic peptides that effectively distinguish ESCC patients from normal controls. The established diagnostic model, based on XGBoost and featuring autoantibodies against antigens such as KMT2C and INPP4B, demonstrated robust performance across multiple validation sets. It achieved area under the curve (AUC) values of 0.912 (95% CI: 0.878-0.946) in the training set, 0.782 (95% CI: 0.696-0.868) in the internal validation set, 0.809 (95% CI: 0.762-0.856) and 0.729 (95% CI: 0.570-0.889) in two independent external cohorts, respectively. Furthermore, the model showed preliminary potential in assessing treatment response, suggesting its possible utility in disease monitoring, although this finding requires independent validation in larger prospective cohorts. This work provides a framework for non-invasive ESCC detection and precision management.",
-   "published": "2026-09-15",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77855-9"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77855-9",
-    "PDF": "https://www.nature.com/articles/s41467-026-77855-9_reference.pdf"
-   },
-   "added": "2026-09-15",
-   "score": 8,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77642-6",
-   "title": "Multimodal data-driven clustering analysis of heart failure patients identifies two distinct patterns of heart failure with preserved ejection fraction: Results from the PACIFIC-PRESERVED study",
-   "authors": [
-    "Jean\u2010S\u00e9bastien Hulot",
-    "Pierre\u2010Yves Herv\u00e9",
-    "Nicolas Girerd",
-    "Fr\u00e9d\u00e9rique Ch\u00e9zalviel-Guilbert",
-    "Philip Janiak",
-    "Pierre Boutouyrie",
-    "Jean-Joseph Christophe",
-    "Ariel A. Cohen",
-    "Thibaud Damy",
-    "Liliane Berkani",
-    "K\u00e9vin Duarte",
-    "Caroline Fraslon",
-    "H\u00fcseyin Firat",
-    "Olivier Hanon",
-    "Richard Isnard",
-    "Guillaume Jondeau",
-    "\u00c9lie Mousseaux",
-    "Mathieu Pernot",
-    "Andrea Ruiz\u2010Velasco",
-    "Alfonso Sartorius",
-    "Beno\u00eet Tyl",
-    "Gilles Soulat",
-    "Philippe Boutinaud",
-    "Damien Logeart"
-   ],
-   "abstract": "Heart failure with preserved ejection fraction (HFpEF) accounts for over half of heart failure cases but remains poorly defined due to its clinical heterogeneity. In the prospective PACIFIC-Preserved cohort (NCT04189029, n = 155), we applied multimodal deep phenotyping, including high-throughput proteomics, and unsupervised machine learning to identify biologically distinct HFpEF subgroups. Multiview clustering revealed two major HFpEF phenogroups: PEF1, characterized by inflammatory signaling, TNF receptor activation, cardio-skeletal injury, and greater renal dysfunction; and PEF2, marked by endothelial stress and milder perturbations. Conventional diagnostics alone could not reliably distinguish these subgroups, but a multimodal classifier integrating clinical, imaging, and proteomic variables achieved high predictive accuracy (F1-score 0.87). External validation in the MEDIA-DHF cohort (n = 456) confirmed that PEF1 was independently associated with adverse outcomes (adjusted HR 2.27, 95% CI 1.04\u20134.94). These findings establish a classifier-driven, biologically informed stratification of HFpEF, providing a framework for precision medicine in heart failure. Heart failure with preserved ejection fraction is clinically heterogeneous, complicating efforts to identify patients at highest risk. Here, the authors show that integrating proteomics with machine learning reveals two biologically distinct subtypes with different prognoses, including a high-risk inflammatory cardiorenal phenotype.",
-   "published": "2026-09-15",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77642-6"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77642-6",
-    "PDF": "https://www.nature.com/articles/s41467-026-77642-6_reference.pdf"
-   },
-   "added": "2026-09-15",
-   "score": 7,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s44387-026-00158-3",
-   "title": "Efficient physics-interpretable deep learning for skillful tropical stratosphere dynamics modeling",
-   "authors": [
-    "Ran Tao",
-    "Xianghui Xue",
-    "Hao Chen",
-    "Fenghua Ling",
-    "Fei Xie",
-    "Ben Fei",
-    "Lei Bai",
-    "Xiankang Dou"
-   ],
-   "abstract": "Tropical stratospheric dynamics, dominated by the quasi-biennial oscillation (QBO), exert profound influences on global atmospheric circulation, climate variability, and the occurrence of extreme events. Despite decades of development, current dynamical models still struggle with interannual prediction and climate simulation of the QBO, exhibiting pronounced deficiencies in representing its amplitude and downward propagation in the lower stratosphere. Here, we propose SETA-DL, a parameter-efficient deep learning algorithm designed to model the temporal evolution of tropical stratospheric dynamics, which captures QBO disruption events with enhanced precision relative to state-of-the-art operational systems. Interpretability analyses reveal that SETA-DL encodes tropical wind variability into two anti-phased patterns, consistent with the modulation associated with equatorial Kelvin waves and mixed Rossby-gravity wave activity. Guided by these learned dynamical features, SETA-DL reconstructs historical simulations and future climate projections with improved physical consistency, reducing inter-model spread while recovering previously underrepresented dynamical wave modes. Our artificial intelligence method generates projections spanning 85 years within 3 node-seconds, highlighting the potential of data-driven approaches to enhance the fidelity of stratospheric simulations at substantially lower computational cost and enable more reliable assessments of future QBO behavior under global warming.",
-   "published": "2026-09-15",
-   "venue": "npj Artificial Intelligence",
-   "dois": [
-    "10.1038/s44387-026-00158-3"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s44387-026-00158-3",
-    "PDF": "https://www.nature.com/articles/s44387-026-00158-3_reference.pdf"
-   },
-   "score": 10,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77619-5",
-   "title": "On-demand design of controlled-release systems using an expert-mimic AI framework",
-   "authors": [
-    "Ying\ufffd Qin",
-    "Rushuang Zhou",
-    "Yali Ming",
-    "Bohao Li",
-    "Yuning Hu",
-    "Donglin Sui",
-    "Jingxuan Liu",
-    "Hang Wang",
-    "Guanghui Ma",
-    "Yuedong Yang",
-    "Yining Dong",
-    "Yufei Xia"
-   ],
-   "abstract": "Navigating a vast formulation-preparation design space that is highly sensitive to perturbations makes trial-and-error approaches inefficient and costly for diverse clinical needs. Here, we introduce an expert-mimic AI framework called E-MAF that integrates a process-aware surrogate with an optimized genetic algorithm to emulate coarse-to-fine reasoning, autonomously generating lab-ready designs tailored to desired release profiles. We show that E-MAF delivers on-demand release and shortens design cycles from 6-12 months to approximately 1 hour. We demonstrate that in vitro release, in vivo pharmacokinetics and therapeutic effects match or surpass commercial benchmarks across 7 active pharmaceutical ingredients. We show that E-MAF also enables release profiles that are hard to achieve by conventional approaches, exemplified by \u22642% risperidone burst within 1 h and near-zero-order release over ~28 days in vivo. These results demonstrate E-MAF\u2019s potential to accelerate polymeric controlled-release system development and drug-delivery industrialization. Here the authors develop an AI framework called E-MAF that, starting from a desired release profile, couples process-aware prediction with expert-mimic evolutionary search to generate interpretable, lab-ready formulations for controlled release systems.",
-   "published": "2026-09-15",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77619-5"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77619-5",
-    "PDF": "https://www.nature.com/articles/s41467-026-77619-5_reference.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
    "graph": false
   },
   {
