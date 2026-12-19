@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:53+00:00",
+ "updated": "2026-12-19T12:20+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -1114,7 +1114,48 @@
   "10.1109/tdsc.2026.3764460": "2026-12-18",
   "10.1109/tcad.2026.3727878": "2026-12-18",
   "10.1109/tcss.2026.3761804": "2026-12-18",
-  "10.1109/tnnls.2026.3757218": "2026-12-18"
+  "10.1109/tnnls.2026.3757218": "2026-12-18",
+  "10.1109/cvpr54509.2026.03678": "2026-12-19",
+  "10.1109/cvpr54509.2026.01635": "2026-12-19",
+  "10.1109/cvpr54509.2026.02964": "2026-12-19",
+  "10.1109/cvpr54509.2026.01634": "2026-12-19",
+  "10.1109/cvpr54509.2026.01244": "2026-12-19",
+  "10.1109/cvpr54509.2026.03392": "2026-12-19",
+  "10.1109/cvpr54509.2026.01633": "2026-12-19",
+  "10.1109/cvpr54509.2026.00318": "2026-12-19",
+  "10.1109/cvpr54509.2026.02292": "2026-12-19",
+  "10.1109/cvpr54509.2026.00966": "2026-12-19",
+  "10.1109/cvpr54509.2026.00320": "2026-12-19",
+  "10.1109/cvpr54509.2026.01636": "2026-12-19",
+  "10.1109/cvpr54509.2026.00317": "2026-12-19",
+  "10.1109/cvpr54509.2026.00319": "2026-12-19",
+  "10.1109/cvpr54509.2026.01970": "2026-12-19",
+  "10.1109/cvpr54509.2026.00316": "2026-12-19",
+  "10.1109/cvpr54509.2026.03677": "2026-12-19",
+  "10.1109/cvpr54509.2026.03770": "2026-12-19",
+  "10.1109/cvpr54509.2026.02294": "2026-12-19",
+  "10.1109/cvpr54509.2026.02965": "2026-12-19",
+  "10.1109/cvpr54509.2026.02961": "2026-12-19",
+  "10.1109/cvpr54509.2026.01632": "2026-12-19",
+  "10.1109/cvpr54509.2026.02291": "2026-12-19",
+  "10.1109/cvpr54509.2026.00321": "2026-12-19",
+  "10.1109/cvpr54509.2026.01631": "2026-12-19",
+  "10.1109/cvpr54509.2026.01607": "2026-12-19",
+  "10.1109/cvpr54509.2026.02966": "2026-12-19",
+  "10.1109/cvpr54509.2026.03675": "2026-12-19",
+  "10.1109/cvpr54509.2026.02747": "2026-12-19",
+  "10.1109/cvpr54509.2026.02290": "2026-12-19",
+  "10.1109/cvpr54509.2026.00968": "2026-12-19",
+  "10.1109/cvpr54509.2026.00965": "2026-12-19",
+  "10.1109/cvpr54509.2026.02963": "2026-12-19",
+  "10.1109/cvpr54509.2026.03769": "2026-12-19",
+  "10.1109/cvpr54509.2026.03680": "2026-12-19",
+  "10.1109/cvpr54509.2026.00969": "2026-12-19",
+  "10.1109/cvpr54509.2026.03676": "2026-12-19",
+  "10.1109/cvpr54509.2026.00967": "2026-12-19",
+  "10.1109/cvpr54509.2026.03679": "2026-12-19",
+  "10.1109/cvpr54509.2026.02289": "2026-12-19",
+  "10.1109/tmc.2026.3765040": "2026-12-19"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -1233,9 +1274,1260 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-18",
+ "crossref_created": "2026-12-19",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "dblp:conf/cvpr/BacellarMFLMJ26",
+   "title": "Single-Round Scalable Analytic Federated Learning",
+   "authors": [
+    "Alan T. L. Bacellar",
+    "Mustafa Munir",
+    "Felipe M. G. Fran\u00e7a",
+    "Priscila M. V. Lima",
+    "Radu Marculescu",
+    "Lizy K. John"
+   ],
+   "abstract": "Federated Learning (FL) is plagued by two key challenges: high communication overhead and performance collapse on heterogeneous (non-IID) data. Analytic FL (AFL) provides a single-round, data distribution invariant solution, but is limited to linear models. Subsequent non-linear approaches, like DeepAFL, regain accuracy but sacrifice the single-round benefit. In this work, we break this trade-off. We propose SAFLe, a framework that achieves scalable non-linear expressivity by introducing a structured head of bucketed features and sparse, grouped embeddings. We prove this non-linear architecture is mathematically equivalent to a high-dimensional linear regression. This key equivalence allows SAFLe to be solved with AFL's single-shot, invariant aggregation law. Empirically, SAFLe establishes a new state-of-the-art for analytic FL, significantly outperforming both linear AFL and multi-round DeepAFL in accuracy across all benchmarks, demonstrating a highly efficient and scalable solution for federated vision.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03678"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Bacellar_Single-Round_Scalable_Analytic_Federated_Learning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/ChenW26",
+   "title": "ProxyFL: A Proxy-Guided Framework for Federated Semi-Supervised Learning",
+   "authors": [
+    "Duowen Chen",
+    "Yan Wang"
+   ],
+   "abstract": "Federated Semi-Supervised Learning (FSSL) aims to collaboratively train a global model across clients by leveraging partially-annotated local data in a privacy-preserving manner. In FSSL, data heterogeneity is a challenging issue, which exists both across clients and within clients. External heterogeneity refers to the data distribution discrepancy across different clients, while internal heterogeneity represents the mismatch between labeled and unlabeled data within clients. Most FSSL methods typically design fixed or dynamic parameter aggregation strategies to collect client knowledge on the server (external) and / or filter out low-confidence unlabeled samples to reduce mistakes in local client (internal). But, the former is hard to precisely fit the ideal global distribution via direct weights, and the latter results in fewer data participation into FL training. To this end, we propose a proxy-guided framework called ProxyFL that focuses on simultaneously mitigating external and internal heterogeneity via a unified proxy. I.e., we consider the learnable weights of classifier as proxy to simulate the category distribution both locally and globally. For external, we explicitly optimize global proxy against outliers instead of direct weights; for internal, we re-include the discarded samples into training by a positive-negative proxy pool to mitigate the impact of potentially-incorrect pseudo-labels. Insight experiments & theoretical analysis show our significant performance and convergence in FSSL.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01635"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ProxyFL_A_Proxy-Guided_Framework_for_Federated_Semi-Supervised_Learning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/DengLLCZ26",
+   "title": "Guiding Diffusion Models with Fine-Grained Conditions and Semantics-Preserving Sampling for One-Shot Federated Learning",
+   "authors": [
+    "Xiaojun Deng",
+    "Tianchi Liao",
+    "Zhiyuan Liu",
+    "Chuan Chen",
+    "Zibin Zheng"
+   ],
+   "abstract": "One-shot Federated Learning (OSFL) has emerged as a promising paradigm to mitigate the high communication overhead of traditional federated learning. However, its effectiveness is often hindered by data heterogeneity across clients. While recent methods leverage pre-trained diffusion models to generate data for OSFL, they often struggle with some practical limitations, including a lack of semantic fidelity in capturing the fine-grained characteristics of local data, and insufficient diversity in the generated data, which collectively degrade the performance of the global model. To address these challenges, we propose Espresso, a novel framework that enhances both the fidelity and diversity of synthetic data in OSFL. Espresso consists of two main components: (1) Fine-Grained Condition Learning, which learns fine-grained conditional embeddings to improve semantic fidelity and diversity by modeling intra-category patterns, and (2) Semantics-Preserving Sampling, which diversifies the generated data by modeling the distribution of latent noises and applying a self-reflection sampling strategy. Extensive experiments on benchmark datasets demonstrate that Espresso can improve the semantic fidelity and diversity of the synthetic data, leading to an enhancement in the performance of the global model compared to state-of-the-art OSFL methods under data heterogeneity.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02964"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Guiding_Diffusion_Models_with_Fine-Grained_Conditions_and_Semantics-Preserving_Sampling_for_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/GuoZLLTZ26",
+   "title": "Few-for-Many Personalized Federated Learning",
+   "authors": [
+    "Ping Guo",
+    "Tiantian Zhang",
+    "Xi Lin",
+    "Xiang Li",
+    "Zhi-Ri Tang",
+    "Qingfu Zhang"
+   ],
+   "abstract": "Personalized Federated Learning (PFL) aims to train customized models for clients with highly heterogeneous data distributions while preserving data privacy. Existing approaches often rely on heuristics like clustering or model interpolation, which lack principled mechanisms for balancing heterogeneous client objectives. Serving $M$ clients with distinct data distributions is inherently a multi-objective optimization problem, where achieving optimal personalization ideally requires $M$ distinct models on the Pareto front. However, maintaining $M$ separate models poses significant scalability challenges in federated settings with hundreds or thousands of clients. To address this challenge, we reformulate PFL as a few-for-many optimization problem that maintains only $K$ shared server models ($K \\ll M$) to collectively serve all $M$ clients. We prove that this framework achieves near-optimal personalization: the approximation error diminishes as $K$ increases and each client's model converges to each client's optimum as data grows. Building on this reformulation, we propose FedFew, a practical algorithm that jointly optimizes the $K$ server models through efficient gradient-based updates. Unlike clustering-based approaches that require manual client partitioning or interpolation-based methods that demand careful hyperparameter tuning, FedFew automatically discovers the optimal model diversity through its optimization process. Experiments across vision, NLP, and real-world medical imaging datasets demonstrate that FedFew, with just 3 models, consistently outperforms other state-of-the-art approaches. Code is available at https://github.com/pgg3/FedFew.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01634"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Few-for-Many_Personalized_Federated_Learning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/HeHFQZY26",
+   "title": "Batman: Benign Knowledge Alignment Through Malicious Null Space in Federated Backdoor Attack",
+   "authors": [
+    "Wenwen He",
+    "Wenke Huang",
+    "Yiyang Fang",
+    "Wenjie Qu",
+    "Jiaheng Zhang",
+    "Mang Ye"
+   ],
+   "abstract": "Federated Learning (FL), a distributed learning paradigm that enables local training on user-held data across decentralized devices, is vulnerable to backdoor attacks due to limited visibility into client updates. Exploiting this opacity, adversaries induce targeted misbehavior on trigger inputs without affecting overall performance, thereby compromising the trust and integrity of collaborative training in federated learning systems. Existing federated backdoor attacks mainly concentrate on benign knowledge alignment on trigger-surface design or representation guidance to evade defense mechanisms. However, trigger-surface attacks suffer from insufficient alignment, leaving malicious knowledge distinguishable from benign updates. In contrast, representation-guided attacks attempt to obscure the boundary between benign and malicious behaviors. Nevertheless, excessive incorporation of benign knowledge within a shared parameter space leads to over-alignment, ultimately degrading attack effectiveness. To overcome shared parameter space dilemma in backdoor attack, we propose Batman, a novel backdoor attack that aligns benign knowledge within the malicious null space, which effectively decouples malicious space from shared parameter space and enables benign alignment in an orthogonal direction of this space that does not interfere with the attack effectiveness. To further enhance stealthiness, we combine both clean and global models to guide the alignment perturbation within this null space to evade detection. Experiments on four benchmark datasets demonstrate that Batman consistently achieves strong backdoor performance while remaining stealthy under various defenses.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01244"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/He_Batman_Benign_Knowledge_Alignment_Through_Malicious_Null_Space_in_Federated_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/HouCWWZTL26",
+   "title": "FedAdamom: Adaptive Momentum for Improved Generalization in Federated Optimization",
+   "authors": [
+    "Wenjie Hou",
+    "Tianxiang Chen",
+    "Feng Wang",
+    "Tiantong Wu",
+    "Zhiming Zheng",
+    "Shaoting Tang",
+    "Wei Yang Bryan Lim"
+   ],
+   "abstract": "Federated learning (FL) has emerged as a widely adopted training paradigm for privacy-preserving machine learning. Despite the past success of SGD-based methods, they still suffer from severe data heterogeneity and the lack of adaptivity in practical applications. While several adaptive federated optimization methods (such as FedAdam) have been proposed and demonstrated to achieve faster convergence, they fail to show significant improvements in generalization performance under highly heterogeneous data distributions, and their optimization and generalization mechanisms remain insufficiently understood. To fill this gap, we introduce diffusion theory into the adaptive federated optimization framework and analyze the distinct effects of adaptive learning rate and global momentum from the perspectives of saddle-point escaping and flat-minima selection. Theoretical results show that although FedAdam outperforms FedAvg/FedAvgM in escaping saddle points, the latter escapes sharp minima more efficiently. The root cause lies in that adaptive learning rates, while enhancing saddle-point escape, weaken the preference for flat minima. Motivated by these insights, we propose FedAdamom, a new adaptive federated optimization algorithm that adapts the momentum hyperparameter rather than the learning rate. FedAdamom maintains strong saddle-point escaping capability while enhancing flat-minima selection. We further establish its convergence guarantees under non-convex objectives. Extensive experiments demonstrate that FedAdamom significantly outperforms existing adaptive federated optimization methods in terms of convergence speed, generalization performance, and preference for flat minima.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03392"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Hou_FedAdamom_Adaptive_Momentum_for_Improved_Generalization_in_Federated_Optimization_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/HouSYYSGZL26",
+   "title": "Fine-Tuning Impairs the Balancedness of Foundation Models in Long-tailed Personalized Federated Learning",
+   "authors": [
+    "Shihao Hou",
+    "Chikai Shang",
+    "Zhiheng Yang",
+    "Jiacheng Yang",
+    "Xinyi Shang",
+    "Junlong Gao",
+    "Yiqun Zhang",
+    "Yang Lu"
+   ],
+   "abstract": "Personalized federated learning (PFL) with foundation models has emerged as a promising paradigm enabling clients to adapt to heterogeneous data distributions. However, real-world scenarios often face the co-occurrence of non-IID data and long-tailed class distributions, presenting unique challenges that remain underexplored in PFL. In this paper, we investigate this long-tailed personalized federated learning and observe that current methods suffer from two limitations: (i) fine-tuning degrades performance below zero-shot baselines due to the erosion of inherent class balance in foundation models; (ii) conventional personalization techniques further transfer this bias to local models through parameter or feature-level fusion. To address these challenges, we propose Federated Learning via Gradient Purification and Residual Learning (FedPuReL), which preserves balanced knowledge in the global model while enabling unbiased personalization. Specifically, we purify local gradients using zero-shot predictions to maintain a class-balanced global model, and model personalization as residual correction atop the frozen global model. Extensive experiments demonstrate that FedPuReL consistently outperforms state-of-the-art methods, achieving superior performance on both global and personalized models across diverse long-tailed scenarios. The code is available at https://github.com/shihaohou/FedPuReL.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01633"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Hou_Fine-Tuning_Impairs_the_Balancedness_of_Foundation_Models_in_Long-tailed_Personalized_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/JiangHCS26",
+   "title": "Submodel Extraction for Efficient and Personalized Federated Learning via Optimal Transport",
+   "authors": [
+    "Zheng Jiang",
+    "Nan He",
+    "Yiming Chen",
+    "Lifeng Sun"
+   ],
+   "abstract": "Federated Learning (FL) enables collaborative model training while preserving data privacy, but its practical deployment is hampered by system and statistical heterogeneity. While federated network pruning offers a path to mitigate these issues, existing methods face a critical dilemma: server-side pruning lacks personalization, whereas client-side pruning is computationally prohibitive for resource-constrained devices. Furthermore, the pruning process itself induces significant parametric divergence among heterogeneous submodels, destabilizing training and hindering global convergence. To address these challenges, we propose SubFLOT, a novel framework for server-side personalized federated pruning. SubFLOT introduces an Optimal Transport-enhanced Pruning (OTP) module that treats historical client models as proxies for local data distributions, formulating the pruning task as a Wasserstein distance minimization problem to generate customized submodels without accessing raw data. Concurrently, to counteract parametric divergence, our Scaling-based Adaptive Regularization (SAR) module adaptively penalizes a submodel's deviation from the global model, with the penalty's strength scaled by the client's pruning rate. Comprehensive experiments demonstrate that SubFLOT consistently and substantially outperforms state-of-the-art methods, underscoring its potential for deploying efficient and personalized models on resource-constrained edge devices.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00318"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Submodel_Extraction_for_Efficient_and_Personalized_Federated_Learning_via_Optimal_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/KongYJK26",
+   "title": "Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations",
+   "authors": [
+    "Eun Gyung Kong",
+    "Je Won Yeom",
+    "Yonghoon Jeon",
+    "Taesup Kim"
+   ],
+   "abstract": "Federated Learning (FL) facilitates decentralized model training while preserving data privacy. However, achieving both robust generalization and effective personalization simultaneously in heterogeneous (non-IID) environments remains a formidable challenge. Furthermore, the widespread adoption of proprietary Foundation Models (FMs) introduces a critical requirement for dual privacy: (a) protecting sensitive client data and (b) securing the server's valuable intellectual property. This mandates strictly black-box access to the FM. To address these multifaceted challenges, we introduce FedOT, a novel FL framework optimized for black-box FMs. FedOT employs a shared global task-dependent classifier while facilitating local adaptation through client-specific orthogonal transformations applied externally to the FM embeddings. This architecture inherently guarantees that the FM's internal parameters remain inaccessible and unmodified. By enforcing orthogonality, FedOT effectively mitigates gradient conflicts across diverse clients, which is theoretically bounded, preserves the semantic integrity of the FM representations, and achieves robust performance under significant data heterogeneity. The synergy of global and local parameters optimally balances generalization and personalization, markedly outperforming baseline FL methods across diverse benchmarks. Extensive empirical analysis, including rigorous multi-seed validation and scalability assessments, substantiates the robustness, efficiency, and superior performance of FedOT.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02292"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Generalized_and_Personalized_Federated_Learning_with_Black-Box_Foundation_Models_via_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/KouWHHXWJJLGY26",
+   "title": "FedHarmony: Harmonizing Heterogeneous Label Correlations in Federated Multi-Label Learning",
+   "authors": [
+    "Zhiqiang Kou",
+    "Junxiang Wu",
+    "Wenke Huang",
+    "Wenwen He",
+    "Ming-Kun Xie",
+    "Changwei Wang",
+    "Yuheng Jia",
+    "Di Jiang",
+    "Yang Liu",
+    "Xin Geng",
+    "Qiang Yang"
+   ],
+   "abstract": "Federated Multi-Label Learning is a distributed paradigm where multiple clients possess heterogeneous multi-label data and perform collaborative learning under privacy constraints without sharing raw data. However, modeling label correlations under heterogeneous distributions remains challenging. Due to client-specific label spaces and varying co-occurrence patterns, correlations learned by individual clients inevitably deviate from the global structure, a phenomenon we term label correlation drift. To address this, we propose FedHarmony, a framework that harmonizes heterogeneous label correlations across clients. It introduces consensus correlation, capturing agreement among other clients and serving as a global teacher to correct biased local estimates. During aggregation, FedHarmony evaluates each client by both data size and correlation quality, assigning weights accordingly. Moreover, we develop an accelerated optimization algorithm for FedHarmony and theoretically establish faster convergence without sacrificing accuracy. Experiments on real-world federated multi-label datasets show that FedHarmony consistently outperforms state-of-the-art methods.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00966"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Kou_FedHarmony_Harmonizing_Heterogeneous_Label_Correlations_in_Federated_Multi-Label_Learning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/LeNQKHH26",
+   "title": "FedDAP: Domain-Aware Prototype Learning for Federated Learning under Domain Shift",
+   "authors": [
+    "Huy Q. Le",
+    "Loc X. Nguyen",
+    "Yu Qiao",
+    "Seong Tae Kim",
+    "Eui-Nam Huh",
+    "Choong Seon Hong"
+   ],
+   "abstract": "Federated Learning (FL) enables decentralized model training across multiple clients without exposing private data, making it ideal for privacy-sensitive applications. However, in real-world FL scenarios, clients often hold data from distinct domains, leading to severe domain shift and degraded global model performance. To address this, prototype learning has been emerged as a promising solution, which leverages class-wise feature representations. Yet, existing methods face two key limitations: (1) Existing prototype-based FL methods typically construct a $\\textit{single global prototype}$ per class by aggregating local prototypes from all clients without preserving domain information. (2) Current feature-prototype alignment is $\\textit{domain-agnostic}$, forcing clients to align with global prototypes regardless of domain origin. To address these challenges, we propose Federated Domain-Aware Prototypes (FedDAP) to construct domain-specific global prototypes by aggregating local client prototypes within the same domain using a similarity-weighted fusion mechanism. These global domain-specific prototypes are then used to guide local training by aligning local features with prototypes from the same domain, while encouraging separation from prototypes of different domains. This dual alignment enhances domain-specific learning at the local level and enables the global model to generalize across diverse domains. Finally, we conduct extensive experiments on three different datasets: DomainNet, Office-10, and PACS to demonstrate the effectiveness of our proposed framework to address the domain shift challenges. The code is available at https://github.com/quanghuy6997/FedDAP.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00320"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Le_FedDAP_Domain-Aware_Prototype_Learning_for_Federated_Learning_under_Domain_Shift_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/LinYXW26",
+   "title": "Domain Sensitive Federated Learning with Fisher-Informed Pruning",
+   "authors": [
+    "Chenchen Lin",
+    "Wenhao Yuan",
+    "Zhengji Xu",
+    "Xuehe Wang"
+   ],
+   "abstract": "Federated Learning (FL) serves as a prominent distributed training paradigm, enabling devices to collaboratively train a shared model with local data. However, in practice, clients generally possess data from multiple distributional domains, posing significant challenges to efficiency and generalization. In this paper, we propose a domain-sensitive federated pruning framework, FedFIP, that preserves domain-invariant structures while retaining domain-specific representations. The Domain-Sensitive Fisher Pruning (DSFP) module estimates channel importance per domain via Fisher information, and uploads this signal to the server to obtain a globally shared pruning mask. Given local domain heterogeneity, each client reuses its Fisher information to selectively reactivate domain-specific channels, yielding personalized sparse models that remain structurally aligned yet adapt to local heterogeneity. To further enhance performance, we adopt a Domain-Sensitive Regularization (DSR) module: the server builds domain prototypes from uploaded importance signals and broadcasts them back. Guided by the domain prototypes, we adopt a structure-contrastive loss to strengthen intra-domain consistency and inter-domain discriminability. We propose a structure-aware aggregation algorithm that fuses heterogeneous personalized architectures into a domain-generalized global model. Experiments on multi-domain benchmarks demonstrate that FedFIP surpasses state-of-the-art FL baselines while substantially shrinking model size.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01636"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Domain_Sensitive_Federated_Learning_with_Fisher-Informed_Pruning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/LiuXML26",
+   "title": "DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models",
+   "authors": [
+    "Jin Liu",
+    "Ning Xi",
+    "Yinbin Miao",
+    "Junkang Liu"
+   ],
+   "abstract": "Balancing convergence efficiency and robustness under Differential Privacy (DP) is a central challenge in Federated Learning (FL). While AdamW accelerates training and fine-tuning in large-scale models, we find that directly applying it to Differentially Private FL (DPFL) suffers from three major issues: (i) data heterogeneity and privacy noise jointly amplify the variance of second-moment estimator, (ii) DP perturbations bias the second-moment estimator, and (iii) DP amplify AdamW sensitivity to local overfitting, worsening client drift. We propose DP-FedAdamW, the first AdamW-based optimizer for DPFL. It restores AdamW under DP by stabilizing second-moment variance, removing DP-induced bias, and aligning local updates to the global descent to curb client drift. Theoretically, we establish an unbiased second-moment estimator and prove a linearly accelerated convergence rate without any heterogeneity assumption, while providing tighter $(\\varepsilon,\u03b4)$-DP guarantees. Our empirical results demonstrate the effectiveness of DP-FedAdamW across language and vision Transformers and ResNet-18. On Tiny-ImageNet (Swin-Base, $\\varepsilon=1$), DP-FedAdamW outperforms the state-of-the-art (SOTA) by 5.83\\%. The code is available in Appendix.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00317"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DP-FedAdamW_An_Efficient_Optimizer_for_Differentially_Private_Federated_Large_Models_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/LiuTWHLY26",
+   "title": "FedSDR: Federated Graph Learning with Structural Noise Detection and Reconstruction",
+   "authors": [
+    "Jiaqi Liu",
+    "Zihan Tan",
+    "Guancheng Wan",
+    "Wenke Huang",
+    "He Li",
+    "Mang Ye"
+   ],
+   "abstract": "Federated Graph Learning (FGL) has emerged as a principled framework for decentralized training of Graph Neural Networks (GNNs) while preserving data privacy. In subgraph-FL scenarios, however, structural noise arising from data collection and storage can damage the GNN message-passing scheme of clients, leading to conflicts in collaboration. Existing approaches exhibit two critical limitations: 1) Globally, they fail to identify corrupted clients, causing destructive knowledge inconsistencies. 2) Locally, the global GNN performs poorly on these clients due to structural noise, limiting their ability to benefit from federated collaboration. To address these challenges, we propose FedSDR, a spectra-based FGL framework against high-structural-noise scenarios. Specifically, Structural Noise-Aware Aggregation (SNAA) introduces a structural fidelity evaluation metric to detect corrupted clients and reduce their contributions, thereby mitigating the impact of noise on the global GNN. Furthermore, Robust Local Structure Reconstruction (RLSR) leverages the knowledge from the healthy global model to repair locally corrupted graph structures. Extensive experiments demonstrate that FedSDR outperforms state-of-the-art methods across various scenarios under structural noise. The code is available at https://github.com/Subtleazure/FedSDR.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00319"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FedSDR_Federated_Graph_Learning_with_Structural_Noise_Detection_and_Reconstruction_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": true,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/LiuWS26a",
+   "title": "OmniFM: Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging",
+   "authors": [
+    "Meilin Liu",
+    "Jiaying Wang",
+    "Jing Shan"
+   ],
+   "abstract": "Federated learning (FL) has become a promising paradigm for collaborative medical image analysis, yet existing frameworks remain tightly coupled to task-specific backbones and are fragile under heterogeneous imaging modalities. Such constraints hinder real-world deployment, where institutions vary widely in modality distributions and must support diverse downstream tasks. To address this limitation, we propose OmniFM, a modality- and task-agnostic FL framework that unifies training across classification, segmentation, super-resolution, visual question answering, and multimodal fusion without re-engineering the optimization pipeline. OmniFM builds on a key frequency-domain insight: low-frequency spectral components exhibit strong cross-modality consistency and encode modality-invariant anatomical structures. Accordingly, OmniFM integrates (i) Global Spectral Knowledge Retrieval to inject global frequency priors, (ii) Embedding-wise Cross-Attention Fusion to align representations, and (iii) Prefix-Suffix Spectral Prompting to jointly condition global and personalized cues, together regularized by a Spectral-Proximal Alignment objective that stabilizes aggregation. Experiments on real-world datasets show that OmniFM consistently surpasses state-of-the-art FL baselines across intra- and cross-modality heterogeneity, achieving superior results under both fine-tuning and training-from-scratch setups.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01970"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_OmniFM_Toward_Modality-Robust_and_Task-Agnostic_Federated_Learning_for_Heterogeneous_Medical_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/NguyenWNPYTL26",
+   "title": "Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression",
+   "authors": [
+    "Minh-Duong Nguyen",
+    "Senura Hansaja Wanasekara",
+    "Le-Tuan Nguyen",
+    "Quoc-Viet Pham",
+    "Ken-Tye Yong",
+    "Nguyen H. Tran",
+    "Dung D. Le"
+   ],
+   "abstract": "Federated Unlearning (FUL) aims to remove specific participants' data contributions from a trained Federated Learning model, thereby ensuring data privacy and compliance with regulatory requirements. Despite its potential, progress in FUL has been limited due to several challenges, including the cross-client knowledge inaccessibility and high computational and communication costs. To overcome these challenges, we propose Federated On-server Unlearning (FOUL), a novel framework that comprises two key stages. The learning-to-unlearn stage serves as a preparatory learning phase, during which the model identifies and encodes the key features associated with the forget clients. This stage is communication-efficient and establishes the basis for the subsequent unlearning process. Subsequently, on-server knowledge aggregation phase aims to perform the unlearning process at the server without requiring access to client data, thereby preserving both efficiency and privacy. We introduce a new data setting for FUL, which enables a more transparent and rigorous evaluation of unlearning. To highlight the effectiveness of our approach, we propose a novel evaluation metric termed time-to-forget, which measures how quickly the model achieves optimal unlearning performance. Extensive experiments conducted on three datasets under various unlearning scenarios demonstrate that FOUL outperforms the Retraining in FUL. Moreover, FOUL achieves competitive or superior results with significantly reduced time-to-forget, while maintaining low communication and computation costs.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00316"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_Computation_and_Communication_Efficient_Federated_Unlearning_via_On-server_Gradient_Conflict_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/NguyenPNDW26",
+   "title": "HFedATM: Hierarchical Federated Domain Generalization via Optimal Transport and Regularized Mean Aggregation",
+   "authors": [
+    "Thinh Nguyen",
+    "Trung Phan",
+    "Binh T. Nguyen",
+    "Khoa D. Doan",
+    "Kok-Seng Wong"
+   ],
+   "abstract": "",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03677"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_HFedATM_Hierarchical_Federated_Domain_Generalization_via_Optimal_Transport_and_Regularized_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/OhOYS26",
+   "title": "Pose-guided Enriched Feature Learning for Federated-by-camera Person Re-identification",
+   "authors": [
+    "JooHyung Oh",
+    "Minyoung Oh",
+    "Sung Whan Yoon",
+    "Jae-Young Sim"
+   ],
+   "abstract": "Extending person re-identification (ReID) to a federated scenario has recently drawn attention due to privacy concerns of individuals, but existing methods mostly assume sufficient diversity in pose variations even within a decentralized client. We focus on a more realistic federated-by-camera scenario, where each client corresponds to a single camera and thus captures only a sparse set of poses. To enrich pose diversity, we propose a pose-guided enriched feature learning method that explicitly augments pose-diverse samples. Specifically, a Pose-Extraction Module (PEM) disentangles pose-relevant and pose-irrelevant feature components, where pose-relationship knowledge distillation method helps identify the correct pose and semantic consistency maintenance method preserves semantics even with pose changes. In addition, a compatibility regularization method ensures the PEM to be compatible with the feature space of the global model. By recombining pose-relevant and -irrelevant components across identities via PEM, our method synthesizes pose-swapped features, thereby substantially enhances contrastive learning of ReID models. Extensive experiments on Market1501 and MSMT17 under the federated-by-camera setting demonstrate that the proposed method consistently outperforms federated ReID baselines and their conjunctions with the existing feature augmentation methods; thus achieving state-of-the-art federated ReID performance.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03770"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Oh_Pose-guided_Enriched_Feature_Learning_for_Federated-by-camera_Person_Re-identification_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/ParkJKIK26",
+   "title": "Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift",
+   "authors": [
+    "Heewon Park",
+    "Mugon Joe",
+    "Miru Kim",
+    "Kyungjin Im",
+    "Minhae Kwon"
+   ],
+   "abstract": "Federated learning (FL) in post-deployment settings must adapt to non-stationary data streams across heterogeneous clients without access to ground-truth labels. A major challenge is learning rate selection under client-specific, time-varying distribution shifts, where fixed learning rates often lead to underfitting or divergence. We propose Fed-ADE (Federated Adaptation with Distribution Shift Estimation), an unsupervised federated adaptation framework that leverages lightweight estimators of distribution dynamics. Specifically, Fed-ADE employs uncertainty dynamics estimation to capture changes in predictive uncertainty and representation dynamics estimation to detect covariate-level feature drift, combining them into a per-client, per-timestep adaptive learning rate. We provide theoretical analyses showing that our dynamics estimation approximates the underlying distribution shift and yields dynamic regret and convergence guarantees. Experiments on image and text benchmarks under diverse distribution shifts (label and covariate) demonstrate consistent improvements over strong baselines. These results highlight that distribution shift-aware adaptation enables effective and robust federated post-adaptation under real-world non-stationarity.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02294"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Park_Fed-ADE_Adaptive_Learning_Rate_for_Federated_Post-adaptation_under_Distribution_Shift_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/PatelJKZZW26",
+   "title": "Personalized Federated Training of Diffusion Models with Privacy Guarantees",
+   "authors": [
+    "Kumar Kshitij Patel",
+    "Bingqing Jiang",
+    "A. F. M. Mahfuzul Kabir",
+    "Weitong Zhang",
+    "Difan Zou",
+    "Lingxiao Wang"
+   ],
+   "abstract": "The scarcity of accessible, compliant, and ethically sourced data presents a considerable challenge to the adoption of artificial intelligence (AI) in sensitive fields like healthcare, finance, and biomedical research. Furthermore, access to unrestricted public datasets is increasingly constrained due to rising concerns over privacy, copyright, and competition. Synthetic data has emerged as a promising alternative, and diffusion models -- a cutting-edge generative AI technology -- provide an effective solution for generating high-quality and diverse synthetic data. In this paper, we introduce a novel federated learning framework for training diffusion models on decentralized private datasets. Our framework leverages personalization and the inherent noise in the forward diffusion process to produce high-quality samples while ensuring robust differential privacy guarantees. Our experiments show that our framework outperforms non-collaborative training methods, particularly in settings with high data heterogeneity, and effectively reduces biases and imbalances in synthetic data, resulting in fairer downstream models.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02965"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/PengZZLCLW26",
+   "title": "HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning",
+   "authors": [
+    "Zihao Peng",
+    "Nan Zou",
+    "Jiandian Zeng",
+    "Guo Li",
+    "Ke Chen",
+    "Boyuan Li",
+    "Tian Wang"
+   ],
+   "abstract": "Vision Transformers (ViTs) have been widely adopted in vision tasks due to their strong transferability. In Federated Learning (FL), where full fine-tuning is communication heavy, Low-Rank Adaptation (LoRA) provides an efficient and communication-friendly way to adapt ViTs. However, existing LoRA-based federated tuning methods overlook latent client structures in real-world settings, limiting shared representation learning and hindering effective adaptation to unseen clients. To address this, we propose HiLoRA, a hierarchical LoRA framework that places adapters at three levels: root, cluster, and leaf, each designed to capture global, subgroup, and client-specific knowledge, respectively. Through cross-tier orthogonality and cascaded optimization, HiLoRA separates update subspaces and aligns each tier with its residual personalized objective. In particular, we develop a LoRA-Subspace Adaptive Clustering mechanism that infers latent client groups via subspace similarity analysis, thereby facilitating knowledge sharing across structurally aligned clients. Theoretically, we establish a tier-wise generalization analysis that supports HiLoRA's design. Experiments on ViT backbones with CIFAR-100 and DomainNet demonstrate consistent improvements in both personalization and generalization.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02961"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Peng_HiLoRA_Hierarchical_Low-Rank_Adaptation_for_Personalized_Federated_Learning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/QiTMCWYM26",
+   "title": "From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity",
+   "authors": [
+    "Zhuang Qi",
+    "Ying-Peng Tang",
+    "Lei Meng",
+    "Guoqing Chao",
+    "Lei Wu",
+    "Han Yu",
+    "Xiangxu Meng"
+   ],
+   "abstract": "Exemplar replay has become an effective strategy for mitigating catastrophic forgetting in federated continual learning (FCL) by retaining representative samples from past tasks. Existing studies focus on designing sample-importance estimation mechanisms to identify information-rich samples. However, they typically overlook strategies for effectively utilizing the selected exemplars, which limits their performance under continual dynamic heterogeneity across clients and tasks. To address this issue, this paper proposes a Federated gEometry-Aware correcTion method, termed FEAT, which alleviates imbalance-induced representation collapse that drags rare-class features toward frequent classes across clients. Specifically, it consists of two key modules: 1) the Geometric Structure Alignment module performs structural knowledge distillation by aligning the pairwise angular similarities between feature representations and their corresponding Equiangular Tight Frame prototypes, which are fixed and shared across clients to serve as a class-discriminative reference structure. This encourages geometric consistency across tasks and helps mitigate representation drift; 2) the Energy-based Geometric Correction module removes task-irrelevant directional components from feature embeddings, which reduces prediction bias toward majority classes. This improves sensitivity to minority classes and enhances the model's robustness under class-imbalanced distributions.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01632"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Qi_From_Selection_to_Scheduling_Federated_Geometry-Aware_Correction_Makes_Exemplar_Replay_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/QinZWXQ26",
+   "title": "FedCART: Tackling Long-Tailed Distributions in Federated Adversarial Training via Classifier Refinement",
+   "authors": [
+    "Yuchen Qin",
+    "Yizhi Zhou",
+    "Junxiao Wang",
+    "Xin Xie",
+    "Heng Qi"
+   ],
+   "abstract": "Growing privacy and security demands in the real world have spurred interest in adversarially robust Federated Learning (FL). While Adversarial Training (AT) is a well-established defense in centralized learning, its extension to the federated setting, known as Federated Adversarial Training (FAT), faces significant challenges due to data heterogeneity across clients. Existing FAT methods have made significant contributions, but they typically assume a balanced global data distribution, an assumption that rarely holds true in practice due to the prevalence of long-tailed distributions. This work first identifies and diagnoses the severe performance degradation of FAT under long-tailed data, attributing it to skewed feature representations and impaired classifier discriminability. To address this, we propose FedCART, a novel FAT framework that decouples the model into a shared feature extractor and a dual-classifier structure. On the client side, a representation-alignment loss enhances adversarial robustness, while gradient-based class prototypes are extracted for classifier calibration. On the server side, models and prototype sets are aggregated to synthesize balanced virtual features, enabling the re-training of an auxiliary classifier to mitigate long-tailed bias. Extensive experiments demonstrate that FedCART significantly improves both accuracy and robustness, outperforming state-of-the-art FAT methods. To the best of our knowledge, this is the first work to systematically investigate and address FAT under long-tailed distributions, representing a significant step toward practical adversarial robustness in FL.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02291"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Qin_FedCART_Tackling_Long-Tailed_Distributions_in_Federated_Adversarial_Training_via_Classifier_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/TanMFDPHZKY26",
+   "title": "FedAFD: Multimodal Federated Learning via Adversarial Fusion and Distillation",
+   "authors": [
+    "Min Tan",
+    "Junchao Ma",
+    "Yinfu Feng",
+    "Jiajun Ding",
+    "Wenwen Pan",
+    "Tingting Han",
+    "Qian Zheng",
+    "Zhenzhong Kuang",
+    "Zhou Yu"
+   ],
+   "abstract": "Multimodal Federated Learning (MFL) enables clients with heterogeneous data modalities to collaboratively train models without sharing raw data, offering a privacy-preserving framework that leverages complementary cross-modal information. However, existing methods often overlook personalized client performance and struggle with modality/task discrepancies, as well as model heterogeneity. To address these challenges, we propose FedAFD, a unified MFL framework that enhances client and server learning. On the client side, we introduce a bi-level adversarial alignment strategy to align local and global representations within and across modalities, mitigating modality and task gaps. We further design a granularity-aware fusion module to integrate global knowledge into the personalized features adaptively. On the server side, to handle model heterogeneity, we propose a similarity-guided ensemble distillation mechanism that aggregates client representations on shared public data based on feature similarity and distills the fused knowledge into the global model. Extensive experiments conducted under both IID and non-IID settings demonstrate that FedAFD achieves superior performance and efficiency for both the client and the server.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00321"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Tan_FedAFD_Multimodal_Federated_Learning_via_Adversarial_Fusion_and_Distillation_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WangSYP26",
+   "title": "Domain-Skewed Federated Learning with Feature Decoupling and Calibration",
+   "authors": [
+    "Huan Wang",
+    "Jun Shen",
+    "Jun Yan",
+    "Guansong Pang"
+   ],
+   "abstract": "Federated learning (FL) allows distributed clients to collaboratively train a global model in a privacy-preserving manner. However, one major challenge is domain skew, where clients' data originating from diverse domains may hinder the aggregated global model from learning a consistent representation space, resulting in poor generalizable ability in multiple domains. In this paper, we argue that the domain skew is reflected in the domain-specific biased features of each client, causing the local model's representations to collapse into a narrow low-dimensional subspace. We then propose Federated Feature Decoupling and Calibration ($F^2$DC), which liberates valuable class-relevant information by calibrating the domain-specific biased features, enabling more consistent representations across domains. A novel component, Domain Feature Decoupler (DFD), is first introduced in $F^2$DC to determine the robustness of each feature unit, thereby separating the local features into domain-robust features and domain-related features. A Domain Feature Corrector (DFC) is further proposed to calibrate these domain-related features by explicitly linking discriminative signals, capturing additional class-relevant clues that complement the domain-robust features. Finally, a domain-aware aggregation of the local models is performed to promote consensus among clients. Empirical results on three popular multi-domain datasets demonstrate the effectiveness of the proposed $F^2$DC and the contributions of its two modules. Code is available at https://github.com/mala-lab/F2DC.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01631"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Domain-Skewed_Federated_Learning_with_Feature_Decoupling_and_Calibration_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WangWZYWW26",
+   "title": "FedMPT: Federated Multi-Label Prompt Tuning of Vision-Language Models",
+   "authors": [
+    "Xucong Wang",
+    "Pengkun Wang",
+    "Zhe Zhao",
+    "Liheng Yu",
+    "Shuang Wang",
+    "Yang Wang"
+   ],
+   "abstract": "Multi-Label Recognition (MLR) based on Vision-Language Models (VLMs) aims to leverage their pre-trained knowledge to better adapt complex recognition scenarios, thereby enhancing model robustness. However, for realistic decentralized applications requiring federated learning, adapting VLMs to each client that possesses private and heterogeneous data can cause the model to overfit spurious label correlations, consequently triggering irrelevant categories when encountering new samples. To tackle this problem, we reconsider the federated learning for MLR with a causal model, in which we adopt a front-door adjustment and decouple the MLR modeling process by intermediate variables that magnify the oracle label co-occurrence. Guided by our analysis, we propose our FedMPT, the first method specifically designed for federated MLR. The core idea of FedMPT is to leverage generalizable conditions to steer federated MLR to mitigate erroneous label activations. To achieve this, FedMPT introduces an Large Language Model (LLM)-driven pipeline to decipher the underlying conditions that govern label dependencies. Furthermore, we introduce an optimal transport between the condition-enriched prompts and the image patches to uncover multiple region-level semantics. Finally, we generate synergistic predictions from different conditions with a crafted gating mechanism. Experiments on multiple benchmark datasets show that our proposed approach achieves competitive results and outperforms SOTA methods under varied settings.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.01607"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FedMPT_Federated_Multi-Label_Prompt_Tuning_of_Vision-Language_Models_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WangFDYLLWW26",
+   "title": "FedRAC: Rolling Submodel Allocation for Collaborative Fairness in Federated Learning",
+   "authors": [
+    "Zihui Wang",
+    "Yuhang Fu",
+    "Mengmeng Du",
+    "Zhimin Yuan",
+    "Yachen Liu",
+    "Weisheng Liao",
+    "Kaiyu Wang",
+    "Zheng Wang"
+   ],
+   "abstract": "Collaborative fairness in federated learning ensures that clients are rewarded according to their contributions, thereby fostering long-term participation among clients. However, existing methods often under-reward low-contributing clients in the early training stage and neglect critical issues (consistency across local models or unequal neuron training frequencies in the global model), leading to degraded performance. To address these issues, we propose FedRAC, a novel Federated learning framework employing Rolling submodel Allocation for Collaborative fairness, without compromising the global model performance. First, we design a dynamic reputation calculation module with a theoretical fairness guarantee to generate reputations matching clients' contributions. It adjusts their reputations dynamically during training, ensuring low-contribution clients access better models in the early stages for adequate training. Second, we propose a rolling submodel allocation module that assigns high-performance submodels to clients with high reputations. This module prioritizes low-frequency neurons during allocation and is supported by theoretical convergence guarantees, ensuring that all neurons in the global model are fully trained. Extensive experiments are conducted on four public datasets to confirm the advantages of our method in terms of fairness and model accuracy. The source code is available at https://github.com/ZiHuiWangpcl1/FedRAC.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02966"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FedRAC_Rolling_Submodel_Allocation_for_Collaborative_Fairness_in_Federated_Learning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WangZLZSQZTZ26",
+   "title": "Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning",
+   "authors": [
+    "Yuhua Wang",
+    "Qinnan Zhang",
+    "Xiaodong Li",
+    "Huan Zhang",
+    "Yifan Sun",
+    "Wangjie Qiu",
+    "Hainan Zhang",
+    "Yongxin Tong",
+    "Zhiming Zheng"
+   ],
+   "abstract": "Prototype-based Personalized Federated Learning (ProtoPFL) enables efficient multi-domain adaptation by communicating compact class prototypes, but directly sharing them poses privacy risks. A common defense involves per-example $\\ell_2$ clipping before prototype computation to bound sensitivity, followed by isotropic Gaussian noise to enforce Local Differential Privacy (LDP). However, Isotropic Gaussian Prototype Perturbation (IGPP) typically over-perturbs discriminative dimensions and struggles to balance the clipping threshold with representation fidelity. In this paper, we propose VPDR, a client-side privacy plug-in that seamlessly integrates into existing ProtoPFLs. Motivated by the observation that dimension-wise class variance reflects discriminability, we introduce Variance-adaptive Prototype Perturbation (VPP), which allocates less noise to discriminative subspaces, preserving semantic separability while ensuring privacy. We further develop Distillation-guided Clipping Regularization (DCR), which enables feature norms to adaptively concentrate near the predefined clipping threshold while maintaining prediction consistency. Theoretical analysis shows that our groupwise mechanism provides privacy guarantees no weaker than the isotropic baseline under the same privacy constraints. Extensive experiments on multi-domain benchmarks demonstrate that VPDR achieves a superior privacy-utility trade-off, outperforming IGPP in personalized federated fine-tuning without sacrificing robustness against realistic attacks.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03675"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Taming_Noise-Induced_Prototype_Degradation_for_Privacy-Preserving_Personalized_Federated_Fine-Tuning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WangDLJ26",
+   "title": "Towards Stable Federated Continual Test-Time Adaptation in Wild World",
+   "authors": [
+    "Liwen Wang",
+    "Xingbo Dong",
+    "Iman Yi Liao",
+    "Zhe Jin"
+   ],
+   "abstract": "Federated Learning (FL) enables collaborative model training while preserving privacy, but faces challenges with client data heterogeneity and domain shifts during deployment. Although Personalized Federated Learning (PFL) mitigates heterogeneity, it typically requires labelled data from target clients, which is an impractical assumption. Test-Time Adaptation (TTA) offers label-free adaptation, yet its direct use in a continual federated setting risks destabilizing the global model and causing catastrophic forgetting. To address this, we consider the Federated Continual Test-Time Adaptation (FedCTTA) setting, where unlabeled clients arrive sequentially, requiring online adaptation and continuous global model updates. We propose BPFedCTTA, a framework that employs Bayesian Prior-guided Adaptation (BPA) for stable local adaptation via Maximum a Posteriori estimation, and Uncertainty-Gated Single-client Aggregation (UGSA) to selectively integrate updates based on client uncertainty. This approach balances adaptation with knowledge retention, thereby mitigating forgetting. Extensive experiments on cross-domain classification and segmentation show BPFedCTTA outperforms existing FL, PFL, and TTA methods in sequential adaptation and global model improvement. The source code will be made public upon acceptance.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02747"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Stable_Federated_Continual_Test-Time_Adaptation_in_Wild_World_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WenYZJPWH26",
+   "title": "FedRG: Unleashing the Representation Geometry for Federated Learning with Noisy Clients",
+   "authors": [
+    "Tian Wen",
+    "Zhiqin Yang",
+    "Yonggang Zhang",
+    "Xuefeng Jiang",
+    "Hao Peng",
+    "Yuwei Wang",
+    "Bo Han"
+   ],
+   "abstract": "Federated learning (FL) suffers from performance degradation due to the inevitable presence of noisy annotations in distributed scenarios. Existing approaches have advanced in distinguishing noisy samples from the dataset for label correction by leveraging loss values. However, noisy samples recognition relying on scalar loss lacks reliability for FL under heterogeneous scenarios. In this paper, we rethink this paradigm from a representation perspective and propose \\method~(\\textbf{Fed}erated under \\textbf{R}epresentation \\textbf{G}emometry), which follows \\textbf{the principle of ``representation geometry priority''} to recognize noisy labels. Firstly, \\method~creates label-agnostic spherical representations by using self-supervision. It then iteratively fits a spherical von Mises-Fisher (vMF) mixture model to this geometry using previously identified clean samples to capture semantic clusters. This geometric evidence is integrated with a semantic-label soft mapping mechanism to derive a distribution divergence between the label-free and annotated label-conditioned feature space, which robustly identifies noisy samples and updates the vMF mixture model with the newly separated clean dataset. Lastly, we employ an additional personalized noise absorption matrix on noisy labels to achieve robust optimization. Extensive experimental results demonstrate that \\method~significantly outperforms state-of-the-art methods for FL with data heterogeneity under diverse noisy clients scenarios.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02290"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wen_FedRG_Unleashing_the_Representation_Geometry_for_Federated_Learning_with_Noisy_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WengPYYTY26",
+   "title": "GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment",
+   "authors": [
+    "Xiuting Weng",
+    "Ruizhi Pu",
+    "Yuanhang Yao",
+    "Kun Yue",
+    "Zhiwen Tang",
+    "Lixing Yu"
+   ],
+   "abstract": "Federated Learning (FL) is a decentralized framework that not only enables collaborative training with different clients but also ensures their local data privacy. However, when deletion requests arise under privacy regulations, efficiently removing specific client data contributions from target clients can be challenging. Existing unlearning methods face significant limitations under Non-IID (Non-Independent and Identically Distributed) data distributions when attempting to unlearn specific target clients in FL. Models in sharp optimization regions can suffer catastrophic knowledge loss from minor parameter changes, exacerbating this forgetting due to conflicting parameter updates across clients caused by Non-IID data distributions in FL. Empirically, we observe that conflicting updates under Non-IID settings generate misaligned task vectors that fail to isolate target knowledge. Therefore, we exploit the loss landscape geometry in unlearning specific target clients. We demonstrate that migrating models to flat regions can enhance unlearning robustness in Non-IID FL. Correspondingly, we introduce GDFA, a framework that initially transitions the global model to a flat loss domain. Subsequently, relevant clients generate unlearning task vectors, which GDFA filters to retain only directionally consistent components. This process isolates shared knowledge attributes before precise removal through reverse vector aggregation, maximizing knowledge retention. Extensive experiments demonstrate that GDFA outperforms state-of-the-art methods in unlearning efficacy and efficiency across diverse datasets and architectures, with minimal accuracy loss on retained tasks.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00968"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Weng_GDFA_Geometry-Driven_Federated_Unlearning_with_Directional_Task_Vector_Alignment_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WuNLZZTC26",
+   "title": "Enhancing Visual Representation with Textual Semantics: Textual Semantics-Powered Prototypes for Heterogeneous Federated Learning",
+   "authors": [
+    "Xinghao Wu",
+    "Jianwei Niu",
+    "Xuefeng Liu",
+    "Guogang Zhu",
+    "Jiayuan Zhang",
+    "Shaojie Tang",
+    "Wei Chen"
+   ],
+   "abstract": "",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00965"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Enhancing_Visual_Representation_with_Textual_Semantics_Textual_Semantics-Powered_Prototypes_for_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/WuZSXT26",
+   "title": "FedAlign: Differentially Private Distribution Alignment for Non-IID Federated Learning",
+   "authors": [
+    "Peng Wu",
+    "Jiapeng Zhang",
+    "Yingjie Song",
+    "Xiong Xiao",
+    "Zhuo Tang"
+   ],
+   "abstract": "Federated Learning (FL) enables collaborative model training without sharing raw data, but client data are often Non-Independent and Identically Distributed (Non-IID), which often slow convergence and degrade global performance. Meanwhile, privacy preservation is also a critical concern in FL. To address these two issues, we propose FedAlign, a differentially private framework that aligns local data distributions via client-side statistical moment alignment. Clients upload perturbed distribution statistics, which the server aggregates to infer global distribution characteristics and guide local alignment, thereby reducing inter-client discrepancies. Experiments and theoretical analysis show that FedAlign accelerates convergence and improves accuracy under Non-IID settings while preserving rigorous privacy guarantees.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02963"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_FedAlign_Differentially_Private_Distribution_Alignment_for_Non-IID_Federated_Learning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/XuLLHYYLJ26",
+   "title": "FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts",
+   "authors": [
+    "Xin Xu",
+    "Weilong Li",
+    "Wei Liu",
+    "Wenke Huang",
+    "Zhixi Yu",
+    "Bin Yang",
+    "Xiaoying Liao",
+    "Kui Jiang"
+   ],
+   "abstract": "Federated Domain Generalization for Person Re-Identification (FedDG-ReID) learns domain-invariant representations from decentralized data. While Vision Transformer (ViT) is widely adopted, its global attention often fails to distinguish pedestrians from high similarity backgrounds or diverse viewpoints -- a challenge amplified by cross-client distribution shifts in FedDG-ReID. To address this, we propose Federated Body Distribution Aware Visual Prompt (FedBPrompt), introducing learnable visual prompts to guide Transformer attention toward pedestrian-centric regions. FedBPrompt employs a Body Distribution Aware Visual Prompts Mechanism (BAPM) comprising: Holistic Full Body Prompts to suppress cross-client background noise, and Body Part Alignment Prompts to capture fine-grained details robust to pose and viewpoint variations. To mitigate high communication costs, we design a Prompt-based Fine-Tuning Strategy (PFTS) that freezes the ViT backbone and updates only lightweight prompts, significantly reducing communication overhead while maintaining adaptability. Extensive experiments demonstrate that BAPM effectively enhances feature discrimination and cross-domain generalization, while PFTS achieves notable performance gains within only a few aggregation rounds. Moreover, both BAPM and PFTS can be easily integrated into existing ViT-based FedDG-ReID frameworks, making FedBPrompt a flexible and effective solution for federated person re-identification. The code is available at https://github.com/leavlong/FedBPrompt.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03769"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_FedBPrompt_Federated_Domain_Generalization_Person_Re-Identification_via_Body_Distribution_Aware_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/YaoWWSCWTCLL26",
+   "title": "FedRE: A Representation Entanglement Framework for Model-Heterogeneous Federated Learning",
+   "authors": [
+    "Yuan Yao",
+    "Lixu Wang",
+    "Jiaqi Wu",
+    "Jin Song",
+    "Simin Chen",
+    "Zehua Wang",
+    "Zijian Tian",
+    "Wei Chen",
+    "Huixia Li",
+    "Xiaoxiao Li"
+   ],
+   "abstract": "Federated learning (FL) enables collaborative training across clients while preserving privacy. While most existing FL methods assume homogeneous model architectures, client heterogeneity in both data and resources makes this assumption impractical, thus motivating model-heterogeneous FL. To address this problem, we propose Federated Representation Entanglement (FedRE), a framework built upon a novel form of client knowledge termed entangled representation. Specifically, each client aggregates its local representations into a single entangled representation using normalized random weights, and then applies the same weights to integrate the corresponding one-hot label encodings into an entangled-label encoding. Both are subsequently uploaded to the server to train a global classifier. During training, each entangled representation is supervised across categories via its entangled-label encoding, while random weights are re-sampled at each round to introduce diversity, alleviating overconfidence in the global classifier and yielding smoother decision boundaries. Moreover, each client uploads a single entangled representation along with its entangled-label encoding, mitigating the risk of representation inversion attacks and reducing communication overhead. Extensive experiments demonstrate that FedRE achieves an effective trade-off among model performance, privacy protection, and communication overhead. The codes are available at https://github.com/AIResearch-Group/FedRE.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03680"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Yao_FedRE_A_Representation_Entanglement_Framework_for_Model-Heterogeneous_Federated_Learning_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/ZhaoWLLY26",
+   "title": "FedARA: Resource-adaptive Low-rank Personalized Federated Learning via Anchor-driven Representation Alignment on Heterogeneous Edge Devices",
+   "authors": [
+    "Ruonan Zhao",
+    "Zheng Wang",
+    "Debin Liu",
+    "Shijie Lv",
+    "Laurence Tianruo Yang"
+   ],
+   "abstract": "Personalized Federated Learning (PFL) has gained significant attention for enabling participating clients to train customized personalized models on non-IID local data. However, current PFL methods mainly suffer from two limitations: 1) Only the personalized part supports heterogeneous design, while the shared part must remain homogeneous. 2) The semantic representations of models generated on different clients with non-IID data characteristics inevitably tend to be inconsistent, negatively impacting model performance. To conquer them, this paper proposes a novel resource-adaptive personalized Federated Learning via Anchor-driven Representation Alignment (FedARA). Concretely, we design a low-rank decomposition and reconstruction fusion scheme for shared feature extractors based on the matrix decomposition technology, where each client can autonomously set the rank value based on its locally available resources, controlling the complexity of extractors and naturally reducing communication and computational costs. Moreover, to address the inconsistency of feature spaces across clients, an anchor-driven representation consistency learning mechanism is developed, which can guide client models to learn unified feature representations and alleviate global knowledge forgetting, thereby improving personalized model performance. Extensive experimental results demonstrate that our method significantly outperforms seventeen state-of-the-art baselines in diverse heterogeneous scenarios with less communication and computational costs.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00969"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedARA_Resource-adaptive_Low-rank_Personalized_Federated_Learning_via_Anchor-driven_Representation_Alignment_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/ZhaoDXQHYCXS26",
+   "title": "FedMOP: Achieving Enhanced Privacy and Performance in Federated Learning via Momentum Orthogonal Projection",
+   "authors": [
+    "Yunlong Zhao",
+    "Xiaoheng Deng",
+    "Hongyan Xu",
+    "Zhuohua Qiu",
+    "Xiaowen Hu",
+    "Shan You",
+    "Yi Chen",
+    "Chang Xu",
+    "Xiu Su"
+   ],
+   "abstract": "Federated Learning (FL) faces a fundamental dilemma: existing defenses against gradient leakage attacks (GLAs) invariably sacrifice model performance for privacy protection through noise injection or gradient clip. We introduce Federated Learning with Momentum-Based Orthogonal Projection (FedMOP), a method that simultaneously achieves strong privacy guarantees and superior model performance. The key insight is to leverage initialization-based offset mechanisms that operate on orthogonal dimensions. For performance enhancement, FedMOP employs gradient orthogonal projection to counteract local drift, effectively offsetting each client's round-training initial model using global statistical context. For privacy protection, it introduces momentum-based trajectory offset hiding, which makes the offset vector inherently unrecoverable by constructing information barriers through private initialization and randomized evolution. These two mechanisms are synergistic rather than antagonistic. Theoretically, we prove convergence preservation and characterize the computationally infeasible inverse problem faced by attackers. Extensive experiments on CIFAR-10/100 and Tiny-ImageNet demonstrate that FedMOP not only defends effectively against state-of-the-art GLAs but also surpasses existing FL methods in both accuracy and convergence speed, validating its ability to jointly enhance privacy and performance in FL. Codes are available at https://github.com/zyl123456aB/FedMOP.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03676"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/Zhao26",
+   "title": "FedSST: Rethinking Fair Federated Graph Learning under Structural Shift",
+   "authors": [
+    "Dingyi Zhao"
+   ],
+   "abstract": "Federated Graph Learning (FGL) offers a privacy-preserving paradigm for collaborative training on graph data, yet significant topological heterogeneity poses a critical threat to generalization fairness, often yielding a global model dominated by a subset of clients. This introduces two critical issues: at the global level, aggregation bias disproportionately amplifies the influence of dominant clients, while at the local level, blind optimization results in inefficient and inequitable training processes. To address these challenges, we propose FedSST, an adaptive fairness framework. FedSST introduces a fair, structure-based signal to quantify client contributions, which in turn guides fair aggregation and adaptive local training. Extensive experiments across diverse cross-domain and cross-dataset settings demonstrate that FedSST enhances generalization fairness and overall model performance, outperforming various state-of-the-art methods.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.00967"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedSST_Rethinking_Fair_Federated_Graph_Learning_under_Structural_Shift_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": true,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/ZhuBGRYL26",
+   "title": "Controllable Federated Prompt Learning at Test Time",
+   "authors": [
+    "Rui Zhu",
+    "Liang Bai",
+    "Yanming Guo",
+    "Yirun Ruan",
+    "Tianyuan Yu",
+    "Zhihe Lu"
+   ],
+   "abstract": "Federated Prompt Learning (FPL) has recently attracted increasing attention for its ability to leverage large-scale vision-language models such as CLIP within federated learning frameworks. While existing studies have advanced FPL through personalization strategies to enhance client-specific performance, personalized models often suffer severe degradation when deployed across unseen domains due to distribution shifts. In this paper, we take the first step toward exploring Test-Time FPL (TTFPL), aiming to bridge the cross-domain performance gap with minimal effort, requiring only unlabeled target-domain data. We propose COTE, a tri-prompt controllable TTFPL framework that dynamically balances three complementary prompts: the global prompt from standard FPL, the local prompt from personalized FPL, and the frozen CLIP prompt. Specifically, we introduce a novel confidence-guided Model-Data Alignment (MoDA) metric in COTE that quantifies alignment at both macro and micro levels, capturing the consistency between model predictions and data distributions. By integrating MoDA with model confidence, COTE adaptively adjusts the contribution of each prompt at test time, enabling robust generalization across heterogeneous clients and unseen domains without requiring labeled data. Extensive experiments on multiple benchmark datasets demonstrate that our method consistently improves target-domain performance, setting a new direction for adaptive FPL.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.03679"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Controllable_Federated_Prompt_Learning_at_Test_Time_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "dblp:conf/cvpr/ZongH26",
+   "title": "Federated Active Learning Under Extreme Non-IID and Global Class Imbalance",
+   "authors": [
+    "Chen-Chen Zong",
+    "Sheng-Jun Huang"
+   ],
+   "abstract": "Federated active learning (FAL) seeks to reduce annotation cost under privacy constraints, yet its effectiveness degrades in realistic settings with severe global class imbalance and highly heterogeneous clients. We conduct a systematic study of query-model selection in FAL and uncover a central insight: the model that achieves more class-balanced sampling, especially for minority classes, consistently leads to better final performance. Moreover, global-model querying is beneficial only when the global distribution is highly imbalanced and client data are relatively homogeneous; otherwise, the local model is preferable. Based on these findings, we propose FairFAL, an adaptive class-fair FAL framework. FairFAL (1) infers global imbalance and local-global divergence via lightweight prediction discrepancy, enabling adaptive selection between global and local query models; (2) performs prototype-guided pseudo-labeling using global features to promote class-aware querying; and (3) applies a two-stage uncertainty-diversity balanced sampling strategy with k-center refinement. Experiments on five benchmarks show that FairFAL consistently outperforms state-of-the-art approaches under challenging long-tailed and non-IID settings. The code is available at https://github.com/chenchenzong/FairFAL.",
+   "published": "2026-12-18",
+   "venue": "CVPR",
+   "conf": "CVPR 2026",
+   "dois": [
+    "10.1109/cvpr54509.2026.02289"
+   ],
+   "links": {
+    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zong_Federated_Active_Learning_Under_Extreme_Non-IID_and_Global_Class_Imbalance_CVPR_2026_paper.html"
+   },
+   "added": "2026-12-17T00:09+00:00",
+   "fl": true,
+   "tab": "conf",
+   "graph": false,
+   "date_q": 2
+  },
+  {
+   "id": "10.1109/tmc.2026.3765040",
+   "title": "Achieving an Unbiased and Private Federated Learning Service Market via Adaptive Sampling and Double Auction",
+   "authors": [
+    "Tao Huang",
+    "Jianfeng Lu",
+    "Shuqin Cao",
+    "Feng Lyu",
+    "Jie Fu",
+    "Minglu Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-18",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3765040"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3765040"
+   },
+   "added": "2026-12-19T12:20+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-79833-7",
+   "title": "Machine learning the two-electron reduced density matrix in molecules and condensed phases",
+   "authors": [
+    "Jessica A. Martinez B.",
+    "Bhaskar Rana",
+    "Xuecheng Shao",
+    "Katarzyna Pernal",
+    "Michele Pavanello"
+   ],
+   "abstract": "Machine learning is rapidly accelerating materials and chemical discovery, but most current models target energies, forces, or selected molecular properties rather than the underlying many-body electronic structure. Learning electronic-structure proxies, such as reduced density matrices, offers a path to surrogates that can predict a broad range of observables from a single ML model. Short of learning the full wavefunction, the two-electron reduced density matrix (2-RDM) is among the most information-rich, minimally lossy targets, providing direct access to expectation values of arbitrary one- and two-electron operators regardless of the strength of the underlying electron correlation. Here we show that learning the 2-RDM is a feasible goal, yielding exceptionally accurate models. We develop surrogates for correlated wavefunction methods (including configuration interaction and coupled cluster) that yield 2-RDMs with sufficient fidelity to provide direct, training-free access to energies and forces for driving energy-conserving molecular dynamics. To tackle realistic molecular condensed phases, we leverage a many-body expansion of the 2-RDM, using our ML models to supply the expansion terms and enabling ML-powered, coupled-cluster-quality electronic structure and energetics for large solvated systems. As a demonstration, we showcase a coupled-cluster-level electronic-structure calculation of glucose solvated by 500 water molecules achieved at Hartree-Fock cost. This work establishes a general framework for learning correlated electronic structure with high fidelity and deploying it to systems beyond the reach of conventional ab initio methods.",
+   "published": "2026-12-18",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-79833-7"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-79833-7",
+    "PDF": "https://doi.org/10.1038/s41467-026-79833-7"
+   },
+   "score": 6,
+   "added": "2026-12-19T12:20+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s43588-026-01077-8",
+   "title": "Building trustworthy AI for materials discovery from autonomous laboratories to Z-scores",
+   "authors": [
+    "Benhour Amirian",
+    "Ashley S. Dale",
+    "Sergei V. Kalinin",
+    "Jason R. Hattrick-Simpers"
+   ],
+   "abstract": "",
+   "published": "2026-12-18",
+   "venue": "Nature Computational Science",
+   "dois": [
+    "10.1038/s43588-026-01077-8"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s43588-026-01077-8",
+    "PDF": "https://arxiv.org/pdf/2512.01080"
+   },
+   "score": 6,
+   "added": "2026-12-19T12:20+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-81150-y",
+   "title": "EvoPlantMeth reveals DNA methylation patterns and functional relevance in plants through interpretable deep learning",
+   "authors": [
+    "Qikun Liu",
+    "Xuanzhi Cheng",
+    "Qi Chen",
+    "Z Zhang",
+    "Hang HE",
+    "Qikun Liu"
+   ],
+   "abstract": "DNA methylation is a fundamental epigenetic modification in plants. Current models remain limited in capturing plant-specific sequence patterns and contextual dependencies. We assemble a phylogenetically curated DNA methylation atlas across 94 plant species and develop EvoPlantMeth, an interpretable deep learning framework trained on over 1.82 billion cytosine sites. Here we show that EvoPlantMeth reliably predicts continuous methylation levels across species and sequence contexts by integrating DNA sequences with the methylation status and physical distance of adjacent cytosines. The model recapitulates previously reported local sequence preferences and reveals a mean half-maximal decay distance of approximately 80 bp for neighboring methylation influence. We integrate predictive variance, a model-derived proxy associated with empirical methylation variability, with regulatory impact, which measures influence on neighboring methylation predictions, to prioritize candidate methylation-regulated loci and associated genes linked to regeneration capacity in alfalfa. EvoPlantMeth provides a computational framework for characterizing DNA methylation across diverse species.",
+   "published": "2026-12-18",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-81150-y"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-81150-y",
+    "PDF": "https://doi.org/10.1038/s41467-026-81150-y"
+   },
+   "score": 7,
+   "added": "2026-12-19T12:20+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-81144-w",
+   "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+   "authors": [
+    "Yumin Lian",
+    "Diane-Yayra A Adjavon",
+    "Takashi Kawase",
+    "Jun Kim",
+    "Greg M. Fleishman",
+    "Stephan Preibisch",
+    "Jan Funke",
+    "Zhe J. Liu"
+   ],
+   "abstract": "Multiplexed protein imaging enables spatially resolved analysis of molecular organization in tissue, but existing platforms are limited in scalability, throughput, and integration with RNA measurements and interpretable computational analysis. Here, we present an integrated spatial omics framework that combines multiplexed protein and RNA imaging with explainable machine learning to map cell-type-specific molecular and structural architectures at tissue scale. Using this platform, we profile up to 46 proteins and 79 RNA species across ~370,000 cells in male mouse brain at diffraction-limited subcellular resolution ( ~ 260 nm). We develop a scalable, open-source pipeline for large-scale image analysis and demonstrate that nuclear protein and chromatin features alone enable accurate brain cell-type classification and mapping of spatial organization. Explainable deep learning identifies interpretable, cell-type-specific subnuclear structural features, which we independently validate through quantitative analysis. This framework enables tissue-scale cell-type classification and structural feature discovery, providing a broadly applicable platform for mechanistic studies, high-content screening, and translational applications.",
+   "published": "2026-12-18",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-81144-w"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-81144-w",
+    "PDF": "https://doi.org/10.1038/s41467-026-81144-w"
+   },
+   "score": 9,
+   "added": "2026-12-19T12:20+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "10.1038/s41467-026-80472-1",
+   "title": "AI-enhanced skin-conformal integrated patch for physiological monitoring and heart disease diagnosis in intensive care units",
+   "authors": [
+    "Kaikai Wang",
+    "Yuanjun Ma",
+    "Zhuanghua Yan",
+    "Baoliang Feng",
+    "Minhao Liao",
+    "Huilin Yao",
+    "Lehan Wang",
+    "\u6c88\u7965\u793c",
+    "Jianjiang Luo",
+    "Fenghan Zhou",
+    "Zhenghao Huang",
+    "Changfu Zhong",
+    "Junhong Luo",
+    "Jiyu Wang",
+    "Jingyuan Qiao",
+    "Junjie Pan",
+    "Qiwei Xiong",
+    "Jianliang Gong",
+    "Jane You",
+    "Rong Bian",
+    "Tao Wang",
+    "Jinjin Ma",
+    "Lin Shu"
+   ],
+   "abstract": "Comprehensive and high-fidelity multidimensional physiological monitoring is essential for complex cardiovascular disease management. However, existing monitoring technologies aiming to capture high-dimensional physiological signals are limited by physical monitoring capabilities. Here, we report an artificial intelligence-enhanced skin-conformal integrated patch for multimodal monitoring and autonomous diagnosis of cardiac diseases in intensive care units. A functional sensing adhesive layer maintains low-impedance skin coupling for up to 10 days, preserving high signal-to-noise ratios during vigorous activity or perspiration. To reduce incremental hardware complexity and wearer burden, our cross-modal generation framework reconstructs multidimensional respiratory waveforms from the physically acquired single-lead electrocardiogram, thereby avoiding the integration of an additional dedicated respiratory-sensing channel. These signals are fused via a Multimodal Residual Attention Network to capture complex, nonlinear cardiopulmonary coupling relationships. In cross-subject validation across 52 individuals, including patients in intensive care units, the system achieves an overall accuracy of 97.55% and a macro-averaged F1-score of 95.63% in identifying six cardiac pathological states. This full-chain architecture, integrating functional materials, bioelectronics, and cross-modal artificial intelligence, provides a non-invasive paradigm for precise cardiovascular management.",
+   "published": "2026-12-18",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-80472-1"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-80472-1",
+    "PDF": "https://doi.org/10.1038/s41467-026-80472-1"
+   },
+   "score": 7,
+   "added": "2026-12-19T12:20+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
   {
    "id": "arxiv:2612.28849",
    "title": "Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning",
@@ -1433,7 +2725,7 @@
     "Mohamed A. Abd El Ghany",
     "J\u00f6rg Henkel"
    ],
-   "abstract": "",
+   "abstract": "Reinforcement learning (RL) has been widely explored to optimize power-constrained performance using dynamic voltage and frequency scaling (DVFS). However, state-of-the-art approaches do not consider heterogeneous edge devices with different specifications that must satisfy constraints in the same network. In addition, they failed to learn the heterogeneous application sensitivities to voltage and frequency (Vf) variations. Consequently, their Vf selection strategies are not well aligned with the diverse characteristics of different applications, leaving optimization potentials unexploited. To address these limitations, we employ, in this work, a more sophisticated RL method, soft actor\u2013critic (SAC) that captures these heterogeneous characteristics of both applications and devices more effectively. To enhance the generalization of models on individual devices, we allow them to collaboratively learn their optimization policies, so that the resulting model incorporates experience drawn from a broader range of heterogeneous applications and devices. We use for this collaborative approach a federated learning (FL) setting, in which critic networks are collected on a central server and subsequently sent back to the devices, all without exporting raw execution traces from the devices and thus maintaining their privacy. We implemented our cooperative power optimization approach based on SAC (CoP-SAC) on real edge devices and evaluated its performance on two homogeneous devices and three heterogeneous ones on CPU and GPU benchmarks. For homogeneous devices, our CoP-SAC enhances application performance by an average of 38.94% over the Linux Powersave governor and 10.6% over a recent state-of-the-art RL-based method while satisfying the power constraints. For heterogeneous devices, the state-of-the-art method does not always satisfy the power constraint. When the power constraint is met, our CoP-SAC delivers 24.27% higher performance than the state-of-the-art method. Compared to the Linux Powersave governor, CoP-SAC provides a 39.70% performance improvement.",
    "published": "2026-12-17",
    "date_q": 2,
    "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
@@ -1485,7 +2777,7 @@
     "Sancheng Peng",
     "Shui Yu"
    ],
-   "abstract": "",
+   "abstract": "Existing personalized federated learning (PFL) algorithms face challenges in quantifying uncertainty for mission-critical applications and preventing overfitting. In order to address the aforementioned issues, we propose a personalized Bayesian federated learning (PBFL) algorithm via Stein variational gradient descent (pFedSVGD) from a Bayesian perspective in this article. First, the PBFL problem is formulated into a two-level optimization problem by simultaneously considering the local training loss and the divergences between distributions. Subsequently, we theoretically derive the optimal local posterior distribution and approximate it and the local likelihood with some nonparametric and interacting particles on clients. Furthermore, we derive the optimal global posterior distribution and theoretically provide an upper bound for the gradient of the log posterior. Finally, extensive experiments were conducted to evaluate the performance of pFedSVGD on four publicly available datasets, namely MNIST, Fashion-MNIST, CIFAR-10, and CIFAR-100. The experimental results demonstrate that pFedSVGD can improve the inference accuracy of the personalized model (PM) over other baseline algorithms while ensuring the reliability of the uncertainty quantification.",
    "published": "2026-12-17",
    "date_q": 2,
    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
@@ -33148,253 +34440,6 @@
    "graph": false
   },
   {
-   "id": "10.48550/arxiv.2609.22973",
-   "title": "An Empirical Study and Open Testbed for Federated Fine-Tuning of Vision-Language-Action Models",
-   "authors": [
-    "Zhekai Duan",
-    "Kevin Ziyang Xie",
-    "Xinyu Tan",
-    "Shikai Geng",
-    "Chengxu Zhou",
-    "Ramana Kompella",
-    "Gaowen Liu",
-    "Chris Xiaoxuan Lu"
-   ],
-   "abstract": "Adapting a pretrained Vision-Language-Action (VLA) model to a new robot, environment, or task requires demonstrations that are collected locally and often discarded. Federated learning is a promising approach to exploiting such distributed demonstrations by learning a shared policy. However, whether it can adapt large pretrained VLAs remains an open question, and a lack of reproducible benchmarks for pretrained VLAs and reusable training frameworks makes existing results difficult to compare. In this paper, we conduct a systematic study of federated fine-tuning of three modern pretrained VLA policies on the 40 simulated tasks of the LIBERO manipulation benchmark, and on six real-world tasks in two real-robot experiments, with demonstrations collected across two and three sites, respectively. Our study analyzes the key choices in this setting, spanning multiple federated parameter scopes, three aggregation algorithms, and evaluation under distribution shift. Based on the study, we derive a series of lessons, including the dominance of the federated scope over the choice of aggregation algorithm and the difficulty of matching centralized fine-tuning on physical robots, where cross-site heterogeneity is stronger than simulation captures. We also highlight opportunities for federated VLA learning, such as the ability to match centralized fine-tuning on heterogeneous data, to remain at least as robust as centralized fine-tuning under distribution shift, and to personalize, with each client federating part of the policy and keeping the rest local, which helps where the policy's pretraining is weak but leaves no usable global model. We open-source \\decentvla{}, the model- and runtime-agnostic testbed behind the study, to facilitate future research and fair comparisons in federated VLA learning.",
-   "published": "2026-09-19",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.22973"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.22973",
-    "PDF": "https://arxiv.org/pdf/2609.22973"
-   },
-   "added": "2026-09-19",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.22932",
-   "title": "Joint Domain-Class Modeling for Federated Learning Under Feature Skew",
-   "authors": [
-    "Sina Najafi",
-    "Mostafa Tavassolipour",
-    "Seyed Pooya Shariatpanahi"
-   ],
-   "abstract": "Federated learning (FL) enables collaborative model training without centralizing private data, but performance often degrades under feature skew: clients share labels while the conditional input distributions $p_i(x\\!\\mid\\!y)$ vary due to latent, client-specific appearance factors. We propose Joint Domain-Class Federated Learning (JDFL), a lightweight, optimizer-agnostic extension that makes this latent domain variation usable without sharing raw data. JDFL first infers domain clusters called pseudo-domains from brief local update signals. It then expands the classifier head to output $M\\times C$, joint (domain-class) logits. This allows the model to represent domain-conditioned appearance while keeping a shared backbone. To train the expanded head we introduce two complementary supervision strategies based on simple intuitions: a similarity-aware soft-labeling that transfers evidence between nearby inferred domains while allowing domain-specific specialization, and a per-sample randomized target assignment that perturbs supervision across the joint outputs and serves as a low-cost training-time regularizer. JDFL integrates with existing standard FL methods (e.g., FedAvg, SCAFFOLD) with minimal changes. Empirically, both supervision modes consistently improve global test accuracy on standard domain-shifted image benchmarks; ablations and sensitivity studies show the gains stem from the proposed supervision and parametrization rather than mere capacity increase.",
-   "published": "2026-09-19",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.22932"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.22932",
-    "PDF": "https://arxiv.org/pdf/2609.22932"
-   },
-   "added": "2026-09-19",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.22833",
-   "title": "Personalized Federated Reinforcement Learning via Model-Agnostic Meta-Learning: Convergence of Exact and Hessian-Free Meta-Policy Gradients",
-   "authors": [
-    "Ali Beikmohammadi",
-    "Sarit Khirirat",
-    "Sindri Magn\u00fasson"
-   ],
-   "abstract": "We study personalized federated reinforcement learning, in which $n$ agents, each acting in its own Markov decision process, collaborate through a server to learn a shared MAML-style policy initialization that becomes effective for an individual agent once that agent adapts it with a single local policy-gradient step. We propose Per-FedAvg-PG, in which agents take $\u03c4$ local stochastic meta-policy-gradient steps between communication rounds, and prove that it reaches an $\\varepsilon$-approximate first-order stationary point of the personalized objective in $K=\\mathcal O(\\varepsilon^{-3/2})$ rounds with $\u03c4=\u0398(\\varepsilon^{-1/2})$ local steps. The analysis rests on a structural feature of the reinforcement learning setting: under standard policy-class regularity, the per-agent objectives have uniformly bounded gradients and Hessians with explicit constants, so the bounded-gradient and bounded-heterogeneity conditions imposed by the supervised theory hold automatically and no separate heterogeneity assumption is needed. The exact meta-gradient requires the inner-loop policy Hessian, which our experiments identify as the practical bottleneck. We therefore analyze the Hessian-free variant, bound its bias, and exhibit fixed points at which the meta-gradient is nonzero and of order $\u03b1$, showing that the resulting stationarity floor is a property of the method rather than of the bound. Experiments on tabular and neural navigation confirm the predicted behavior and show transfer to unseen agents at an order of magnitude lower sample cost than independent training. Together these results identify the adaptation step size as a tunable personalization knob and the curvature estimate as the quantity that governs whether exact meta-gradients are affordable.",
-   "published": "2026-09-19",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.22833"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.22833",
-    "PDF": "https://arxiv.org/pdf/2609.22833"
-   },
-   "added": "2026-09-19",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.23084",
-   "title": "AirGC-CD: Gaussian-Circulant Precoding for Exactly Debiasable PAPR Reduction in Over-the-Air Federated Learning",
-   "authors": [
-    "Jonggyu Jang",
-    "Hyeonsu Lyu",
-    "Hyun Jong Yang"
-   ],
-   "abstract": "Over-the-air federated learning lets edge devices transmit their local updates simultaneously, reducing the communication overhead. The resulting waveform, however, has a peak-to-average power ratio (PAPR) that grows with the model dimension, and keeping the amplifier in its linear range leaves two remedies: clipping the peaks or backing off the transmit power. Neither remedy is without cost: i) the clipping distortion appears at the receiver as a bias that cannot be removed, and ii) back-off keeps the signal intact but degrades the average signal-to-noise ratio (SNR). Independent of this trade-off, the transmission remains uncompressed, spending one channel use per model parameter, which keeps large-model training out of reach. To address these challenges, we propose AirGC-CD, an over-the-air scheme that precodes each local update with a partial Gaussian circulant matrix before clipping. In AirGC-CD, the precoder's output is exactly Gaussian regardless of the update's sparsity, so the clipping function is designed for a known distribution instead of inheriting it from the data. This enables the clipping to be inverted on average by a single scalar Bussgang gain in closed form, and we prove that the resulting aggregate is exactly unbiased, with clipping adding only variance. The clipping ratio is then the only free parameter left, trading the variance of the clipping against the SNR loss from back-off, and we derive its near-optimum in closed form. Since the precoder is linear, it also acts as a compressor, reducing the transmission from the model dimension d to the sketch dimension m at a cost of only O(dlog d) via two fast Fourier transforms, whereas a Gaussian sketch costs O(md). Experiments on five image datasets show that AirGC-CD outperforms baseline over-the-air FL schemes in most settings, particularly at low SNR, while using fewer channel uses per round.",
-   "published": "2026-09-19",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.23084"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.23084",
-    "PDF": "https://arxiv.org/pdf/2609.23084"
-   },
-   "added": "2026-09-19",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77768-7",
-   "title": "Bayesian bilevel operator learning with low-rank adaptation for efficient uncertainty quantification of PDE inverse problems",
-   "authors": [
-    "Zirui Zhang",
-    "Christopher E. Miles",
-    "Xiaohui S. Xie",
-    "John S. Lowengrub"
-   ],
-   "abstract": "Uncertainty quantification in PDE inverse problems is essential in many applications. Scientific machine learning and AI enable data-driven learning of model components while preserving physical structure, and provide the scalability and adaptability needed for emerging imaging technologies and clinical insights. We develop a Bilevel Local Operator Learning framework for Bayesian inference in PDEs (B-BiLO). At the upper level, we sample parameters from the posterior via Hamiltonian Monte Carlo, while at the lower level we fine-tune a neural network via low-rank adaptation (LoRA) to approximate the solution operator locally. B-BiLO enables efficient gradient-based sampling without synthetic data or adjoint equations and avoids sampling in high-dimensional weight space, as in Bayesian neural networks, by optimizing weights deterministically. We analyze errors from approximate lower-level optimization and establish their impact on posterior accuracy. Numerical experiments across PDE models, including tumor growth, demonstrate that B-BiLO achieves accurate and efficient uncertainty quantification.",
-   "published": "2026-09-19",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77768-7"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77768-7",
-    "PDF": "https://www.nature.com/articles/s41467-026-77768-7_reference.pdf"
-   },
-   "added": "2026-09-19",
-   "score": 8,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77922-1",
-   "title": "Dynamics-informed machine learning for recovering extensive missing systems dynamics",
-   "authors": [
-    "Tao Wu",
-    "Xiangyun Gao",
-    "Ying Tang",
-    "Feng An",
-    "Xiaotian Sun",
-    "Kazuyuki Aihara",
-    "Haizhong An",
-    "J\u00fcrgen Kurths"
-   ],
-   "abstract": "Inevitable missing values in observational time series often hinder reliable data-driven modeling of complex systems across diverse domains. Recovery is essential yet challenging, particularly in high-dimensional systems where most variables can exhibit extensive intra-series missingness and widespread inter-variable missingness simultaneously. In this study, we introduce a dynamics-informed imputation framework, termed Full-Partial Reconstruction Mapping (FPRM). In contrast to traditional approaches that directly fit time series interdependences, the FPRM embeds intrinsic dynamical priors via state-space reconstruction and recovers multiple incomplete series by learning diffeomorphic topology between attractors from complete and incomplete data. We validate the FPRM on paradigmatic model systems (e.g., an ecology system, the ordinary Lorenz system, a coupled 120-dimensional (120D) Lorenz system, and a coupled 120D R\u00f6ssler system and real-world datasets (e.g., road occupancy rate from transportation system, electroencephalogram (EEG) signals from neuroscience, exchange rates from finance, and wind speed from climate systems). Even in high-dimensional systems where only one variable is fully observed and all others suffer from extreme missingness (e.g., 90%), the FPRM enables reliable imputation of multiple incomplete variables-a task that challenges most existing approaches. This dynamics-guided framework outperforms traditional approaches, alleviating substantial data gaps and enabling robust data-driven paradigms for complex dynamical systems.",
-   "published": "2026-09-19",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77922-1"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77922-1",
-    "PDF": "https://www.nature.com/articles/s41467-026-77922-1_reference.pdf"
-   },
-   "added": "2026-09-19",
-   "score": 7,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77463-7",
-   "title": "Virtual sensing to enable real-time monitoring of inaccessible locations & unmeasurable parameters",
-   "authors": [
-    "Kazuma Kobayashi",
-    "Farid Ahmed",
-    "Jaewan Park",
-    "Subhankar Sarkar",
-    "Seid Kori\u0107",
-    "Souvik Chakraborty",
-    "Syed Bahauddin Alam"
-   ],
-   "abstract": "Real-time monitoring of safety-critical interior states remains an open problem across energy, environmental, and industrial systems where direct instrumentation is infeasible. Existing approaches based on governing equations, discrete state vectors, or fixed sensor locations fail to provide mesh-independent, field-level reconstructions at arbitrary interior coordinates under real-time constraints. Here we introduce neural operator-based virtual sensing as a general framework for recovering inaccessible interior fields from sparse, heterogeneous measurements and operating conditions, instantiated with MIMONet, a multi-input, multi-output neural operator that fuses heterogeneous inputs and decodes coupled physical fields through a shared latent representation. Across three engineering-grade evaluations of escalating complexity, from confined recirculating flows to pressurized water reactor subchannels and compact power-system heat exchangers, MIMONet achieves \u22645% relative reconstruction error, while generating full-field predictions with sub-millisecond inference on an NVIDIA H200, at least five orders of magnitude faster than traditional high-fidelity CFD simulations, with calibrated uncertainty and noise resilience demonstrated on the heat-exchanger case. We validate the framework on three independent real-world datasets spanning electrochemical energy, atmospheric science, and physical oceanography: current-density mapping in a hydrogen fuel cell, wind-speed profiling on instrumented meteorological towers, and North Atlantic ocean-state from a global ocean reanalysis. MIMONet improves over classical virtual-sensing baselines by 72-84%: 84% on fuel-cell internal-field recovery from 10% sensor coverage and 83% on hub-height wind-speed recovery from lower-level tower sensors. Most notably, it recovers sea-surface height, a field with zero direct sensors, from its learned coupling to observed temperature and salinity at 4.1 \u00d7 lower error than the best classical predictor, a cross-modal field recovery beyond the reach of classical interpolation. These results establish operator-based virtual sensing as a practical route to real-time field observability in systems where the states that matter most cannot be directly measured.",
-   "published": "2026-09-19",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77463-7"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77463-7",
-    "PDF": "https://www.nature.com/articles/s41467-026-77463-7_reference.pdf"
-   },
-   "score": 6,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77700-z",
-   "title": "Scalable molecular representations enabled by multimodal fusion and sequence distillation",
-   "authors": [
-    "Suvendu Kumar",
-    "Saveena Solanki",
-    "Mudit Gupta",
-    "Sonam Chauhan",
-    "Sanjay Kumar Mohanty",
-    "Shiva Satija",
-    "Abhinav Kumar Sharma",
-    "Subhadeep Duari",
-    "Arushi Sharma",
-    "Raidhani Shome",
-    "Vishakha Gautam",
-    "Sakshi Arora",
-    "Syed Yasser Ali",
-    "Adnan S. Raza",
-    "Sourav Sinha",
-    "Aayushi Mittal",
-    "Debarka Sengupta",
-    "N. Arul Murugan",
-    "Gaurav Ahuja"
-   ],
-   "abstract": "Molecular prediction depends on how chemical structures are represented, yet descriptors capture only partial aspects of chemical information. Here, we show that the Chemical Dice Integrator combines six complementary molecular views spanning physicochemical properties, molecular topology, two-dimensional structural images, bioactivity profiles, quantum properties, and molecular language into a unified latent space. This multimodal representation is distilled into a sequence-based model that generates the embedding directly from molecular strings. Across classification and regression benchmarks, the representation outperformed classical fusion methods, matched or improved established molecular descriptors, retained complete embedding coverage when individual feature-generation pipelines failed, and supported efficient inference. Scaffold-based and low-data evaluations showed stable generalization across chemical space and improved utility under limited data. The framework also prioritized compounds predicted to protect genome stability, leading to experimental validation of isoeugenol and eugenyl acetate in a yeast damage-response assay. These findings establish a scalable framework for molecular prediction and discovery. This study integrates six complementary molecular representations into a distilled molecular string embedding, enabling scalable property prediction and prioritization of compounds that reduce DNA-damage phenotypes in yeast.",
-   "published": "2026-09-19",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77700-z"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77700-z",
-    "PDF": "https://www.nature.com/articles/s41467-026-77700-z_reference.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s44387-026-00160-9",
-   "title": "Mechanistic control of large language models as simulated participants via linear representation",
-   "authors": [
-    "Ruikang Zhang",
-    "Tong Xu",
-    "Derong Xu",
-    "Sirui Zhao",
-    "Yuzhan Hang",
-    "Wei Wu",
-    "En-Hong Chen"
-   ],
-   "abstract": "Large Language Models (LLMs) have garnered significant attention within psychology due to their potential to simulate human participants. However, recent studies often rely on simple prompt engineering that elicits behavioral patterns without directly manipulating internal model states. We introduce a novel simulation method, hypothesizing that high-level psychological traits correspond to specific directional vectors within the LLM\u2019s activation space. We extract activation-space vectors corresponding to 18 clinically relevant cognitive schemas, known as early maladaptive schemas (EMS) in schema therapy. Our experiments demonstrate that projection onto these vectors is associated with externally evaluated EMS expression in LLM outputs. Linear manipulation of these vectors further induced EMS expression. Our work offers a mechanistically informed complement to prompt-based simulation and represents a step toward building more stable, controllable, and interpretable simulated participants.",
-   "published": "2026-09-19",
-   "venue": "npj Artificial Intelligence",
-   "dois": [
-    "10.1038/s44387-026-00160-9"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s44387-026-00160-9",
-    "PDF": "https://www.nature.com/articles/s44387-026-00160-9_reference.pdf"
-   },
-   "score": 13,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
    "id": "10.1109/icmlt69916.2026.11689115",
    "title": "Graph-in-Motion: A Hierarchical Framework for Dynamic and Lean Federated Learning",
    "authors": [
@@ -64907,960 +65952,6 @@
    "date_q": 3
   },
   {
-   "id": "dblp:conf/cvpr/BacellarMFLMJ26",
-   "title": "Single-Round Scalable Analytic Federated Learning",
-   "authors": [
-    "Alan T. L. Bacellar",
-    "Mustafa Munir",
-    "Felipe M. G. Fran\u00e7a",
-    "Priscila M. V. Lima",
-    "Radu Marculescu",
-    "Lizy K. John"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Bacellar_Single-Round_Scalable_Analytic_Federated_Learning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/ChenW26",
-   "title": "ProxyFL: A Proxy-Guided Framework for Federated Semi-Supervised Learning",
-   "authors": [
-    "Duowen Chen",
-    "Yan Wang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ProxyFL_A_Proxy-Guided_Framework_for_Federated_Semi-Supervised_Learning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/DengLLCZ26",
-   "title": "Guiding Diffusion Models with Fine-Grained Conditions and Semantics-Preserving Sampling for One-Shot Federated Learning",
-   "authors": [
-    "Xiaojun Deng",
-    "Tianchi Liao",
-    "Zhiyuan Liu",
-    "Chuan Chen",
-    "Zibin Zheng"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Guiding_Diffusion_Models_with_Fine-Grained_Conditions_and_Semantics-Preserving_Sampling_for_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/GuoZLLTZ26",
-   "title": "Few-for-Many Personalized Federated Learning",
-   "authors": [
-    "Ping Guo",
-    "Tiantian Zhang",
-    "Xi Lin",
-    "Xiang Li",
-    "Zhi-Ri Tang",
-    "Qingfu Zhang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Few-for-Many_Personalized_Federated_Learning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/HeHFQZY26",
-   "title": "Batman: Benign Knowledge Alignment Through Malicious Null Space in Federated Backdoor Attack",
-   "authors": [
-    "Wenwen He",
-    "Wenke Huang",
-    "Yiyang Fang",
-    "Wenjie Qu",
-    "Jiaheng Zhang",
-    "Mang Ye"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/He_Batman_Benign_Knowledge_Alignment_Through_Malicious_Null_Space_in_Federated_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/HouCWWZTL26",
-   "title": "FedAdamom: Adaptive Momentum for Improved Generalization in Federated Optimization",
-   "authors": [
-    "Wenjie Hou",
-    "Tianxiang Chen",
-    "Feng Wang",
-    "Tiantong Wu",
-    "Zhiming Zheng",
-    "Shaoting Tang",
-    "Wei Yang Bryan Lim"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Hou_FedAdamom_Adaptive_Momentum_for_Improved_Generalization_in_Federated_Optimization_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/HouSYYSGZL26",
-   "title": "Fine-Tuning Impairs the Balancedness of Foundation Models in Long-tailed Personalized Federated Learning",
-   "authors": [
-    "Shihao Hou",
-    "Chikai Shang",
-    "Zhiheng Yang",
-    "Jiacheng Yang",
-    "Xinyi Shang",
-    "Junlong Gao",
-    "Yiqun Zhang",
-    "Yang Lu"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Hou_Fine-Tuning_Impairs_the_Balancedness_of_Foundation_Models_in_Long-tailed_Personalized_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/JiangHCS26",
-   "title": "Submodel Extraction for Efficient and Personalized Federated Learning via Optimal Transport",
-   "authors": [
-    "Zheng Jiang",
-    "Nan He",
-    "Yiming Chen",
-    "Lifeng Sun"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Submodel_Extraction_for_Efficient_and_Personalized_Federated_Learning_via_Optimal_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/KongYJK26",
-   "title": "Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations",
-   "authors": [
-    "Eun Gyung Kong",
-    "Je Won Yeom",
-    "Yonghoon Jeon",
-    "Taesup Kim"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Generalized_and_Personalized_Federated_Learning_with_Black-Box_Foundation_Models_via_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/KouWHHXWJJLGY26",
-   "title": "FedHarmony: Harmonizing Heterogeneous Label Correlations in Federated Multi-Label Learning",
-   "authors": [
-    "Zhiqiang Kou",
-    "Junxiang Wu",
-    "Wenke Huang",
-    "Wenwen He",
-    "Ming-Kun Xie",
-    "Changwei Wang",
-    "Yuheng Jia",
-    "Di Jiang",
-    "Yang Liu",
-    "Xin Geng",
-    "Qiang Yang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Kou_FedHarmony_Harmonizing_Heterogeneous_Label_Correlations_in_Federated_Multi-Label_Learning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/LeNQKHH26",
-   "title": "FedDAP: Domain-Aware Prototype Learning for Federated Learning under Domain Shift",
-   "authors": [
-    "Huy Q. Le",
-    "Loc X. Nguyen",
-    "Yu Qiao",
-    "Seong Tae Kim",
-    "Eui-Nam Huh",
-    "Choong Seon Hong"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Le_FedDAP_Domain-Aware_Prototype_Learning_for_Federated_Learning_under_Domain_Shift_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/LinYXW26",
-   "title": "Domain Sensitive Federated Learning with Fisher-Informed Pruning",
-   "authors": [
-    "Chenchen Lin",
-    "Wenhao Yuan",
-    "Zhengji Xu",
-    "Xuehe Wang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Domain_Sensitive_Federated_Learning_with_Fisher-Informed_Pruning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/LiuXML26",
-   "title": "DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models",
-   "authors": [
-    "Jin Liu",
-    "Ning Xi",
-    "Yinbin Miao",
-    "Junkang Liu"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DP-FedAdamW_An_Efficient_Optimizer_for_Differentially_Private_Federated_Large_Models_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/LiuTWHLY26",
-   "title": "FedSDR: Federated Graph Learning with Structural Noise Detection and Reconstruction",
-   "authors": [
-    "Jiaqi Liu",
-    "Zihan Tan",
-    "Guancheng Wan",
-    "Wenke Huang",
-    "He Li",
-    "Mang Ye"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FedSDR_Federated_Graph_Learning_with_Structural_Noise_Detection_and_Reconstruction_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": true
-  },
-  {
-   "id": "dblp:conf/cvpr/LiuWS26a",
-   "title": "OmniFM: Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging",
-   "authors": [
-    "Meilin Liu",
-    "Jiaying Wang",
-    "Jing Shan"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_OmniFM_Toward_Modality-Robust_and_Task-Agnostic_Federated_Learning_for_Heterogeneous_Medical_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/NguyenWNPYTL26",
-   "title": "Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression",
-   "authors": [
-    "Minh-Duong Nguyen",
-    "Senura Hansaja Wanasekara",
-    "Le-Tuan Nguyen",
-    "Quoc-Viet Pham",
-    "Ken-Tye Yong",
-    "Nguyen H. Tran",
-    "Dung D. Le"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_Computation_and_Communication_Efficient_Federated_Unlearning_via_On-server_Gradient_Conflict_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/NguyenPNDW26",
-   "title": "HFedATM: Hierarchical Federated Domain Generalization via Optimal Transport and Regularized Mean Aggregation",
-   "authors": [
-    "Thinh Nguyen",
-    "Trung Phan",
-    "Binh T. Nguyen",
-    "Khoa D. Doan",
-    "Kok-Seng Wong"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_HFedATM_Hierarchical_Federated_Domain_Generalization_via_Optimal_Transport_and_Regularized_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/OhOYS26",
-   "title": "Pose-guided Enriched Feature Learning for Federated-by-camera Person Re-identification",
-   "authors": [
-    "JooHyung Oh",
-    "Minyoung Oh",
-    "Sung Whan Yoon",
-    "Jae-Young Sim"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Oh_Pose-guided_Enriched_Feature_Learning_for_Federated-by-camera_Person_Re-identification_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/ParkJKIK26",
-   "title": "Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift",
-   "authors": [
-    "Heewon Park",
-    "Mugon Joe",
-    "Miru Kim",
-    "Kyungjin Im",
-    "Minhae Kwon"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Park_Fed-ADE_Adaptive_Learning_Rate_for_Federated_Post-adaptation_under_Distribution_Shift_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/PatelJKZZW26",
-   "title": "Personalized Federated Training of Diffusion Models with Privacy Guarantees",
-   "authors": [
-    "Kumar Kshitij Patel",
-    "Bingqing Jiang",
-    "A. F. M. Mahfuzul Kabir",
-    "Weitong Zhang",
-    "Difan Zou",
-    "Lingxiao Wang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/PengZZLCLW26",
-   "title": "HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning",
-   "authors": [
-    "Zihao Peng",
-    "Nan Zou",
-    "Jiandian Zeng",
-    "Guo Li",
-    "Ke Chen",
-    "Boyuan Li",
-    "Tian Wang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Peng_HiLoRA_Hierarchical_Low-Rank_Adaptation_for_Personalized_Federated_Learning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/QiTMCWYM26",
-   "title": "From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity",
-   "authors": [
-    "Zhuang Qi",
-    "Ying-Peng Tang",
-    "Lei Meng",
-    "Guoqing Chao",
-    "Lei Wu",
-    "Han Yu",
-    "Xiangxu Meng"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Qi_From_Selection_to_Scheduling_Federated_Geometry-Aware_Correction_Makes_Exemplar_Replay_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/QinZWXQ26",
-   "title": "FedCART: Tackling Long-Tailed Distributions in Federated Adversarial Training via Classifier Refinement",
-   "authors": [
-    "Yuchen Qin",
-    "Yizhi Zhou",
-    "Junxiao Wang",
-    "Xin Xie",
-    "Heng Qi"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Qin_FedCART_Tackling_Long-Tailed_Distributions_in_Federated_Adversarial_Training_via_Classifier_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/TanMFDPHZKY26",
-   "title": "FedAFD: Multimodal Federated Learning via Adversarial Fusion and Distillation",
-   "authors": [
-    "Min Tan",
-    "Junchao Ma",
-    "Yinfu Feng",
-    "Jiajun Ding",
-    "Wenwen Pan",
-    "Tingting Han",
-    "Qian Zheng",
-    "Zhenzhong Kuang",
-    "Zhou Yu"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Tan_FedAFD_Multimodal_Federated_Learning_via_Adversarial_Fusion_and_Distillation_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WangSYP26",
-   "title": "Domain-Skewed Federated Learning with Feature Decoupling and Calibration",
-   "authors": [
-    "Huan Wang",
-    "Jun Shen",
-    "Jun Yan",
-    "Guansong Pang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Domain-Skewed_Federated_Learning_with_Feature_Decoupling_and_Calibration_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WangWZYWW26",
-   "title": "FedMPT: Federated Multi-Label Prompt Tuning of Vision-Language Models",
-   "authors": [
-    "Xucong Wang",
-    "Pengkun Wang",
-    "Zhe Zhao",
-    "Liheng Yu",
-    "Shuang Wang",
-    "Yang Wang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FedMPT_Federated_Multi-Label_Prompt_Tuning_of_Vision-Language_Models_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WangFDYLLWW26",
-   "title": "FedRAC: Rolling Submodel Allocation for Collaborative Fairness in Federated Learning",
-   "authors": [
-    "Zihui Wang",
-    "Yuhang Fu",
-    "Mengmeng Du",
-    "Zhimin Yuan",
-    "Yachen Liu",
-    "Weisheng Liao",
-    "Kaiyu Wang",
-    "Zheng Wang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FedRAC_Rolling_Submodel_Allocation_for_Collaborative_Fairness_in_Federated_Learning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WangZLZSQZTZ26",
-   "title": "Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning",
-   "authors": [
-    "Yuhua Wang",
-    "Qinnan Zhang",
-    "Xiaodong Li",
-    "Huan Zhang",
-    "Yifan Sun",
-    "Wangjie Qiu",
-    "Hainan Zhang",
-    "Yongxin Tong",
-    "Zhiming Zheng"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Taming_Noise-Induced_Prototype_Degradation_for_Privacy-Preserving_Personalized_Federated_Fine-Tuning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WangDLJ26",
-   "title": "Towards Stable Federated Continual Test-Time Adaptation in Wild World",
-   "authors": [
-    "Liwen Wang",
-    "Xingbo Dong",
-    "Iman Yi Liao",
-    "Zhe Jin"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Stable_Federated_Continual_Test-Time_Adaptation_in_Wild_World_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WenYZJPWH26",
-   "title": "FedRG: Unleashing the Representation Geometry for Federated Learning with Noisy Clients",
-   "authors": [
-    "Tian Wen",
-    "Zhiqin Yang",
-    "Yonggang Zhang",
-    "Xuefeng Jiang",
-    "Hao Peng",
-    "Yuwei Wang",
-    "Bo Han"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wen_FedRG_Unleashing_the_Representation_Geometry_for_Federated_Learning_with_Noisy_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WengPYYTY26",
-   "title": "GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment",
-   "authors": [
-    "Xiuting Weng",
-    "Ruizhi Pu",
-    "Yuanhang Yao",
-    "Kun Yue",
-    "Zhiwen Tang",
-    "Lixing Yu"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Weng_GDFA_Geometry-Driven_Federated_Unlearning_with_Directional_Task_Vector_Alignment_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WuNLZZTC26",
-   "title": "Enhancing Visual Representation with Textual Semantics: Textual Semantics-Powered Prototypes for Heterogeneous Federated Learning",
-   "authors": [
-    "Xinghao Wu",
-    "Jianwei Niu",
-    "Xuefeng Liu",
-    "Guogang Zhu",
-    "Jiayuan Zhang",
-    "Shaojie Tang",
-    "Wei Chen"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Enhancing_Visual_Representation_with_Textual_Semantics_Textual_Semantics-Powered_Prototypes_for_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/WuZSXT26",
-   "title": "FedAlign: Differentially Private Distribution Alignment for Non-IID Federated Learning",
-   "authors": [
-    "Peng Wu",
-    "Jiapeng Zhang",
-    "Yingjie Song",
-    "Xiong Xiao",
-    "Zhuo Tang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_FedAlign_Differentially_Private_Distribution_Alignment_for_Non-IID_Federated_Learning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/XuLLHYYLJ26",
-   "title": "FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts",
-   "authors": [
-    "Xin Xu",
-    "Weilong Li",
-    "Wei Liu",
-    "Wenke Huang",
-    "Zhixi Yu",
-    "Bin Yang",
-    "Xiaoying Liao",
-    "Kui Jiang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_FedBPrompt_Federated_Domain_Generalization_Person_Re-Identification_via_Body_Distribution_Aware_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/YaoWWSCWTCLL26",
-   "title": "FedRE: A Representation Entanglement Framework for Model-Heterogeneous Federated Learning",
-   "authors": [
-    "Yuan Yao",
-    "Lixu Wang",
-    "Jiaqi Wu",
-    "Jin Song",
-    "Simin Chen",
-    "Zehua Wang",
-    "Zijian Tian",
-    "Wei Chen",
-    "Huixia Li",
-    "Xiaoxiao Li"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Yao_FedRE_A_Representation_Entanglement_Framework_for_Model-Heterogeneous_Federated_Learning_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/ZhaoWLLY26",
-   "title": "FedARA: Resource-adaptive Low-rank Personalized Federated Learning via Anchor-driven Representation Alignment on Heterogeneous Edge Devices",
-   "authors": [
-    "Ruonan Zhao",
-    "Zheng Wang",
-    "Debin Liu",
-    "Shijie Lv",
-    "Laurence Tianruo Yang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedARA_Resource-adaptive_Low-rank_Personalized_Federated_Learning_via_Anchor-driven_Representation_Alignment_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/ZhaoDXQHYCXS26",
-   "title": "FedMOP: Achieving Enhanced Privacy and Performance in Federated Learning via Momentum Orthogonal Projection",
-   "authors": [
-    "Yunlong Zhao",
-    "Xiaoheng Deng",
-    "Hongyan Xu",
-    "Zhuohua Qiu",
-    "Xiaowen Hu",
-    "Shan You",
-    "Yi Chen",
-    "Chang Xu",
-    "Xiu Su"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/Zhao26",
-   "title": "FedSST: Rethinking Fair Federated Graph Learning under Structural Shift",
-   "authors": [
-    "Dingyi Zhao"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedSST_Rethinking_Fair_Federated_Graph_Learning_under_Structural_Shift_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": true
-  },
-  {
-   "id": "dblp:conf/cvpr/ZhuBGRYL26",
-   "title": "Controllable Federated Prompt Learning at Test Time",
-   "authors": [
-    "Rui Zhu",
-    "Liang Bai",
-    "Yanming Guo",
-    "Yirun Ruan",
-    "Tianyuan Yu",
-    "Zhihe Lu"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Controllable_Federated_Prompt_Learning_at_Test_Time_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
-   "id": "dblp:conf/cvpr/ZongH26",
-   "title": "Federated Active Learning Under Extreme Non-IID and Global Class Imbalance",
-   "authors": [
-    "Chen-Chen Zong",
-    "Sheng-Jun Huang"
-   ],
-   "abstract": "",
-   "published": "2026-01-01",
-   "venue": "CVPR",
-   "conf": "CVPR 2026",
-   "dois": [],
-   "links": {
-    "Publisher": "https://openaccess.thecvf.com/content/CVPR2026/html/Zong_Federated_Active_Learning_Under_Extreme_Non-IID_and_Global_Class_Imbalance_CVPR_2026_paper.html"
-   },
-   "added": "2026-12-17T00:09+00:00",
-   "fl": true,
-   "tab": "conf",
-   "graph": false
-  },
-  {
    "id": "dblp:conf/ndss/ZhangLSGWYL26",
    "title": "A Unified Defense Framework Against Membership Inference in Federated Learning via Distillation and Contribution-Aware Aggregation",
    "authors": [
@@ -73481,180 +73572,6 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/tai.2025.3643401",
     "PDF": "https://arxiv.org/pdf/2303.02445"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tnse.2025.3645844",
-   "title": "UAV-Assisted Task Offloading and Resource Allocation in Internet of Vehicles: An Integration of Digital Twin and Generative AI",
-   "authors": [
-    "Xing Wang",
-    "Chao He",
-    "Wenhui Jiang",
-    "Wanting Wang",
-    "Leida Li",
-    "Xin Xie"
-   ],
-   "abstract": "With the increasing deployment of environment-aware services in the Internet of Vehicles (IoV), vehicles are required to execute multiple computational tasks in real time. However, resource allocation and task offloading in unmanned aerial vehicles (UAVs)-assisted IoV systems remain challenging due to the growing number of vehicle terminals (VTs), potential privacy leakage, and resource-constrained edge devices. This paper proposes a digital twin (DT) and generative artificial intelligence (GAI)-powered hierarchical aerial-ground cooperative architecture (DTG-HACA) that achieves dynamic resource optimization through a three-layer framework. The DT layer enables real-time synchronization of vehicle/UAV states and simulated trajectory planning. The high altitude platforms (HAPs) layer provides low-latency offloading channels through stratospheric wide-area coverage and solar-powered endurance, while the physical entity layer executes energy-efficient edge computing via UAV-vehicle-roadside units (RSUs) collaboration. For UAV trajectory optimization, we introduce the multi-agent deep deterministic policy gradient (MADDPG)-improved prioritized experience replay (MADDPG-IPER) algorithm that minimizes communication overhead and energy consumption while integrating DT-simulated trajectory planning. For the joint challenge of edge caching and task offloading under privacy preservation constraints, we develop a federated deep reinforcement learning (FDRL) based generative adversarial network (FDRL-GAN) algorithm. This solution addresses critical challenges in dynamic task offloading and resource allocation for UAV-assisted IoV by leveraging GAI to predict task demands for cache hit rate optimization, while implementing FDRL for distributed privacy-preserving decision-making without raw data sharing, thereby achieving global resource allocation optimality. Extensive simulation experiments confirm that our proposed scheme demonstrates significant advantages over existing benchmark algorithms across five critical performance metrics, including training stability, computational capacity, task offloading efficiency, cache hit rate, and energy consumption.",
-   "published": "2025-12-18",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2025.3645844"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2025.3645844"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tbc.2025.3637704",
-   "title": "LLM-Driven Multicast Network Slicing for 6G Non-Terrestrial Networks",
-   "authors": [
-    "Zexuan Jing",
-    "Junsheng Mu",
-    "Yan Zhu",
-    "Lexi Xu",
-    "Fei Qi"
-   ],
-   "abstract": "Non-terrestrial networks (NTNs) will play a central role in 6G broadcasting by providing ubiquitous coverage and the ability to offload media processing to space-borne compute. The next generation of immersive media services will require multicasting data from satellites to large groups of receivers with stringent latency and quality-of-service (QoS) demands. This paper proposes a large-language-model (LLM)-driven orchestration framework that translates broadcaster intents into optimized multicast network slices spanning ground and space resources. Building on the concept of computing-power networks (CPNs), the framework integrates compute-aware routing across GEO, MEO and LEO links, enforces delay-aware multicast constraints using an integer-linear-program formulation, and leverages LLM to adaptively admit multicast groups under resource constraints. A federated fine-tuning mechanism combined with a blockchain audit layer enables continuous improvement of the LLM while preserving data privacy and providing human-interpretable audit trails. Simulations demonstrate that the proposed method reduces end-to-end latency and energy consumption compared to traditional heuristics, while increasing the number of admitted multicast requests.",
-   "published": "2025-12-18",
-   "venue": "IEEE Transactions on Broadcasting",
-   "dois": [
-    "10.1109/tbc.2025.3637704"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tbc.2025.3637704"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tccn.2025.3645473",
-   "title": "Adaptive Layer-Wise Personalized Federated Deep Reinforcement Learning for Heterogeneous Edge Caching",
-   "authors": [
-    "Tan Kock Li",
-    "Zhen Li",
-    "Hai Liu",
-    "Chao Yang",
-    "Tse-Tin Chan",
-    "Jun Cai"
-   ],
-   "abstract": "Proactive caching is essential for minimizing latency and improving Quality of Experience (QoE) in heterogeneous edge networks. While Federated Deep Reinforcement Learning (FDRL) shows promise for developing cache policies, it faces challenges such as an expanding action space and difficulty in balancing global knowledge sharing with local environmental adaptation. In this paper, we propose a Layer-wise Relevance Propagation-aided Personalized Federated (LRP-PFed) Deep Reinforcement Learning framework for edge caching to maximize system utility while satisfying caching constraints. To handle the expanding action space, we design a Multi-Head Double Deep Q-Network (MH-DDQN) that reshapes the action output layers into a multi-head structure, where each head generates a sub-dimensional action. Furthermore, we introduce an LRP-based adaptive personalization mechanism that dynamically determines the optimal number of personalized layers for each edge server during training. This approach enables automatic adaptation to heterogeneous environments while leveraging global information to accelerate learning convergence. Extensive experiments validate the effectiveness of our approach, showing that MH-DDQN achieves superior cache hit rates and reduced computational complexity compared to traditional DRL methods, while our LRP-guided personalization strategy achieves superior performance, scalability, and adaptivity compared to existing FDRL methods.",
-   "published": "2025-12-18",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2025.3645473"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2025.3645473",
-    "PDF": "https://arxiv.org/pdf/2412.12543"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tnse.2025.3645850",
-   "title": "DPCTS: Dual-Perspective Cross-Client Trust Scoring for Robust Backdoor Defense of Federated Learning Over 6G Networks",
-   "authors": [
-    "Yaohua Luo",
-    "Lei Yuan",
-    "Jianchao Zheng",
-    "Ye Wang",
-    "Yuan Gao",
-    "Dajiang Chen"
-   ],
-   "abstract": "Federated learning (FL) has emerged as a natural enabler for distributed intelligence in next-generation wireless networks (e.g., 6G), particularly for realizing intelligent radio access and autonomous spectrum management. However, the integration of FL introduces critical security challenges, most no tably backdoor attacks, where adversaries compromise the global model by injecting malicious updates while maintaining benign performance. In this paper, we propose DPCTS (Decentralized Trust Propagation with Cross-Client Trust Synthesis), a novel anti-backdoor FL framework that integrates multi-dimensional trust evaluation with graph-based trust propagation via a dy namically weighted restart mechanism. Unlike existing methods that depend on on global anomaly detection, DPCTS employs a fully decentralized trust modeling paradigm. specifically, each client's trustworthiness is dynamically assessed through three complementary dimensions: behavioral consistency across local training iterations, trajectory divergence from the aggregated global model, and statistical alignment with the evolving global data distribution. Crucially, trust scores are propagated itera tively across the edges of a constructed client interaction graph, enabling each participant to accumulate indirect trust evidence from multi-hop neighbors while mitigating localized biases. The theoretical analysis proves that the trust propagation process converges to a unique fixed point and that the trust gap between benign and adversarial clients monotonically increases and sta bilizes at a positive margin, ensuring both algorithmic stability and effective trust separation. We evaluate the proposed method against state-of-the-art defenses on multiple benchmark datasets, demonstrating its superior resistance to backdoor attacks under extreme conditions while maintaining comparable model utility.",
-   "published": "2025-12-18",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2025.3645850"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2025.3645850"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tccn.2025.3645450",
-   "title": "BRFL: A Blockchain-Based and Ring Signature-Empowered Privacy-Preserving Federated Learning Scheme for Low-Altitude Networks",
-   "authors": [
-    "Linsheng Liu",
-    "Jiahui Chen",
-    "Haonan Fan",
-    "Keyu Xu",
-    "Peifeng Zhang",
-    "Xiaoguo Li",
-    "Tao Xiang"
-   ],
-   "abstract": "In low-altitude networks, federated learning (FL) with unmanned aerial vehicles (UAVs) faces significant privacy threats\u2014notably membership inference attacks (MIAs) that correlate multi-round gradients to infer client participation. To cope with the stringent latency, mobility, and energy budgets of UAV swarms, this work proposes Blockchain- and Ring-signature-empowered Federated Learning (BRFL), a privacy-preserving framework tailored to aerial networks. BRFL uses a decentralized ledger for auditing and storage, and a no-pairing elliptic curve ring signature to anonymize client uploads by forming a random UAV ring each round. Smart contracts further verify the signatures and invoke a lightweight ring-internal supervision voting mechanism to filter malicious updates. Experiments on MNIST and CIFAR-10 demonstrate that BRFL converges stably on non-IID data even when 40% of UAVs behave Byzantinely. Theoretical analysis further bounds the adversary\u2019s cross-round-linking probability by (1/n)T. Overall, BRFL preserves UAV anonymity with negligible overhead, offering a practical solution for privacy-aware and scalable FL in large-scale aerial networks.",
-   "published": "2025-12-18",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2025.3645450"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2025.3645450"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tsc.2025.3645435",
-   "title": "Efficient Federated Metric Learning and Machine Unlearning Based on Prototype Distillation",
-   "authors": [
-    "Jingyi Li",
-    "Zikai Zhang",
-    "Honglei Zhang",
-    "Yidong Li"
-   ],
-   "abstract": "Federated machine unlearning service is an emerging Machine-Learning-as-a-Service (MLaaS) paradigm which supports the request of removing or forgetting the influence of a specific group of data from federated learning services. While current federated unlearning methods work well in removing instances on individual clients, they encounter challenges in addressing multiple forms of unlearning requirements, such as heterogeneous learning models and diverse unlearning contents. In this paper, we propose novel federated few-shot learning and unlearning models inspired by distillation learning. Firstly, we propose a federated metric learning model where only prototypes are transmitted between the server and clients with limited samples. The training data with different input dimensions on local clients are transformed into abstract prototypes with the same length, enabling collaborative training of heterogeneous models among clients. Then, we propose an efficient federated metric unlearning method, where the temporarily stored prototypes are utilized as teacher knowledge to guide and accelerate the retraining process for each unlearning scenario. The complexity of the federated metric unlearning method is analyzed to show the computation time and communication efficiency. Experimental results demonstrate that our approach outperforms baseline methods in terms of accuracy while effectively removing various requested unlearning contents.",
-   "published": "2025-12-18",
-   "venue": "IEEE Transactions on Services Computing",
-   "dois": [
-    "10.1109/tsc.2025.3645435"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tsc.2025.3645435"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tsc.2025.3646060",
-   "title": "EBFL: An Efficient Blockchain Framework for Federated Learning Services",
-   "authors": [
-    "Ze Yin",
-    "Haotian Wang",
-    "Chubo Liu",
-    "Yan Ding",
-    "Keqin Li",
-    "Kenli Li"
-   ],
-   "abstract": "Federated Learning (FL) has emerged as a key framework to deliver AI services, recognized for its capability to construct global models while ensuring individual data. Nevertheless, FL heavily relies on a central server, which introduces significant challenges for participants to collaborate effectively and substantially limits the scalability of FL. Blockchain-based FL (BFL) offers a promising solution by replacing the central server with a decentralized blockchain system, thereby establishing a secure and trustworthy environment for FL. However, current BFL approaches face challenges in balancing high computational overhead, consistency, and security. In view of this, this paper introduces EBFL, an efficient blockchain framework for FL services. EBFL incorporates both asynchronous and synchronous advantages. A DAG-based (Directed Acyclic Graph) asynchronous computation enhances computational efficiency by mitigating delays caused by slow devices and reducing unnecessary waiting due to frequent synchronized consensus. Simultaneously, a periodic synchronized consensus mechanism is introduced during asynchronous training to ensure consistency, thereby improving security and model accuracy. Additionally, taking into account the unique characteristics of FL, we have designed a series of operations tailored for EBFL to further enhance the performance. Experimental results demonstrate that, compared to traditional synchronous BFL (TBFL) approaches, EBFL achieved a maximum speedup of up to 2.38\u00d7 while retaining 92% of their accuracy. Subsequently, in-depth analytical experiments show that EBFL excels in both convergence speed and security, thereby confirming its potential to balance computational efficiency, consistency, and security.",
-   "published": "2025-12-18",
-   "venue": "IEEE Transactions on Services Computing",
-   "dois": [
-    "10.1109/tsc.2025.3646060"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tsc.2025.3646060"
    },
    "added": "2026-11-16T19:07+00:00",
    "fl": true,
