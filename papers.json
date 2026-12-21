@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:27+00:00",
+ "updated": "2026-12-21T15:34+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -381,8 +381,8 @@
   "10.1109/tmc.2026.3762468": "2026-12-12",
   "10.1109/tdsc.2026.3762489": "2026-12-12",
   "10.1109/tmc.2026.3762740": "2026-12-12",
-  "10.1145/3862739.3863232": "2026-12-13",
-  "10.1145/3862739.3863358": "2026-12-13",
+  "10.1145/3862739.3863232": "2026-12-21",
+  "10.1145/3862739.3863358": "2026-12-21",
   "10.1109/tmc.2026.3763012": "2026-12-15",
   "10.1109/tdsc.2026.3761744": "2026-12-15",
   "10.1109/ton.2026.3762979": "2026-12-15",
@@ -1274,9 +1274,65 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-20",
+ "crossref_created": "2026-12-21",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1038/s41467-026-80959-x",
+   "title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",
+   "authors": [
+    "Jinge Zhao",
+    "Mengxin Zhang",
+    "Yuntian Chen",
+    "\u5ed6\u548f\u5ddd",
+    "Haoyang Liu",
+    "Xingming Zhang",
+    "Niels J. Rupp",
+    "Holger Moch",
+    "Peng Wang",
+    "Jingjing Guo",
+    "Enyu Yuan",
+    "Mengni Zhang",
+    "Tianping Yu",
+    "Xiangfei Zeng",
+    "Linmao Zheng",
+    "Xu Shi",
+    "Yuan Wang",
+    "Junru Chen",
+    "Jiayu Liang",
+    "Xu Hu",
+    "Bo Tang",
+    "Jin Yao",
+    "Qiang Wei",
+    "Xiang Li",
+    "Xiaodong Liu",
+    "Jianhui Chen",
+    "Zhibin Chen",
+    "Yongquan Wang",
+    "Mingsheng Liu",
+    "Yaodong Wang",
+    "Zhenhua Liu",
+    "Hao Zeng",
+    "Ling Nie",
+    "Ni Chen",
+    "Guangxi Sun"
+   ],
+   "abstract": "Fumarate hydratase-deficient renal cell carcinoma (FH-dRCC) is a rare and aggressive kidney cancer with heterogeneous histological features that can lead to underrecognition and misdiagnosis. Here we show that the West China Hospital FH-dRCC Predicting Model (WCH-FHPM), a deep-learning model, predicts FH-dRCC status directly from haematoxylin and eosin-stained whole-slide images. We develop and evaluate WCH-FHPM using 1,014 slides from 785 patients in one training cohort and four independent testing cohorts. Across three validation cohorts, the model achieves areas under the receiver operating characteristic curve of 0.966-0.983 and shows higher performance than junior and senior pathologists in the pathologist reader study. Model-assisted assessment improves pathologists\u2019 accuracy and interobserver agreement. Model interpretation highlights three stromal features associated with FH-dRCC as potential morphological clues. A web-based platform maintains similar performance in a proof-of-concept evaluation. Together, these findings support WCH-FHPM as an assistive tool for predicting FH-dRCC and prioritizing cases for confirmatory testing.",
+   "published": "2026-12-20",
+   "venue": "Nature Communications",
+   "dois": [
+    "10.1038/s41467-026-80959-x"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1038/s41467-026-80959-x",
+    "PDF": "https://www.nature.com/articles/s41467-026-80959-x_reference.pdf"
+   },
+   "score": 8,
+   "added": "2026-12-21T15:34+00:00",
+   "fl": false,
+   "tab": "nature",
+   "graph": false
+  },
   {
    "id": "10.1038/s41467-026-80223-2",
    "title": "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
@@ -2550,6 +2606,177 @@
    "added": "2026-12-19T12:20+00:00",
    "fl": false,
    "tab": "nature",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.31308",
+   "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+   "authors": [
+    "Swagatika Sahoo",
+    "Hamidreza Fereidouni",
+    "Abdelhakim Senhaji Hafid"
+   ],
+   "abstract": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework for IoT systems. IoTAuth integrates four mechanisms. (1) Cheon-Kim-Kim-Song (CKKS) homomorphic encryption evaluates behavioral features on ciphertexts only. The access decision is derived through masked threshold decryption, so no single party holds the decryption key. (2) A two-phase validator election based on a Verifiable Random Function and on merit makes committee selection unpredictable and rotates membership. (3) The committee re-executes batched encrypted evaluation and federated training and certifies each batch with one aggregate Boneh-Lynn-Shacham (BLS) signature. On-chain slashing penalizes provable faults. (4) World Wide Web Consortium (W3C) Decentralized Identifiers and Verifiable Credentials remove the certificate authority (CA) from the runtime authentication path, while enrollment stays anchored in the CA. We analyze security under the Dolev-Yao adversary model, covering Sybil attacks, replay attacks and model poisoning within the stated scope of each defense. On 10 subjects of the CMU Keystroke Dynamics Benchmark Dataset, encrypted federated training matches centralized training (91.94% versus 91.84%) and reaches a verification equal error rate of 11.2%. Hyperledger Caliper measures 36.2 to 42.5 transactions per second per sidechain for request submission. Encrypted evaluation takes 1.97 s per request on two virtual CPUs and is the main throughput limit, while BLS signing, verification and threshold decryption add only milliseconds.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.31308"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.31308v1",
+    "PDF": "https://arxiv.org/pdf/2612.31308v1"
+   },
+   "added": "2026-12-21T15:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.31165",
+   "title": "Globally Convergent Federated LQR for Heterogeneous Dynamics",
+   "authors": [
+    "Jongmin Lee",
+    "Nikolai Matni"
+   ],
+   "abstract": "We study the client drift issue in the federated LQR problem with heterogeneous dynamical systems. In federated learning, agents perform multiple updates on their local servers and periodically communicate with the central server for privacy and communication efficiency. However, these local updates induce client drift under heterogeneous dynamics, causing local iterates to move toward locally optimal solutions and potentially leading to unstable convergence. In this work, we propose federated LQR methods that converge to a globally optimal controller under a sufficiently small heterogeneity bound. To our knowledge, these are the first global convergence results that address client drift in federated LQR.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.31165"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.31165v1",
+    "PDF": "https://arxiv.org/pdf/2612.31165v1"
+   },
+   "added": "2026-12-21T15:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.30767",
+   "title": "Federated learning backdoor attack detection with persistence diagram",
+   "authors": [
+    "Zihan Ma",
+    "Tianchong Gao"
+   ],
+   "abstract": "Federated learning (FL) is an emerging decentralized machine learning method that allows multiple clients to participate in a joint mission by merging the local models into a global model. While FL provides the ultimate data privacy for each participant, the service providers can hardly verify the validity of local datasets, which gives malicious clients an opportunity to undermine the functionality of the global model, i.e., perpetrate the backdoor attack. To find the potential attackers among the clients, we propose a topological data analysis tool called Persistence Homology (PH). PH reveals the correlation between topological properties and the neurons' status, which tells us whether the model is well generalized or overfits on some specific samples. We trained a classifier based on the PH features of neural network models, eventually composing a secure federated learning mechanism. The results illustrated that our method can detect malicious clients with different types of backdoor attacks with high accuracy, even under the highly unbalanced non-i.i.d.\\ data distribution condition.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.30767"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.30767v1",
+    "PDF": "https://arxiv.org/pdf/2612.30767v1"
+   },
+   "note": "Published in Computers & Security, Vol",
+   "added": "2026-12-21T15:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.30702",
+   "title": "Layer-wise Client Geometry for Personalized Federated Learning",
+   "authors": [
+    "Cristian P\u00e9rez-Corral",
+    "Jos\u00e9 I. Mestre",
+    "Alberto Fern\u00e1ndez-Hern\u00e1ndez",
+    "Vicent Navarro Arroyo",
+    "Manuel F. Dolz",
+    "Enrique S. Quintana-Ort\u00ed"
+   ],
+   "abstract": "Personalized federated learning must decide how much each client should draw on its peers. Because the layers of a neural network capture features at different levels of abstraction, the answer may vary across layers. We ask whether the way locally trained models organize a common set of inputs can guide this choice at each layer. To do that, we propose Layer-wise Activation Geometry Aggregation (LAGA), which describes each layer of a client model by the pairwise disparities between the binary activation patterns it assigns to a shared probe set. Distances between these descriptions define a collaboration graph for each layer and round, and each client averages every shared parameter block with weights that combine its peers' sample counts with their layer-wise affinity, which amounts to one smoothing step on that layer's graph. In a controlled study on Digits, the distances recovered client groups defined by their label distributions, with clearer separation in the deeper layer. Across 72 image classification scenarios with Dirichlet label skew, compared with FedAvg and seven personalized federated learning baselines, LAGA obtained the best mean rank, ranked first in 34 scenarios and exceeded FedALA, the strongest baseline by mean rank, by 1.44 percentage points on average. These results suggest that layer-wise representation geometry is a useful signal for deciding which clients should contribute to each layer.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.30702"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.30702v1",
+    "PDF": "https://arxiv.org/pdf/2612.30702v1"
+   },
+   "added": "2026-12-21T15:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.30475",
+   "title": "Communication-Efficient Federated Learning via Global Dynamic Projection",
+   "authors": [
+    "Xiangtao Zhang",
+    "Xinwei Ou",
+    "Jiaqi Yang",
+    "Le Zhang",
+    "Jiani Liu",
+    "Lei Shi",
+    "Yipeng Liu"
+   ],
+   "abstract": "Federated learning (FL) has received widespread attention due to its distributed training and privacy protection. However, existing federated learning methods encounter significant challenges, such as increased communication costs and degraded model performance, when processing non-independently and identically distributed (non-IID) data. This paper jointly alleviates these problems by exploiting the low-rank properties of global model trajectories with a streaming subspace update strategy, which results in a general federated learning framework, Federated Learning in Streaming Subspace (FLSS). Specifically, FLSS maintains a dynamically updated streaming subspace at each edge device, designed to effectively represent global model behavior under heterogeneous data. Local updates are projected into this subspace to obtain low-dimensional representations, which are then aggregated by the server to update the global model, thereby reducing communication costs and relieving bandwidth pressure. Comprehensive experiments verify the effectiveness of our framework. On CIFAR-10, the FLSS-equipped FL method outperforms the baseline by 2.58% while reducing the communication cost by 80%. FLSS exploits the early training information of the global model to improve communication efficiency and promote the alignment of global and local models.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.30475"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.30475v1",
+    "PDF": "https://arxiv.org/pdf/2612.30475v1"
+   },
+   "added": "2026-12-21T15:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.30132",
+   "title": "FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation",
+   "authors": [
+    "Daniel Commey"
+   ],
+   "abstract": "Client-level differential privacy (DP) is hard to enforce in federated learning when clients run incompatible architectures on skewed data. Parameter averaging and prototype aggregation cannot combine mismatched backbones, while dense private voting over M unlabeled proxies incurs L2 sensitivity scaling as sqrt(M) and lets specialists cast noisy votes on unseen classes. We propose FedQuota, a single-round protocol for client-level (epsilon, delta)-DP federated distillation across arbitrary local architectures without labeled public data. Each client trains a local teacher, scores a fixed unlabeled proxy pool via feature proximity and augmentation stability, and casts at most s << M hard one-hot votes under a per-class cap enabling budgeted abstention. Fixed-length secure aggregation sums the masked M x C binary vote matrices with distributed Skellam noise, hiding chosen indices and bounding replace-one-client sensitivity at Delta_1 <= 2s and Delta_2 <= sqrt(2s). The server distills the noisy histogram into one student using bounded signal-to-noise weighting. Across CIFAR-10, CIFAR-100, EMNIST-Balanced, and Speech Commands v0.02 (1,000 speakers), one public rule is used with no private tuning (delta = 10^-6). On CIFAR-10 with four incompatible backbones and a Tiny-ImageNet proxy (N = 1,000, alpha = 0.1), FedQuota reaches 55.8% at epsilon = 1.0, beating a four-cohort DP prototype ensemble by 22.78 pp and capped confidence voting by 5.56 pp (10/10 partitions), uploading 21.9 KiB/client under SecAgg+. On Speech Commands with four self-supervised audio encoders and a disjoint-word proxy, FedQuota reaches 65.6% at epsilon = 4.0 (+40.95 pp over the prototype ensemble), while capped confidence voting leads by 2.01 pp. White-box transcript membership inference stays below the Kairouz-Oh-Viswanath bound, and student loss attacks remain near chance (0.517-0.565 AUC).",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.30132"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.30132v1",
+    "PDF": "https://arxiv.org/pdf/2612.30132v1"
+   },
+   "added": "2026-12-21T15:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": false
+  },
+  {
+   "id": "arxiv:2612.30119",
+   "title": "Personalized Federated Diffusion for Client-Specific Distribution Estimation",
+   "authors": [
+    "Shuyuan Wu",
+    "Jian Huang"
+   ],
+   "abstract": "Federated training allows clients to fit a shared diffusion model while keeping raw data local. However, such a model targets the pooled population distribution, which is inadequate for client-specific generation when client distributions differ. To address this, we study personalized federated diffusion, which formulates client-specific distribution estimation as a conditional diffusion problem using location identity as a pseudo label. A sample-weighted denoising criterion jointly trains a shared backbone and local embeddings. We establish a client-specific oracle inequality that separates target compatibility, pooled estimation, local adaptation and optimization errors, accounting for joint fitting on the same data. For a structured nonparametric model with an unknown shared density, we derive a score bound whose shared term uses the total sample size and whose private term uses the local sample size. Comparison with local-only fitting identifies conditions under which joint training attains a faster rate for each client's total error despite persistent client differences. Under reverse-process assumptions, score bounds yield total variation guarantees with separate initialization, early stopping and sampler errors. Unconditional simulations show lower average discrepancies than local-only diffusion in almost all comparisons. An electrocardiogram study shows lower maximum mean discrepancy and sliced Wasserstein distance in feature space at all five clients.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.30119"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.30119v1",
+    "PDF": "https://arxiv.org/pdf/2612.30119v1"
+   },
+   "added": "2026-12-21T15:34+00:00",
+   "fl": true,
+   "tab": "preprint",
    "graph": false
   },
   {
@@ -4282,7 +4509,7 @@
     "Juxin Lu",
     "Huaiwen Zhang"
    ],
-   "abstract": "",
+   "abstract": "Federated Sample Unlearning allows a client to remove the influence of specific data from a trained federated model, addressing privacy and regulatory requirements. However, most existing methods require collaboration from all remaining clients, which is often impractical when clients are unable or unwilling to contribute data or computation. To address this limitation, we propose an Independent Federated Sample Unlearning framework that performs unlearning solely on the requesting client. We introduce knowledge distillation using the current global model as a teacher to guide the local model on its retained data, mitigating excessive drift toward the target client\u2019s distribution under non-IID settings. Moreover, we achieve unlearning by assigning adaptive pseudo labels to the unlearning samples. We further reconcile conflicts between forgetting and retention objectives to balance forgetting effectiveness and model performance. Experimental results show that our method achieves competitive performance compared with state-of-the-art approaches that rely on multi-client collaboration.",
    "published": "2026-12-13",
    "date_q": 3,
    "venue": "ACM MM",
@@ -4307,7 +4534,7 @@
     "Tianfu Wang",
     "Guanghui Yue"
    ],
-   "abstract": "",
+   "abstract": "Federated learning provides a distributed collaborative learning framework for IQA, enabling multiple clients with diverse datasets to jointly optimize a model, but existing federated IQA methods still require uploading and aggregating a large number of model parameters. To address this issue, we propose FPKIQA, a parameter-efficient federated prompt learning framework for IQA. Specifically, we freeze the CLIP backbone and adapt it to IQA by learning a small number of prompt-related parameters. The learnable textual prompts are projected into the visual branch to obtain visual prompts, enabling efficient vision-language prompt adaptation. To preserve dataset-specific quality perception, text-related parameters and the quality regression head are kept locally as personalized components, while only the remaining shared parameters are uploaded for federated aggregation. Moreover, we introduce a KAN-based regression head to replace the conventional MLP head, providing a more flexible feature-to-score mapping through learnable spline functions. Experimental results on four IQA datasets show that FPKIQA achieves superior performance with only a small number of trainable and uploaded parameters.",
    "published": "2026-12-13",
    "date_q": 3,
    "venue": "ACM MM",
@@ -6936,6 +7163,29 @@
    "fl": true,
    "tab": "preprint",
    "graph": false
+  },
+  {
+   "id": "arxiv:2612.07061",
+   "title": "Cost-Gated Semantic Query Plan Arbitration and Data-Model-Invariant Five-Mode MCP Decision Dispatch Across Relational, Columnar, and Graph Databases",
+   "authors": [
+    "Madhulatha Mandarapu",
+    "Sandeep Kunkunuru"
+   ],
+   "abstract": "Database systems repeatedly evaluate decisions over dynamic candidate sets---arbitrating physical query plans under stale statistics, triaging subgraphs, or dispatching schema-compiled MCP tools. Fixed-head classifiers require retraining when options change, whereas naive language-model prompting suffers position bias, miscalibration, and high OLTP latency. Across pre-registered hypotheses (H1--H4) and controls (NC1--NC4), we falsify letter binding ([A]--[F]) in Shoonya-Decision ($312.1\\mathrm{M}$ and $1,065.1\\mathrm{M}$), stalling at $40.83\\%$ accuracy and $60.00\\%$ flip rate on Samyama-KG-Decision-Bench-120. Batched Choice-Verify Margin Scoring and AdvKD yield $0.00\\%$ flip rate, $67.50\\%$ LoRA accuracy ($3.33\\,\u03bc\\mathrm{s}$ switch), $66.67\\%$ standalone accuracy ($\\mathrm{ECE}=0.0823$, $100.0\\%$ [ABSTAIN] recall), and $+22.92$ points on unseen options. On Samyama-DBPlan-Bench-100, cost gating ($5.0\\,\\mathrm{ms}$) prevents $338\\times$ OLTP slowdowns (NC3), delivering $87.0\\%$--$89.0\\%$ accuracy, $0$ leaks (NC4), and $9.65\\times$ online ($97.18\\times$ pinned) speedups. Across five MCP modes and $2,311$ live queries on SQLite (Spider), DuckDB (TPC-H), and samyama-graph, Virtual Semantic Graph lifting plus dynamic cross-encoders (MiniLM-L6) reach $82.55\\%$ on Spider's $70.54\\%$ affirmative fragment in $5.55\\,\\mathrm{ms}$ ($577\\times$ faster than DAIL-SQL GPT-4), retain $80.00\\%$--$91.00\\%$ under federation (vs. $0.00\\%$--$3.33\\%$ for fixed heads), and power cascades ($76.98\\%$ Spider, $84.18\\%$ DuckDB) over specialized engines ($55.50\\times$ DuckDB; $1.50\\times$--$62.59\\times$ samyama-graph speedups).",
+   "published": "2026-12-04",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.07061"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.07061v2",
+    "PDF": "https://arxiv.org/pdf/2612.07061v2"
+   },
+   "added": "2026-12-21T15:34+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": true
   },
   {
    "id": "arxiv:2612.05426",
@@ -34144,215 +34394,6 @@
    "date_q": 2
   },
   {
-   "id": "10.48550/arxiv.2609.24102",
-   "title": "Explanation-Guided Federated Deep Reinforcement Learning for Joint Resource Allocation and Scheduling in 6G in-X Subnetworks",
-   "authors": [
-    "Ramoni Adeogun"
-   ],
-   "abstract": "Sixth-generation (6G) wireless systems are envisioned as networks of networks, integrating diverse in-X subnetworks that provide localized, high-performance connectivity. Ensuring reliable communication in dense deployments, such as industrial robots and vehicles, is challenging due to dynamic interference and strict performance requirements. Traditional radio resource management (RRM) methods have limitations, prompting the need for AI-based solutions. In this paper, we address the challenges of dynamic resource allocation and scheduling in 6G in-X subnetworks supporting applications with heterogeneous characteristics by proposing a novel framework that combines Multi-Agent Reinforcement Learning (MARL), Federated Learning (FL), and Explainable AI (XAI). Our solution is designed to improve the reliability, robustness, and transparency of resource management and intra-subnetwork scheduling while ensuring data privacy and fairness across multiple co-existing subnetworks. Unlike existing works, our approach considers a realistic scenario with multiple devices per subnetwork, thereby offering a more comprehensive and scalable solution. The proposed explainable RL framework enables agents to collaboratively optimize channel allocation and scheduling without the need to share raw data, preserving the privacy of each participating subnetwork. Extensive simulations based on 3GPP scenarios demonstrate the effectiveness of our approach, showing significant improvements in performance, and transparency over existing solutions.",
-   "published": "2026-09-21",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.24102"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.24102",
-    "PDF": "https://arxiv.org/pdf/2609.24102"
-   },
-   "added": "2026-09-21",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.24718",
-   "title": "A Federated Artificial Intelligence Framework for Optimizing Pancreatic Cancer Treatment - Strategy Update",
-   "authors": [
-    "Anne-Christin Hauschild",
-    "Amirreza Aleyasin",
-    "Nils Beyer",
-    "Lisa Fricke",
-    "Jonas H\u00fcgel",
-    "Maryam Moradpour",
-    "Anh-Tien Nguyen",
-    "Youngjun Park",
-    "Sophia Rheinl\u00e4nder",
-    "Tim Bei\u00dfbarth",
-    "Elisabeth He\u00dfmann",
-    "Martin Middeke",
-    "Matthias Lauth",
-    "Maximilian Reichert",
-    "Ulrich Sax"
-   ],
-   "abstract": "While a centralized approach involving patient consent to collect and analyze data centrally would theoretically offer the best data quality and predictive performance, it is not always feasible in practice. Federated Learning (FL) architectures have shown to be a very promising approach to use and access distributed disease related resources within the GDPR boundaries. In a previous case report, we described the preconditions at the participating sites and necessary administrative and process related steps to prepare data, people and infrastructure for improving subtype identification and assessing treatment options in pancreatic cancer. We update this report sharing our experience in tackling the challenges and show preliminary results of the actual federated learning AI pipelines. At the participating sites, we have to identify and annotate the data being accessible after extraction and transformation in a local FL hub - in our case a centrally developed and distributively deployed Docker container. This container comprises the FL scripts generating local models. We apply a newly developed FL algorithm considering all local features, including partial overlapping features specific to the local sites. Theoretically, an annotation in a cancer setting should succeed using the German oncology core data set (oBDS), which is already utilized for mandatory reporting to cancer registries, and can be sustained in the FL setting. The FL algorithms deal robustly with partially overlapping features as we showed with public data sets. Major roadblocks including straightening operational concepts for the infrastructures, ethics approval for such novel architectures and support for every site have been addressed. However, scaling up this approach in the future faces hurdles; while including broader multi-modal data sets should be feasible, large-scale deployment to more sites remains challenging.",
-   "published": "2026-09-21",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.24718"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.24718",
-    "PDF": "https://arxiv.org/pdf/2609.24718"
-   },
-   "added": "2026-09-21",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.24627",
-   "title": "FedMust: Semi-supervised Multi-task Student-Teacher Federated Learning for Multi-organ CT Segmentation",
-   "authors": [
-    "Ashkan Moradi",
-    "Bendik Skarre Abrahamsen",
-    "Mattijs Elschot"
-   ],
-   "abstract": "Multi-organ segmentation using deep learning requires large amounts of annotated patient data; however, institutions often lack sufficiently large and diverse annotated datasets. Privacy constraints further prevent institutions from sharing patient data to overcome this limitation. Moreover, due to the labor-intensive nature of annotation and the scarcity of diverse expertise, institutions typically have labels for only a small portion of their local data, leaving the larger unlabeled portion unused. In this work, we propose a flexible semi-supervised federated multi-task student-teacher framework that leverages federated learning (FL) to improve multi-organ segmentation using both labeled and unlabeled data across participating sites. At each communication round, the proposed framework initiates local training, where clients with labels for the same task form a federation to produce an aggregated teacher model. The resulting teachers generate task-specific features for all data at each client. Subsequently, all clients form a second federation to train a multi-task student model with a shared encoder and task-specific decoders that replicate the teacher-generated features across all segmentation tasks. The aggregated student model is then used to update the local teachers and initiate the next training round. Extensive experiments demonstrated the effectiveness of the proposed method compared with local and federated single-organ models, yielding an average performance gain of 13 percent across clients. The experiments also demonstrated the impact of multi-task learning and unlabeled data and the applicability of the framework in relaxing labeled-data requirements for client participation. The code is available at https://github.com/AshknMrd/FedMust.",
-   "published": "2026-09-21",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.24627"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.24627",
-    "PDF": "https://arxiv.org/pdf/2609.24627"
-   },
-   "added": "2026-09-21",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.25471",
-   "title": "A Practical Recipe for Semi-Supervised Federated ASR: Online Pseudo-Labels with Server Update Stabilization",
-   "authors": [
-    "Wonho Bae",
-    "Zakaria Aldeneh",
-    "Martin Pelik\u00e1n",
-    "Jan Silovsk\u00fd",
-    "Tatiana Likhomanenko",
-    "Sheikh Shams Azam"
-   ],
-   "abstract": "Semi-supervised federated learning (SSFL) trains models on clients' unlabeled data using a teacher to generate pseudo-labels, with a small labeled seed dataset on the server. Automatic Speech Recognition (ASR) is particularly fragile here: pseudo-label errors compound across the output sequence and across training rounds into divergence, leaving a large gap to fully-supervised FL. We show that closing this gap turns on two coupled design axes -- the teacher (which model generates the pseudo-labels) and the anchor (the server-side updates on labeled data that stabilize training). On the teacher axis, a per-client online teacher (each client's own evolving model) diverges on its own, but once stabilized it matches or beats the broadcast global teacher (one server model, fixed within a round) -- decisively in-domain and competitively under domain shift. As the seed grows stronger and the online teacher's advantage narrows, a transitioning teacher (global $\\rightarrow$ online at round $r$) matches or beats both. On the anchor axis, the server must keep training on labeled data between rounds -- otherwise the online teacher drifts -- and this interleaving, more than the seed model, governs convergence. The two axes are inseparable: aggressive teacher choices pay off only once the anchor stabilizes training, which is highly sensitive to data augmentation and batch size -- the settings that govern how much input and gradient noise the server injects. How much stabilization is needed is domain-dependent, governed by the dispersion of the seed data and its overlap with client data. These findings yield guidelines for SSFL in ASR training, improving over the strongest prior method on 9 of 11 pairs, by $20.8\\%$ on average in-domain and $10.0\\%$ cross-domain, narrowing the gap to fully-supervised FL.",
-   "published": "2026-09-21",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.25471"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.25471",
-    "PDF": "https://arxiv.org/pdf/2609.25471"
-   },
-   "added": "2026-09-21",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77607-9",
-   "title": "Generating protein hydrogels with customizable stress relaxation behavior via deep learning-driven entanglement design",
-   "authors": [
-    "Puqing Deng",
-    "Yutong Wu",
-    "Hong Kiu Francis Fok",
-    "Linyan Li",
-    "Wenbin Zhang",
-    "Fei Sun",
-    "Hanyu Gao"
-   ],
-   "abstract": "Protein hydrogels are promising artificial extracellular matrices (ECMs) for 3D stem cell and organoid culture due to their favorable stress relaxation behavior (a decrease in stress in response to strain). Inter-chain entangled motifs, in which different protein chains are interlaced, represent a powerful strategy to synthesize such hydrogels. However, designing these motifs with tailored properties such as binding energy remains a major challenge due to the difficulty of simultaneously controlling these properties while ensuring entanglement. Here, we introduce TangleDiff, a deep learning framework for the de novo design of homodimeric entangled proteins with programmable features. TangleDiff generates diverse foldable entangled sequences with an in-silico success rate exceeding 70%, markedly outperforming current models (~1%). By conditioning TangleDiff on inter-chain binding energy, we generate novel protein dimers whose binding energies closely match the specified ranges, with approximately 70% of successful designs conforming to expected values. We experimentally validate TangleDiff by designing nine homodimers targeting various binding energies; seven successfully form hydrogels, with stress relaxation dynamics correlated with specified binding energies. This work establishes a general strategy for entangled protein design, opening avenues for entanglement-based biomaterial innovation.",
-   "published": "2026-09-21",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77607-9"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77607-9",
-    "PDF": "https://www.nature.com/articles/s41467-026-77607-9_reference.pdf"
-   },
-   "added": "2026-09-21",
-   "score": 6,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-78006-w",
-   "title": "A foldable small-scale soft electromagnetic robot for multimodal navigation in confined and unstructured environments",
-   "authors": [
-    "Zhihao Lv",
-    "Xiaoyong Zhang",
-    "Xingyue Liu",
-    "Mengfan Zhang",
-    "Xiaoyu Song",
-    "Yide Liu",
-    "Shaoxing Qu",
-    "Guoyong Mao"
-   ],
-   "abstract": "Multimodal locomotion is crucial for an animal's adaptability in unstructured wild environments. Analogously, in the human gastrointestinal tract, characterized by viscoelastic mucus, complex rugae, and narrow openings like the cardia, multimodal locomotion is also essential for a small-scale soft robot to conduct tasks. Here, we introduce a small-scale, compact, foldable, and robust soft electromagnetic robot with more than nine locomotion modes designed for such a scenario. Featuring a six-spoke elastomer body embedded with liquid metal channels and driven by Laplace forces under a static magnetic field, the robot is capable of rapid transitions ( < 0.35 s) among different locomotion modes. It achieves exceptional agility, including high-speed rolling (818 mm/s, 26 body lengths per second), omnidirectional crawling, jumping, and swimming. Notably, the robot can fold to reduce its occupied volume by 79%, enabling it to traverse confined spaces. We further validate its navigation capabilities in unstructured environments, including discrete obstacles, viscoelastic gelatin surfaces, viscous fluids, 3D-printed gastric surfaces, and a porcine gastric environment. This system offers a versatile strategy for developing high-mobility soft robots for future biomedical applications.",
-   "published": "2026-09-21",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-78006-w"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-78006-w",
-    "PDF": "https://www.nature.com/articles/s41467-026-78006-w_reference.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41586-026-11160-9",
-   "title": "Chemist-aligned retrosynthesis by ensembling diverse inductive bias models",
-   "authors": [
-    "Krzysztof Maziarz",
-    "Guoqing Liu",
-    "Felix Pultar",
-    "John Gardner",
-    "Tobias Gensch",
-    "Jean Helie",
-    "Hubert Misztela",
-    "Austin Tripp",
-    "Junren Li",
-    "Aleksei Kornev",
-    "Piotr Gai\u0144ski",
-    "H\u00f6lger Hoefling",
-    "Michael Fortunato",
-    "Rishi Raj Gupta",
-    "Andrew Baxter",
-    "Darren L. Poole",
-    "Jennifer M. Elward",
-    "Adrian Krzyzanowski",
-    "P\u00e9ter Pog\u00e1ny",
-    "Stephen D. Pickett",
-    "Ian D. Wall",
-    "Chris Bishop",
-    "P. G. Humphreys",
-    "James A. Lumley",
-    "Mario P. Wiesenfeldt",
-    "Marwin Segler"
-   ],
-   "abstract": "Chemical synthesis remains a bottleneck in the discovery and manufacture of functional small molecules 1\u20133 . Although artificial intelligence (AI)-assisted synthesis planning has proliferated in recent years, a detailed understanding of its failure modes has not been achieved, and models still struggle with predicting less frequent, yet strategically important reactions, as well as hallucinated, incorrect predictions misaligned with chemists\u2019 expectations 4\u201312 . Here, we analyse the failure modes of the present-day AI models and propose RetroChimera: a frontier retrosynthesis model, built on two newly developed components with complementary inductive biases, integrated through a new, learning-based ensembling strategy. Through experiments across several orders of magnitude in data scale, we show RetroChimera outperforms leading baselines, demonstrating robustness outside the training data, as well as the ability to learn from very small numbers of examples per reaction class. Using both pairwise and pointwise setups, we find that organic chemists prefer predictions from RetroChimera over published reference reactions and over other AI models. Finally, we demonstrate zero-shot transfer and fine-tuning on internal datasets from two pharmaceutical companies, showing robust generalization under distribution shift. Our work demonstrates the viability of deep learning for accurate synthesis prediction in increasingly challenging regimes.",
-   "published": "2026-09-21",
-   "venue": "Nature",
-   "dois": [
-    "10.1038/s41586-026-11160-9"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41586-026-11160-9",
-    "PDF": "https://doi.org/10.1038/s41586-026-11160-9"
-   },
-   "score": 8,
-   "added": "2026-11-22T14:40+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
    "id": "10.1109/icmlt69916.2026.11689115",
    "title": "Graph-in-Motion: A Hierarchical Framework for Dynamic and Lean Federated Learning",
    "authors": [
@@ -42902,32 +42943,6 @@
    "date_q": 2
   },
   {
-   "id": "arxiv:2606.24237",
-   "title": "Towards Federated Long-Tailed Graph Learning: An Energy-Guided Dual Decoupling Approach",
-   "authors": [
-    "Lianshuai Guo",
-    "Zhongzheng Yuan",
-    "Xunkai Li",
-    "Meixia Qu",
-    "Wenyu Wang"
-   ],
-   "abstract": "Federated Graph Learning facilitates collaborative graph modeling across distributed clients while preserving data privacy. However, real-world data categories frequently exhibit long-tailed distributions. Such statistical scarcity severely degrades performance in two ways: it biases the global model toward majority classes, and it structurally isolates minority nodes by submerging them in heterophilic, head-dominated neighborhoods. While existing methods attempt topology-agnostic statistical compensations, they often fail under data scarcity. Instead of recovering tail nodes, they overfit the structural noise from adjacent dominant classes, leading to representation degradation. To address these limitations, we propose FedEPD, a framework built on a dual decoupling paradigm that separates topological purification from semantic recalibration. Specifically, FedEPD utilizes distribution-aware Dirichlet energy pruning to filter spatial heterophilic edges. It then overcomes Non-IID distribution shifts by extracting robust global prototypes from topologically central nodes, which are incorporated into local representations via a spatial low-pass prototype injection. Furthermore, a two stage alternating optimization strategy strictly protects majority decision boundaries while improving minority accuracy. Extensive experiments demonstrate that FedEPD achieves state-of-the-art performance across diverse long-tailed benchmarks, yielding absolute improvements of up to 4.97% in Accuracy and 5.48% in Macro-F1.",
-   "published": "2026-06-23",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2606.24237"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2606.24237v1",
-    "PDF": "https://arxiv.org/pdf/2606.24237v1"
-   },
-   "added": "2026-06-23",
-   "fl": true,
-   "tab": "preprint",
-   "graph": true,
-   "date_q": 3
-  },
-  {
    "id": "10.1109/tii.2026.3701275",
    "title": "BFL-DIAS: A Blockchain and Federated Learning-Based Dynamic Identity Authentication Scheme for Industrial Internet of Things",
    "authors": [
@@ -46500,17 +46515,21 @@
    "venue": "INFOCOM",
    "conf": "INFOCOM 2026",
    "dois": [
-    "10.1109/infocom59046.2026.11571338"
+    "10.1109/infocom59046.2026.11571338",
+    "10.48550/arxiv.2612.30664"
    ],
    "links": {
-    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571338"
+    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571338",
+    "arXiv": "http://arxiv.org/abs/2612.30664v1",
+    "PDF": "https://arxiv.org/pdf/2612.30664v1"
    },
    "added": "2026-12-17T00:09+00:00",
    "date_checked": true,
    "date_q": 3,
    "fl": true,
    "tab": "conf",
-   "graph": false
+   "graph": false,
+   "note": "Published in IEEE INFOCOM 2026"
   },
   {
    "id": "10.1109/infocom59046.2026.11571340",
