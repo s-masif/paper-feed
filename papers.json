@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:34+00:00",
+ "updated": "2026-12-22T00:40+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -1155,7 +1155,20 @@
   "10.1109/cvpr54509.2026.00967": "2026-12-19",
   "10.1109/cvpr54509.2026.03679": "2026-12-19",
   "10.1109/cvpr54509.2026.02289": "2026-12-19",
-  "10.1109/tmc.2026.3765040": "2026-12-19"
+  "10.1109/tmc.2026.3765040": "2026-12-19",
+  "10.1109/tnse.2026.3765533": "2026-12-22",
+  "10.1109/tmc.2026.3766345": "2026-12-22",
+  "10.1109/tccn.2026.3766032": "2026-12-22",
+  "10.1109/tmc.2026.3766224": "2026-12-22",
+  "10.1109/tnsm.2026.3765763": "2026-12-22",
+  "10.1109/tcss.2026.3758441": "2026-12-22",
+  "10.1109/tcomm.2026.3766076": "2026-12-22",
+  "10.1109/tmc.2026.3765758": "2026-12-22",
+  "10.1109/tmc.2026.3766254": "2026-12-22",
+  "10.1109/tccn.2026.3766151": "2026-12-22",
+  "10.1109/tii.2026.3754191": "2026-12-22",
+  "10.1109/tifs.2026.3765836": "2026-12-22",
+  "10.1109/tifs.2026.3765841": "2026-12-22"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -1274,9 +1287,336 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-21",
+ "crossref_created": "2026-12-22",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1109/tnse.2026.3765533",
+   "title": "Energy-Aware Federated Coordinated Pruning for Green Edge Communications with Large Vision and Language Models",
+   "authors": [
+    "Jiaming Pei",
+    "Norah Saleh Alghamdi",
+    "Theyazn H.H Aldhyani",
+    "Minxi Feng"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Network Science and Engineering",
+   "dois": [
+    "10.1109/tnse.2026.3765533"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tnse.2026.3765533"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3766345",
+   "title": "Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems",
+   "authors": [
+    "Beining Wu",
+    "Jun Huang"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3766345"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3766345"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tccn.2026.3766032",
+   "title": "Constraint-Aware Federated Embodied Intelligent Wireless Network",
+   "authors": [
+    "Chenhao Ye",
+    "Jie Zheng",
+    "Biqing Cui",
+    "Tianmeng Feng",
+    "Jie Ren"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Cognitive Communications and Networking",
+   "dois": [
+    "10.1109/tccn.2026.3766032"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tccn.2026.3766032"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3766224",
+   "title": "Heterogeneous Federated Learning via Prototype and Personalized Distillation",
+   "authors": [
+    "Yue Wang",
+    "Wenli Du",
+    "Yaochu Jin",
+    "Han Hu",
+    "Yuqiang Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3766224"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3766224"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tnsm.2026.3765763",
+   "title": "FLAIR: A Trust-Driven Federated Network Management Framework for Resilient UAV Swarms Toward 6G",
+   "authors": [
+    "Mohamed Mazouzi",
+    "Khaleel Mershad",
+    "Salem Hasnaoui"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Network and Service Management",
+   "dois": [
+    "10.1109/tnsm.2026.3765763"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tnsm.2026.3765763"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tcss.2026.3758441",
+   "title": "A Global Group Fairness Framework for Federated Learning Under Heterogeneous Data Distributions",
+   "authors": [
+    "Wenqiong Zhang",
+    "Wei Hou",
+    "Yikai Wang",
+    "Ziye Zhu",
+    "Yu Wang",
+    "Yun Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Computational Social Systems",
+   "dois": [
+    "10.1109/tcss.2026.3758441"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tcss.2026.3758441"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tcomm.2026.3766076",
+   "title": "Importance-Aware Resource Allocation for ISCC-Enabled Vertical Federated Edge Learning",
+   "authors": [
+    "Xiaowen Cao",
+    "Shicheng Chu",
+    "Ganggang Ma",
+    "Yuan Ma",
+    "Yejun He"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Communications",
+   "dois": [
+    "10.1109/tcomm.2026.3766076"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tcomm.2026.3766076"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3765758",
+   "title": "Customizing Client-Specific Neural Architectures in Personalized Federated Learning",
+   "authors": [
+    "Yunyun Cai",
+    "Wei Xi",
+    "Yuhao Shen",
+    "Chenyang Wang",
+    "Shuai Wang",
+    "Wei Gong",
+    "Xianjun Deng",
+    "Jizhong Zhao"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3765758"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3765758"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3766254",
+   "title": "Cooperate to Compete: Strategic Data Generation and Incentivization Framework for Coopetitive Cross-Silo Federated Learning",
+   "authors": [
+    "Thanh Linh Nguyen",
+    "Nguyen Van Huynh",
+    "Quoc-Viet Pham"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3766254"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3766254"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tccn.2026.3766151",
+   "title": "Curvature-Aware Anisotropic Noise for User-level Local Differential Privacy in Federated Learning",
+   "authors": [
+    "Jinyang Zhang",
+    "Sheng Pan",
+    "Xiaokai Liao",
+    "Yujie Gu",
+    "Peng Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Cognitive Communications and Networking",
+   "dois": [
+    "10.1109/tccn.2026.3766151"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tccn.2026.3766151"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tii.2026.3754191",
+   "title": "Communication-Balanced Online Federated Learning Framework for Power Load Forecasting",
+   "authors": [
+    "Teng Yu",
+    "Fengji Luo",
+    "Yu He",
+    "Xiangyu Li",
+    "Zhichen Ye"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "dois": [
+    "10.1109/tii.2026.3754191"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tii.2026.3754191"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tifs.2026.3765836",
+   "title": "DeTrigger: A Gradient-Centric Approach to Backdoor Attack Mitigation in Federated Learning",
+   "authors": [
+    "Kichang Lee",
+    "Yujin Shin",
+    "Jonghyuk Yun",
+    "Jun Han",
+    "Songkuk Kim",
+    "JeongGil Ko"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Information Forensics and Security",
+   "dois": [
+    "10.1109/tifs.2026.3765836"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tifs.2026.3765836"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tifs.2026.3765841",
+   "title": "FedPOC: Robust Feedback-Driven Optimization Control for Communication-Efficient Differentially Private Federated Learning",
+   "authors": [
+    "Chen Li",
+    "Xuelei Qi",
+    "Xin Yuan",
+    "Kai Wu",
+    "Yang Zhang",
+    "Ren Ping Liu",
+    "Hongjun Ma",
+    "Quan Z. Sheng",
+    "Andrey V. Savkin",
+    "Wei Ni"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Information Forensics and Security",
+   "dois": [
+    "10.1109/tifs.2026.3765841"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tifs.2026.3765841"
+   },
+   "added": "2026-12-22T00:40+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
   {
    "id": "10.1038/s41467-026-80959-x",
    "title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",
@@ -34183,138 +34523,6 @@
    "date_q": 2
   },
   {
-   "id": "10.48550/arxiv.2609.26377",
-   "title": "FairMean: Promoting Fairness in Distributed Learning under Label Poisoning Attacks",
-   "authors": [
-    "Huigan Zheng",
-    "Jiaojiao Zhang",
-    "Yongxiang Liu"
-   ],
-   "abstract": "Fairness-aware distributed learning prioritizes clients with large losses to reduce performance disparities, but label poisoning can create large losses, thereby inducing a fairness--robustness conflict. We propose FairMean to manage this conflict. FairMean weights client gradients using a bounded, nondecreasing function of local loss. The increasing weights prioritize high-loss clients to promote fairness, while the upper bound prevents excessive loss-induced amplification of poisoned-client gradients. In the absence of label poisoning, we show that minimizing the FairMean objective is more conducive to solution fairness than minimizing the standard average-loss objective. Under label poisoning, we establish an average-stationarity bound whose attack-dependent term is proportional to the square of the poisoned-client fraction. Experiments show that FairMean promotes fairness by reducing accuracy variance while improving worst-client accuracy.",
-   "published": "2026-09-22",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.26377"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.26377",
-    "PDF": "https://arxiv.org/pdf/2609.26377"
-   },
-   "added": "2026-09-22",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.25705",
-   "title": "On the Gradient Heterogeneity Dynamics of Adversarially Robust Federated Regression",
-   "authors": [
-    "Leonardo F. Toso",
-    "James Anderson",
-    "Nirupam Gupta",
-    "Rafa\u00ebl Pinot"
-   ],
-   "abstract": "Federated learning (FL) is intrinsically heterogeneous: honest clients may have different data-generating models. On top of that, adversarial clients can make heterogeneity even more pronounced by sharing arbitrary updates. Existing analyses typically control the interaction between statistical heterogeneity and adversarial behavior through gradient-dissimilarity conditions. However, the underlying bound is imposed a priori and may yield conservative guarantees even for least-squares regression. We instead derive the gradient heterogeneity from the statistical model of linear and nonlinear regression with fresh data samples at every round. Our bounds separate heterogeneity among the honest clients' ground-truth model parameters, finite-sample label noise, and initialization. We then demonstrate that, for any $(f,\u03ba)$-robust aggregator with coefficient $\u03ba= O(f/n)$, where $f$ is the number of adversarial clients and $n$ the total number of clients (with $f/n < 1/2$), convergence holds after an explicit sample burn-in.",
-   "published": "2026-09-22",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.25705"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.25705",
-    "PDF": "https://arxiv.org/pdf/2609.25705"
-   },
-   "added": "2026-09-22",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.27124",
-   "title": "When Clients Are Orchestrated: Strategic Gradient Manipulation to Defeat Federated Learning Servers with Efficient Defense",
-   "authors": [
-    "Mohamed Shaaban",
-    "Ahmed Abdelnaby",
-    "Mohamed Elmahallawy"
-   ],
-   "abstract": "Federated Learning enables decentralized model training by exchanging model updates--rather than raw data--with a central parameter server (PS). While most of the existing defenses primarily assume static or independently acting adversaries, we reveal a new class of dynamically adaptive attacks that systematically bypass such protections. We propose Fed-ADR, a holistic attack framework in which a malicious orchestrator server (OS) dynamically coordinates a heterogeneous set of adversarial clients, including both targeted and untargeted attackers. Through real-time coordination by the OS, malicious clients strategically adapt their gradient updates to evade defenses deployed by the PS, while either severely degrading global model performance or steering training toward adversarial objectives.To mitigate this threat, we offer a detection mechanism that estimates each client's true gradient from historical updates, enabling real-time detection of coordinated malicious behavior without additional overhead. We further introduce an in-situ recovery mechanism that restores global model performance without restarting training, preserving convergence and minimizing recovery time. Comprehensive experiments on MNIST, Fashion-MNIST, and CIFAR-10 benchmark datasets demonstrate that Fed-ADR's attack scheme can reduce global accuracy from over 90% to below 10%, bypassing several state-of-the-art defenses. When our detection and recovery modules are employed, they identify malicious clients and restore accuracy to over 90% within a few rounds, at a substantially lower cost than retraining from scratch--achieving a reduction of at least 20x in computational overhead.",
-   "published": "2026-09-22",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.27124"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.27124",
-    "PDF": "https://arxiv.org/pdf/2609.27124"
-   },
-   "added": "2026-09-22",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77340-3",
-   "title": "Disentangling interaction and bias effects in opinion dynamics of large language models",
-   "authors": [
-    "Vincent C. Brockers",
-    "David A. Ehrlich",
-    "Viola Priesemann"
-   ],
-   "abstract": "Large Language Models are increasingly used to simulate human opinion dynamics, yet the effect of genuine interaction is often obscured by systematic biases. We develop a Bayesian framework to disentangle and quantify three such biases: (i) A topic bias toward the LLM's default stance; (ii) an agreement bias favoring agreement to the prompted statement irrespective of the question; and (iii) an anchoring bias toward the initiating agent's stance. We apply this framework to various LLMs that performed multi-step dialogs on 12 different questions from climate change and societal justice to music preferences. We find that opinion trajectories tend to quickly converge to a shared attractor, with the influence of both interaction and biases decaying over time, and with the impact of biases differing between LLMs. In addition, we show that fine-tuning an LLM on different sets of strongly opinionated statements (including misinformation) shifts the opinion attractor correspondingly. By exposing stark differences between LLMs and providing quantitative tools for comparing interaction and bias contributions to opinion shifts in LLM agent discussions, our approach highlights both promises and pitfalls of using LLMs as proxies for human behavior.",
-   "published": "2026-09-22",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77340-3"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77340-3",
-    "PDF": "https://www.nature.com/articles/s41467-026-77340-3.pdf"
-   },
-   "added": "2026-09-22",
-   "score": 10,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77963-6",
-   "title": "Generative AI designs functional thiolation domains for reprogramming non-ribosomal peptide synthetases",
-   "authors": [
-    "Emre Fatih B\u00fclb\u00fcl",
-    "Seounggun Bang",
-    "Kevin George",
-    "Gabriele Bianchi",
-    "Prateek Raj",
-    "Seonyong Chung",
-    "Vincent Pauline",
-    "Ramon Hochstrasser",
-    "Hannah A. Minas",
-    "Walid A. M. Elgaher",
-    "Andreas M. Kany",
-    "Anna K. H. Hirsch",
-    "Steven Schmitt",
-    "Dirk W. Heinz",
-    "Olga V. Kalinina",
-    "Dietrich Klakow",
-    "Kenan A. J. Bozh\u00fcy\u00fck"
-   ],
-   "abstract": "Large language models and generative protein design promise to accelerate biotechnology, but it remains unclear whether they can engineer dynamic megasynth(et)ases whose activity depends on transient, context-specific domain interfaces. Non-ribosomal peptide synthetases (NRPSs) exemplify this challenge and produce many clinically used therapeutics. Here we integrate pretrained generative models (ESM3, ProteinMPNN and EvoDiff) with design-build-test-learn cycles and data-guided prioritization to generate 76 de novo thiolation (T) domains. We build and test 578 recombinant NRPS variants in vivo spanning minimal, full-length, and hybrid assembly lines. AI-designed T-domains support product formation across architectures, enable catalytically active hybrids at recombined junctions, and increase yields by up to ~3-fold relative to NRPSs carrying the native T-domain. A representative design shows improved soluble expression, refolding, and a 12 \u00b0C higher melting temperature, while molecular dynamics simulations indicate preserved global stability but reshaped, state-dependent interdomain contact networks. Together, these results establish generative design as an effective route to context-conditioned engineering and reprogramming of biosynthetic assembly lines.",
-   "published": "2026-09-22",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77963-6"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77963-6",
-    "PDF": "https://www.nature.com/articles/s41467-026-77963-6.pdf"
-   },
-   "added": "2026-09-22",
-   "score": 8,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
    "id": "10.1109/tpami.2026.3736862",
    "title": "Robust Bidding Strategies under Censored Feedback for Auction-Based Federated Learning",
    "authors": [
@@ -42727,30 +42935,6 @@
    "graph": false,
    "date_checked": true,
    "date_q": 2
-  },
-  {
-   "id": "arxiv:2606.25622",
-   "title": "Probabilistic Agents in Deterministic Audits: Evaluating Multi-Agent Systems for Automated Audits Based on the German IT-Grundschutz",
-   "authors": [
-    "Lea Roxanne Muth",
-    "Marian Margraf"
-   ],
-   "abstract": "The NIS-2 Directive mandates robust Risk Management from thousands of small and medium enterprises. To ensure compliance, companies rely on established standards such as the German IT-Grundschutz (IT-GS) of the Federal Office for Information Security. However, IT-GS certification is resource-intensive and requires a high level of manual effort for documentation, validation, and revision, making scalable implementation difficult and expensive. Building upon our previous conceptual framework, this paper presents the technical implementation and empirical evaluation of a Multi-Agent System (MAS) architecture combined with Hybrid Retrieval Augmented Generation (HybridRAG) for the partial automation of IT-GS certification. We introduce two novel technical contributions to the MAS architecture to enforce the compliance rigor. The Hypothesis-Verification Loop in the Structural Analysis (SA) phase that cross-references agent-inferred dependencies against the Knowledge Graph to reduce hallucinations, and a Decoupled Reasoning Pipeline that separates agent-driven semantic extraction from the deterministic protection need inheritance. We utilize the BSI's \"RecPlast GmbH\" case study as a human expert-generated reference data set for end-to-end evaluation of the architecture and to quantify Precision, Recall, and F1-scores. The performance of the system is investigated across the phases of SA, Protection Needs Assessment (PNA), Modeling, and IT-GS Check. The empirical results reveal noticeable differences throughout the different steps of IT-GS. While the MAS demonstrates high efficacy in semantic tasks (SA and Modeling), significantly reducing manual effort through automated information extraction, quantitative results reveal limitations in logical reasoning phases (PNA and IT-GS Check) as the probabilistic nature of current LLMs struggles to meet the deterministic rigor required by IT-GS.",
-   "published": "2026-06-24",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2606.25622"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2606.25622v1",
-    "PDF": "https://arxiv.org/pdf/2606.25622v1"
-   },
-   "added": "2026-06-24",
-   "note": "Accepted for publication at the 2026 IEEE International Systems Conference (SysCon), Halifax, NS, Canada, April 6-9, 202",
-   "fl": true,
-   "tab": "preprint",
-   "graph": true,
-   "date_q": 3
   },
   {
    "id": "10.1109/tdsc.2026.3707153",
