@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:58+00:00",
+ "updated": "2026-12-25T13:56+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -400,45 +400,45 @@
   "10.1109/tifs.2026.3763661": "2026-12-16",
   "10.1109/tmc.2026.3764284": "2026-12-16",
   "10.1109/tnse.2026.3763675": "2026-12-16",
-  "10.1007/978-3-031-72633-0_13": "2026-12-17",
-  "10.1007/978-3-031-72633-0_14": "2026-12-17",
-  "10.1007/978-3-031-72655-2_17": "2026-12-17",
-  "10.1007/978-3-031-72754-2_3": "2026-12-17",
-  "10.1007/978-3-031-72897-6_23": "2026-12-17",
-  "10.1007/978-3-031-72952-2_8": "2026-12-17",
-  "10.1007/978-3-031-72986-7_10": "2026-12-17",
-  "10.1007/978-3-031-72986-7_6": "2026-12-17",
-  "10.1007/978-3-031-73004-7_11": "2026-12-17",
-  "10.1007/978-3-031-73010-8_22": "2026-12-17",
-  "10.1007/978-3-031-73010-8_5": "2026-12-17",
-  "10.1007/978-3-031-73030-6_10": "2026-12-17",
-  "10.1007/978-3-031-73036-8_3": "2026-12-17",
-  "10.1007/978-3-031-73195-2_20": "2026-12-17",
-  "10.1007/978-3-031-73220-1_4": "2026-12-17",
-  "10.1007/978-3-031-73226-3_6": "2026-12-17",
-  "10.1007/978-3-031-73229-4_2": "2026-12-17",
-  "10.1007/978-3-031-73404-5_18": "2026-12-17",
-  "10.1007/978-3-031-73650-6_9": "2026-12-17",
-  "10.1007/978-3-031-73668-1_14": "2026-12-17",
-  "10.1007/978-3-032-36987-1_34": "2026-12-17",
-  "10.1007/978-3-032-37035-8_18": "2026-12-17",
-  "10.1007/978-3-032-37098-3_15": "2026-12-17",
-  "10.1007/978-3-032-37189-8_18": "2026-12-17",
-  "10.1007/978-3-032-37196-6_17": "2026-12-17",
-  "10.1007/978-3-032-37196-6_8": "2026-12-17",
-  "10.1007/978-3-032-37225-3_33": "2026-12-17",
-  "10.1007/978-3-032-37235-2_27": "2026-12-17",
-  "10.1007/978-3-032-37258-1_12": "2026-12-17",
-  "10.1007/978-3-032-37356-4_13": "2026-12-17",
-  "10.1007/978-3-032-37369-4_10": "2026-12-17",
-  "10.1007/978-3-032-37393-9_9": "2026-12-17",
-  "10.1007/978-3-032-37432-5_26": "2026-12-17",
-  "10.1007/978-3-032-37461-5_18": "2026-12-17",
-  "10.1007/978-3-032-37464-6_34": "2026-12-17",
-  "10.1007/978-3-032-37574-2_17": "2026-12-17",
-  "10.1007/978-3-032-37595-7_14": "2026-12-17",
-  "10.1007/978-3-032-37627-5_17": "2026-12-17",
-  "10.1007/978-3-032-37627-5_7": "2026-12-17",
+  "10.1007/978-3-031-72633-0_13": "2026-12-25",
+  "10.1007/978-3-031-72633-0_14": "2026-12-25",
+  "10.1007/978-3-031-72655-2_17": "2026-12-25",
+  "10.1007/978-3-031-72754-2_3": "2026-12-25",
+  "10.1007/978-3-031-72897-6_23": "2026-12-25",
+  "10.1007/978-3-031-72952-2_8": "2026-12-25",
+  "10.1007/978-3-031-72986-7_10": "2026-12-25",
+  "10.1007/978-3-031-72986-7_6": "2026-12-25",
+  "10.1007/978-3-031-73004-7_11": "2026-12-25",
+  "10.1007/978-3-031-73010-8_22": "2026-12-25",
+  "10.1007/978-3-031-73010-8_5": "2026-12-25",
+  "10.1007/978-3-031-73030-6_10": "2026-12-25",
+  "10.1007/978-3-031-73036-8_3": "2026-12-25",
+  "10.1007/978-3-031-73195-2_20": "2026-12-25",
+  "10.1007/978-3-031-73220-1_4": "2026-12-25",
+  "10.1007/978-3-031-73226-3_6": "2026-12-25",
+  "10.1007/978-3-031-73229-4_2": "2026-12-25",
+  "10.1007/978-3-031-73404-5_18": "2026-12-25",
+  "10.1007/978-3-031-73650-6_9": "2026-12-25",
+  "10.1007/978-3-031-73668-1_14": "2026-12-25",
+  "10.1007/978-3-032-36987-1_34": "2026-12-25",
+  "10.1007/978-3-032-37035-8_18": "2026-12-25",
+  "10.1007/978-3-032-37098-3_15": "2026-12-25",
+  "10.1007/978-3-032-37189-8_18": "2026-12-25",
+  "10.1007/978-3-032-37196-6_17": "2026-12-25",
+  "10.1007/978-3-032-37196-6_8": "2026-12-25",
+  "10.1007/978-3-032-37225-3_33": "2026-12-25",
+  "10.1007/978-3-032-37235-2_27": "2026-12-25",
+  "10.1007/978-3-032-37258-1_12": "2026-12-25",
+  "10.1007/978-3-032-37356-4_13": "2026-12-25",
+  "10.1007/978-3-032-37369-4_10": "2026-12-25",
+  "10.1007/978-3-032-37393-9_9": "2026-12-25",
+  "10.1007/978-3-032-37432-5_26": "2026-12-25",
+  "10.1007/978-3-032-37461-5_18": "2026-12-25",
+  "10.1007/978-3-032-37464-6_34": "2026-12-25",
+  "10.1007/978-3-032-37574-2_17": "2026-12-25",
+  "10.1007/978-3-032-37595-7_14": "2026-12-25",
+  "10.1007/978-3-032-37627-5_17": "2026-12-25",
+  "10.1007/978-3-032-37627-5_7": "2026-12-25",
   "10.1109/cvpr52734.2025.00459": "2026-12-17",
   "10.1109/cvpr52734.2025.00469": "2026-12-17",
   "10.1109/cvpr52734.2025.00470": "2026-12-17",
@@ -486,7 +486,7 @@
   "10.1109/iccv51701.2025.00356": "2026-12-17",
   "10.1109/iccv51701.2025.00361": "2026-12-17",
   "10.1109/iccv51701.2025.00366": "2026-12-17",
-  "10.1109/iccv51701.2025.00373": "2026-12-17",
+  "10.1109/iccv51701.2025.00373": "2026-12-25",
   "10.1109/iccv51701.2025.00375": "2026-12-17",
   "10.1109/iccv51701.2025.00378": "2026-12-17",
   "10.1109/iccv51701.2025.00388": "2026-12-17",
@@ -495,7 +495,7 @@
   "10.1109/iccv51701.2025.00439": "2026-12-17",
   "10.1109/iccv51701.2025.00649": "2026-12-17",
   "10.1109/iccv51701.2025.01660": "2026-12-17",
-  "10.1109/iccv51701.2025.02708": "2026-12-17",
+  "10.1109/iccv51701.2025.02708": "2026-12-25",
   "10.1109/iccvw69036.2025.00064": "2026-12-17",
   "10.1109/iccvw69036.2025.00717": "2026-12-17",
   "10.1109/iccvw69036.2025.00800": "2026-12-17",
@@ -527,27 +527,27 @@
   "10.1109/icdm65498.2025.00107": "2026-12-17",
   "10.1109/icdm65498.2025.00114": "2026-12-17",
   "10.1109/icdm65498.2025.00120": "2026-12-17",
-  "10.1109/infocom55648.2025.11044459": "2026-12-17",
+  "10.1109/infocom55648.2025.11044459": "2026-12-25",
   "10.1109/infocom55648.2025.11044503": "2026-12-17",
-  "10.1109/infocom55648.2025.11044514": "2026-12-17",
-  "10.1109/infocom55648.2025.11044534": "2026-12-17",
-  "10.1109/infocom55648.2025.11044535": "2026-12-17",
-  "10.1109/infocom55648.2025.11044558": "2026-12-17",
-  "10.1109/infocom55648.2025.11044562": "2026-12-17",
-  "10.1109/infocom55648.2025.11044570": "2026-12-17",
-  "10.1109/infocom55648.2025.11044578": "2026-12-17",
-  "10.1109/infocom55648.2025.11044586": "2026-12-17",
-  "10.1109/infocom55648.2025.11044589": "2026-12-17",
-  "10.1109/infocom55648.2025.11044620": "2026-12-17",
-  "10.1109/infocom55648.2025.11044636": "2026-12-17",
-  "10.1109/infocom55648.2025.11044641": "2026-12-17",
-  "10.1109/infocom55648.2025.11044645": "2026-12-17",
+  "10.1109/infocom55648.2025.11044514": "2026-12-25",
+  "10.1109/infocom55648.2025.11044534": "2026-12-25",
+  "10.1109/infocom55648.2025.11044535": "2026-12-25",
+  "10.1109/infocom55648.2025.11044558": "2026-12-25",
+  "10.1109/infocom55648.2025.11044562": "2026-12-25",
+  "10.1109/infocom55648.2025.11044570": "2026-12-25",
+  "10.1109/infocom55648.2025.11044578": "2026-12-25",
+  "10.1109/infocom55648.2025.11044586": "2026-12-25",
+  "10.1109/infocom55648.2025.11044589": "2026-12-25",
+  "10.1109/infocom55648.2025.11044620": "2026-12-25",
+  "10.1109/infocom55648.2025.11044636": "2026-12-25",
+  "10.1109/infocom55648.2025.11044641": "2026-12-25",
+  "10.1109/infocom55648.2025.11044645": "2026-12-25",
   "10.1109/infocom55648.2025.11044664": "2026-12-17",
-  "10.1109/infocom55648.2025.11044690": "2026-12-17",
-  "10.1109/infocom55648.2025.11044717": "2026-12-17",
-  "10.1109/infocom55648.2025.11044719": "2026-12-17",
-  "10.1109/infocom55648.2025.11044743": "2026-12-17",
-  "10.1109/infocom55648.2025.11044760": "2026-12-17",
+  "10.1109/infocom55648.2025.11044690": "2026-12-25",
+  "10.1109/infocom55648.2025.11044717": "2026-12-25",
+  "10.1109/infocom55648.2025.11044719": "2026-12-25",
+  "10.1109/infocom55648.2025.11044743": "2026-12-25",
+  "10.1109/infocom55648.2025.11044760": "2026-12-25",
   "10.1109/infocom59046.2026.11571187": "2026-12-17",
   "10.1109/infocom59046.2026.11571202": "2026-12-17",
   "10.1109/infocom59046.2026.11571211": "2026-12-17",
@@ -590,7 +590,7 @@
   "10.1109/infocom59046.2026.11571665": "2026-12-17",
   "10.1109/infocom59046.2026.11571670": "2026-12-17",
   "10.1109/infocom59046.2026.11571672": "2026-12-17",
-  "10.1109/infocom59046.2026.11571676": "2026-12-17",
+  "10.1109/infocom59046.2026.11571676": "2026-12-25",
   "10.1109/infocom59046.2026.11571698": "2026-12-17",
   "10.1109/infocom59046.2026.11571699": "2026-12-17",
   "10.1109/infocom59046.2026.11571729": "2026-12-17",
@@ -599,24 +599,24 @@
   "10.1109/infocom59046.2026.11571770": "2026-12-17",
   "10.1109/infocom59046.2026.11680067": "2026-12-17",
   "10.1109/infocom59046.2026.11680069": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152719": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152720": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152750": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152766": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152776": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152815": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152832": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152878": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152880": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152904": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152907": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152908": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152924": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152933": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152934": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152941": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152960": "2026-12-17",
-  "10.1109/infocomwkshps65812.2025.11152998": "2026-12-17",
+  "10.1109/infocomwkshps65812.2025.11152719": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152720": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152750": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152766": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152776": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152815": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152832": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152878": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152880": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152904": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152907": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152908": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152924": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152933": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152934": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152941": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152960": "2026-12-25",
+  "10.1109/infocomwkshps65812.2025.11152998": "2026-12-25",
   "10.1109/sp61157.2025.00163": "2026-12-17",
   "10.1109/sp61157.2025.00251": "2026-12-17",
   "10.1109/sp63933.2026.00065": "2026-12-17",
@@ -663,7 +663,7 @@
   "10.1145/3704413.3765514": "2026-12-17",
   "10.1145/3709723": "2026-12-17",
   "10.1145/3709739": "2026-12-17",
-  "10.1145/3711875.3734547": "2026-12-17",
+  "10.1145/3711875.3734547": "2026-12-25",
   "10.1145/3711875.3734561": "2026-12-17",
   "10.1145/3711875.3736664": "2026-12-17",
   "10.1145/3711896.3736825": "2026-12-17",
@@ -702,7 +702,7 @@
   "10.1145/3746027.3755358": "2026-12-17",
   "10.1145/3746027.3755387": "2026-12-17",
   "10.1145/3746027.3755451": "2026-12-17",
-  "10.1145/3746027.3755528": "2026-12-17",
+  "10.1145/3746027.3755528": "2026-12-25",
   "10.1145/3746027.3755549": "2026-12-17",
   "10.1145/3746027.3755742": "2026-12-17",
   "10.1145/3746027.3755799": "2026-12-17",
@@ -762,7 +762,7 @@
   "10.1145/3770855.3817925": "2026-12-17",
   "10.1145/3770855.3818031": "2026-12-17",
   "10.1145/3770855.3818073": "2026-12-17",
-  "10.1145/3770855.3818124": "2026-12-17",
+  "10.1145/3770855.3818124": "2026-12-25",
   "10.1145/3770855.3818126": "2026-12-17",
   "10.1145/3770855.3818248": "2026-12-17",
   "10.1145/3770855.3818661": "2026-12-17",
@@ -790,24 +790,24 @@
   "10.1145/3774904.3792415": "2026-12-17",
   "10.1145/3774904.3792423": "2026-12-17",
   "10.1145/3774904.3792533": "2026-12-17",
-  "10.1145/3774904.3792546": "2026-12-17",
+  "10.1145/3774904.3792546": "2026-12-25",
   "10.1145/3774904.3792552": "2026-12-17",
   "10.1145/3774904.3792573": "2026-12-17",
   "10.1145/3774904.3792575": "2026-12-17",
   "10.1145/3774904.3792579": "2026-12-17",
-  "10.1145/3774904.3792604": "2026-12-17",
-  "10.1145/3774904.3792619": "2026-12-17",
-  "10.1145/3774904.3792626": "2026-12-17",
-  "10.1145/3774904.3792655": "2026-12-17",
-  "10.1145/3774904.3792663": "2026-12-17",
+  "10.1145/3774904.3792604": "2026-12-25",
+  "10.1145/3774904.3792619": "2026-12-25",
+  "10.1145/3774904.3792626": "2026-12-25",
+  "10.1145/3774904.3792655": "2026-12-25",
+  "10.1145/3774904.3792663": "2026-12-25",
   "10.1145/3774904.3792712": "2026-12-17",
   "10.1145/3774904.3792743": "2026-12-17",
-  "10.1145/3774904.3792897": "2026-12-17",
+  "10.1145/3774904.3792897": "2026-12-25",
   "10.1145/3774904.3792940": "2026-12-17",
   "10.1145/3774904.3792983": "2026-12-17",
   "10.1145/3774904.3792994": "2026-12-17",
   "10.1145/3774904.3793003": "2026-12-17",
-  "10.1145/3774904.3793009": "2026-12-17",
+  "10.1145/3774904.3793009": "2026-12-25",
   "10.1145/3802072": "2026-12-17",
   "10.1145/3802124": "2026-12-17",
   "10.1145/3805712.3808355": "2026-12-17",
@@ -1044,7 +1044,7 @@
   "10.18653/v1/2026.acl-srw.44": "2026-12-17",
   "10.24963/ijcai.2025/1174": "2026-12-17",
   "10.24963/ijcai.2025/1177": "2026-12-17",
-  "10.24963/ijcai.2025/1188": "2026-12-17",
+  "10.24963/ijcai.2025/1188": "2026-12-25",
   "10.24963/ijcai.2025/146": "2026-12-17",
   "10.24963/ijcai.2025/161": "2026-12-17",
   "10.24963/ijcai.2025/333": "2026-12-17",
@@ -1108,7 +1108,7 @@
   "10.24963/ijcai.2026/884": "2026-12-17",
   "10.24963/ijcai.2026/937": "2026-12-17",
   "10.1109/tcad.2026.3724455": "2026-12-17",
-  "10.1109/tcad.2026.3725525": "2026-12-17",
+  "10.1109/tcad.2026.3725525": "2026-12-25",
   "10.1109/tce.2026.3764438": "2026-12-17",
   "10.1109/tetc.2026.3762779": "2026-12-17",
   "10.1109/tdsc.2026.3764460": "2026-12-18",
@@ -1174,7 +1174,12 @@
   "10.1109/tcomm.2026.3767138": "2026-12-24",
   "10.1109/tsusc.2026.3767491": "2026-12-24",
   "10.1109/tmc.2026.3767049": "2026-12-24",
-  "10.1109/tmc.2026.3767414": "2026-12-24"
+  "10.1109/tmc.2026.3767414": "2026-12-24",
+  "10.1109/tevc.2026.3767437": "2026-12-25",
+  "10.1109/tkde.2026.3767843": "2026-12-25",
+  "10.1109/tevc.2026.3767253": "2026-12-25",
+  "10.1109/tmc.2026.3767687": "2026-12-25",
+  "10.1109/tits.2026.3743263": "2026-12-25"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -1293,9 +1298,161 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-24",
+ "crossref_created": "2026-12-25",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.40349",
+   "title": "Graphs Gossip: Structural Privacy Leakage in Federated Graph Neural Networks",
+   "authors": [
+    "Guizhen Yang"
+   ],
+   "abstract": "Federated Graph Neural Networks (FedGNNs) have emerged as a promising paradigm for enabling collaborative graph learning across decentralised data sources without directly exposing raw data. While significant efforts have been devoted to improving their utility and incorporating standard privacy-preserving techniques, we argue that a deeper, structural sensitive privacy is emerging induced by the interplay between GNN-specific characteristics (e.g., message passing, structural dependencies, homogeneity, heterogeneity) and the federated scenarios. In this paper, we highlight a underexplored dimension of privacy risks in FedGNNs, focusing on how the GNN-specific characteristics can inadvertently leak sensitive structural and semantic information. We first analyse how GNN-specific characteristics manifest in federated graph learning. Then, we discuss the new attack surfaces and privacy issues introduced by the evolution of GNN-specific characteristics in FedGNNs under various federated settings. Finally, we review existing defense strategies on privacy-preserving in FedGNNs and discuss open challenges and future research directions.",
+   "published": "2026-12-24",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.40349"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.40349v1",
+    "PDF": "https://arxiv.org/pdf/2612.40349v1"
+   },
+   "added": "2026-12-25T13:56+00:00",
+   "fl": true,
+   "tab": "preprint",
+   "graph": true
+  },
+  {
+   "id": "10.1109/tevc.2026.3767437",
+   "title": "ESA-FEO: Harnessing Privacy Noise for Federated Evolutionary Optimization",
+   "authors": [
+    "Yuping Yan",
+    "Fei Ming",
+    "Ziyu Zheng",
+    "P\u00e9ter Ligeti",
+    "Yaochu Jin"
+   ],
+   "abstract": "",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Evolutionary Computation",
+   "dois": [
+    "10.1109/tevc.2026.3767437"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tevc.2026.3767437"
+   },
+   "added": "2026-12-25T13:56+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tkde.2026.3767843",
+   "title": "FedMLLM: Federated Fine-tuning MLLM on Multimodal Heterogeneity Data",
+   "authors": [
+    "Binqian Xu",
+    "Haiyang Mei",
+    "Guo-Sen Xie",
+    "Qianpiao Ma",
+    "Basura Fernando",
+    "Xiangbo Shu"
+   ],
+   "abstract": "Multimodal Large Language Models (MLLMs) have made significant advancements, demonstrating powerful capabilities in processing and understanding multimodal data. Fine-tuning MLLMs with Federated Learning (FL) allows for expanding the training data scope by including private data sources, thereby enhancing their practical applicability in privacy-sensitive domains. However, current research remains in the early stage, particularly in addressing the \\textbf{multimodal heterogeneities} in real-world applications. In this paper, we introduce a benchmark to evaluate the performance of federated fine-tuning of MLLMs across various multimodal heterogeneous scenarios, laying the groundwork for future research in the field. Our benchmark includes two lightweight MLLMs, two downstream tasks, three evaluation metrics, and five datasets across three domains, along with six comparison baselines, covering over ten types of modality heterogeneities across four multimodal scenarios. To address the challenges posed by multimodal heterogeneity, we develop a general FedMLLM framework that integrates classic FL methods alongside two modality-agnostic strategies. Extensive experimental results show that our proposed FL paradigm improves the performance of MLLMs by broadening the range of training data and mitigating multimodal heterogeneity. Code is available in supplementary materials.",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "dois": [
+    "10.1109/tkde.2026.3767843"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tkde.2026.3767843"
+   },
+   "added": "2026-12-25T13:56+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tevc.2026.3767253",
+   "title": "Federated Many-Task Optimization via Task-Aware Neuron Matching",
+   "authors": [
+    "Huangrong Zhang",
+    "Baosheng Li",
+    "Zhiyang Zhang",
+    "Xiaohui Li",
+    "Qianlong Dang"
+   ],
+   "abstract": "",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Evolutionary Computation",
+   "dois": [
+    "10.1109/tevc.2026.3767253"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tevc.2026.3767253"
+   },
+   "added": "2026-12-25T13:56+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3767687",
+   "title": "Joint Trajectory and Topology Structure Design for Federated Learning Over UAV-Enabled IoT Networks: A GNN-Enhanced Deep Reinforcement Learning Approach",
+   "authors": [
+    "Liang Wang",
+    "Bomin Mao",
+    "Qihao Peng",
+    "Rugui Yao",
+    "Zhiqiang Liu",
+    "Cunhua Pan",
+    "Kun Yang"
+   ],
+   "abstract": "",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3767687"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3767687"
+   },
+   "added": "2026-12-25T13:56+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": true
+  },
+  {
+   "id": "10.1109/tits.2026.3743263",
+   "title": "Few-Shot Driver Identification Across Vehicles via Federated Meta-Learning of Fast-Adaptive Behavioral Prototypes",
+   "authors": [
+    "Lin Lu",
+    "Ao Guo",
+    "Xin Yan",
+    "Shouzhi Xu",
+    "Siyu Yang",
+    "Xufei Chu",
+    "Liang Zhao"
+   ],
+   "abstract": "",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "dois": [
+    "10.1109/tits.2026.3743263"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tits.2026.3743263"
+   },
+   "added": "2026-12-25T13:56+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
   {
    "id": "arxiv:2612.39575",
    "title": "Integrating Heterogeneous Wearable Datasets for Fall Detection: An Empirical Evaluation with Federated Mobile Crowd Learning",
@@ -31222,264 +31379,6 @@
    "fl": false,
    "tab": "nature",
    "graph": true
-  },
-  {
-   "id": "10.48550/arxiv.2609.31494",
-   "title": "Toward provably private learning from federated data",
-   "authors": [
-    "Katharine Daly",
-    "Yu Xiao",
-    "Zach Garrett",
-    "Brett McLarnon",
-    "Jianpeng Hou",
-    "Arun Ganesh",
-    "Yanxiang Zhang",
-    "Noriyuki Takahashi",
-    "Haicheng Sun",
-    "Yuanbo Zhang",
-    "Timon Van Overveldt",
-    "Daniel Ramage"
-   ],
-   "abstract": "Federated Learning (FL) allows devices with private data to collaborate in training a shared model. We present a next-generation FL system based on Trusted Execution Environments (TEEs) that addresses operational challenges associated with earlier systems and provides externally verifiable central Differential Privacy (DP) guarantees for the first time while offering a better privacy-utility tradeoff. In our system, devices upload data encrypted with keys managed by a TEE-hosted Key Management Service (KMS). The uploaded data is cryptographically tied to a policy limiting the set of Python programs that may later process the data in server-side TEEs. External parties may inspect public transparency logs to observe the set of workloads allowed by these policies. Our experimental results show that the new system improves device coverage and favorably shifts privacy-utility curves by enabling collected data to be integrated into the server-side workload at a schedule that optimizes DP guarantees and is unaffected by device availability. Our new system has been productionized, enabling models for the Android Keyboard (Gboard) to be trained faster and achieve better accuracy under smaller, now externally verifiable privacy budgets in comparison to models trained using the prior system.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31494"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.31494",
-    "PDF": "https://arxiv.org/pdf/2609.31494"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.31159",
-   "title": "Momentum-Guided Federated Split Distillation for Personalized Temporal Edge Intelligence",
-   "authors": [
-    "Ahmed-Rafik Baahmed",
-    "Jean-Fran\u00e7ois Dollinger",
-    "Amine Brahmia",
-    "Mourad Zghal"
-   ],
-   "abstract": "We propose a momentum-guided federated split distillation framework for personalized, efficient, and autonomous temporal edge intelligence. We introduce TeRR-SAtt, our novel temporal reservoir student attention design that combines fixed reservoir representations, a lightweight temporal student, and personalized output modules. We also present AMGF, our anticipatory momentum-guided fusion mechanism that clusters clients through learning momentum and derives specialized teacher updates. On real-world smart-building data, TeRR-SAtt reduces edge training latency by 65.50%, inference latency by 44.70%, training memory usage by 18.40%, and inference CPU usage by 33.10% over the considered baselines. At the same time, AMGF improves local learning by up to 35.31% in RMSE compared to global updates.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31159"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.31159",
-    "PDF": "https://arxiv.org/pdf/2609.31159"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.31262",
-   "title": "Deduplication-while-Training: A Resilient Paradigm for Privacy-Preserving Cross-Client Deduplication in Federated Learning",
-   "authors": [
-    "Rongxi Wang",
-    "Guanxiong Ha",
-    "Chunfu Jia",
-    "Yongsheng Lin",
-    "Minfen Gao",
-    "Hanmiaomiao Wang"
-   ],
-   "abstract": "Cross-client duplicate data in large language model training corpora degrades the efficiency of federated learning (FL) while exacerbating model memorization and privacy risks. Privacy-preserving cross-client deduplication effectively mitigates this issue by eliminating duplicate training data. However, existing schemes all follow a \"Deduplication-before-Training\" paradigm. This serially coupled paradigm incurs high fault-tolerance costs and lacks support for dynamic client joining. To this end, we propose an unexplored paradigm called \"Deduplication-while-Training (DwT)\", which enables concurrent deduplication and training. DwT transforms cross-client deduplication from a one-time, globally synchronous preprocessing operation into a continuous online service with state management, concurrent claiming, and failure recovery. By enabling state synchronization and task takeover, it minimizes the impact of client disconnections on the overall training progress while supporting the dynamic joining of clients. We design DwT-FL, a privacy-preserving deduplication system, to support DwT. By designing a concurrent state-claim mechanism and a hot-cold dual-queue scheduling strategy, DwT-FL enables the parallel execution of secure deduplication and model training, while effectively handling client disconnections and dynamic joins. Experimental evaluations demonstrate that, compared to the state-of-the-art scheme, DwT-FL significantly reduces the time overhead of failure recovery and dynamic joining by up to 93.04% and 94.18%, respectively. This provides an efficient and elastic concurrent deduplication scheme for dynamic and unstable FL environments.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31262"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.31262",
-    "PDF": "https://arxiv.org/pdf/2609.31262"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.31463",
-   "title": "Uncertainty-Aware Federated Learning for Infant Movement Analysis",
-   "authors": [
-    "Edmond S. L. Ho"
-   ],
-   "abstract": "Infant movement analysis provides valuable biomarkers for the early identification of neurodevelopmental disorders. Recent advances in deep learning have enabled automated analysis of infant movements from video-derived skeletal representations, achieving performance comparable to expert assessment for tasks such as General Movement Assessment (GMA). However, most existing approaches rely on centralized training, requiring data from multiple institutions to be collected and stored at a single site. Such assumptions are often impractical in clinical settings due to privacy, governance, and data-sharing constraints. To address these challenges, we present, to the best of our knowledge, the first federated learning framework for automated infant movement analysis and General Movement Assessment using skeletal motion data. As a clinically relevant use case, the proposed framework is evaluated on fidgety movement classification. To quantify model confidence, Monte Carlo (MC) Dropout is employed to estimate predictive uncertainty during inference. Building upon this, we propose an Uncertainty-Aware Federated Averaging (UA-FedAvg) strategy that incorporates predictive entropy derived from MC-Dropout into the federated aggregation process, enabling client contributions to be adjusted according to their predictive uncertainty. Experiments were conducted using a cross-subject evaluation protocol under a three-client federated learning setting. Results demonstrate that federated learning substantially improves classification performance compared with independently trained local models while achieving performance approaching that of centralized training. Furthermore, UA-FedAvg and its variant incorporating validation loss generally outperform conventional FedAvg across the evaluated data-split configurations.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31463"
-   ],
-   "links": {
-    "arXiv": "https://eprints.gla.ac.uk/view/author/67565.html>",
-    "PDF": "https://eprints.gla.ac.uk/396298/1/396298.pdf"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.31061",
-   "title": "Distributed Learning as a Service: The Developer's Perspective",
-   "authors": [
-    "Tianyue Chu",
-    "Filippo Vannella",
-    "Dimitra Tsigkari",
-    "Paula Delgado-Santos",
-    "Fernando L\u00f3pez",
-    "Pablo Gomez Guerrero",
-    "Sotirios Spantideas",
-    "Noguero, David Solans"
-   ],
-   "abstract": "Application developers of distributed learning services face challenges that a typical federated learning loop does not address. Specifically, the model updates can still leak private data, devices might not be able to participate in the training due to limited resources, a single aggregator might not be able to scale, and the transmissions of model weights induce a considerable bandwidth cost. This paper demonstrates DLaaS (Distributed Learning as a Service) from the developer's vantage point. Using a single admin dashboard, the developer initiates a distributed/federated learning job and is able to activate Differential Privacy (DP), Split Learning (SL), Hierarchical Aggregation (HA), and Knowledge Distillation (KD) as declarative options, with no change to the clients' code. We demonstrate the complete service lifecycle on an industrial smart-home Wake-up Word (WuW) task, using the \"Ok Aura\" dataset. Once the developer initiates a distributed learning job by toggling DP, SL, HA, and KD in the admin dashboard, the system dispatches the job to a set of Android clients and Dockerized helper aggregators. In the demonstration, these mechanisms run live across configurations. Then, the clients train the model locally and return their updates. The trained model is served to a consumer-side Android application that performs on-device WuW detection on a live microphone stream. In particular, the conference attendees will be invited to speak the trigger phrase and monitor in real time the per-class confidence and inference latency. Finally, we release the source code and short video walkthroughs of these configurations.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31061"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.31061",
-    "PDF": "https://arxiv.org/pdf/2609.31061"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.31150",
-   "title": "FedHisto-PAST: Parameter-Efficient Stain-Aware Federated Learning for Cross-Site Lung Histopathology Classification",
-   "authors": [
-    "Muhammad Muhtasim Shahriar",
-    "M. M. Golam Hafiz",
-    "Saad Aloteibi",
-    "Mohammad Ali Moni"
-   ],
-   "abstract": "Cross-site lung histopathology classification must account for stain variation, non-IID client data, missing classes, and the cost of adapting large pathology encoders. This study evaluates FedHisto-PAST v2 for three-way classification of adenocarcinoma (ACA), Normal, and squamous cell carcinoma (SCC). FedHisto-PAST v2 combines a frozen HIBOU-B foundation model with parameter-efficient adaptation, stain-conditioned paired-view prediction and feature consistency, reliability-aware prototype learning, and adaptive federated aggregation. Experiments used a five-client, non-IID, raw-data-local simulation with fixed internal evaluation, client-level analysis, component ablations, communication accounting, and a development-influenced exploratory LungHist700 cohort. All principal methods achieved near- ceiling internal performance, which limited discrimination on the fixed split. On LungHist700, FedHisto- PAST v2 achieved a Macro-F1 of 0.728560 and a balanced accuracy of 0.730454. Higher recognition of Normal and SCC was accompanied by lower ACA recall, and calibration remained imperfect. Prediction-level consistency was the only component with a clearly supported independent contribution in the external ablation analysis. Feature consistency and prototype regularization showed no conclusive independent overall gains in Macro-F1. The framework updated 1.253841% of the model parameters. The results provide exploratory cross-dataset evidence for stain-aware, parameter-efficient federation; they do not establish formal privacy, patient-level independence, prospective deployment, or clinical validation.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31150"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.31150",
-    "PDF": "https://arxiv.org/pdf/2609.31150"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.31454",
-   "title": "Different Corruptions, Different Signals: Uncertainty and Loss in Federated Data Quality",
-   "authors": [
-    "Bradley Scott",
-    "Zeqi Luo",
-    "Edmond S. L. Ho"
-   ],
-   "abstract": "Federated learning (FL) data corruption can affect either inputs or labels, but it remains unclear whether input-conditional uncertainty and prediction-label loss expose these corruption modes equally. This paper compares two corruption-detection signals in FL: input-conditional uncertainty and prediction-label loss. The uncertainty signal is characterised using a learned aleatoric variance estimate together with Monte Carlo (MC) dropout variance and entropy measures, while the loss is computed against the supplied label. We test these signals against additive image noise and persistent random label flips. On ResNet-20 with CIFAR-10 and SVHN under Dirichlet partitions with data that are not independent and identically distributed (non-IID), the two corruption types behave differently. For persistent random label flips, the within-client per-sample area under the receiver operating characteristic curve (AUC) is 0.85 on CIFAR-10 and 0.95 on SVHN for prediction-label loss, while every uncertainty estimator stays at chance (0.49--0.50). This pattern is consistent with the model remaining confident in the underlying image despite the supplied label being wrong. For image noise, expected-entropy uncertainty rises above chance (0.67 on CIFAR-10 and 0.66 on SVHN), while loss responds comparably (0.64 on both). Each signal is therefore the stronger detector for a different corruption: the prediction-label loss for persistent label flips, and expected-entropy uncertainty for image noise, with its advantage becoming apparent as federation-wide corruption prevalence increases. Robust FL data-quality assessment should match the signal to the corruption rather than rely on uncertainty alone across corruption types.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31454"
-   ],
-   "links": {
-    "arXiv": "https://eprints.gla.ac.uk/view/author/87087.html>,",
-    "PDF": "https://eprints.gla.ac.uk/396303/1/396303.pdf"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.31932",
-   "title": "Resource-Aware Federated Mixture-of-Experts with Adaptive Pruning for Onboard Learning in LEO Satellite Constellations",
-   "authors": [
-    "Mohamed Shaaban",
-    "Mohamed Elmahallawy",
-    "Marius Bernahrndt",
-    "Tobias Hecking"
-   ],
-   "abstract": "Low-Earth-orbit (LEO) satellites are increasingly expected to perform onboard learning for applications such as disaster response and environmental monitoring. However, conventional federated learning (FL) is ill-suited to onboard satellite learning, as it assumes computational, memory, and communication resources beyond the capabilities of resource-constrained LEO platforms, often necessitating the transmission of raw imagery to ground stations. We present COSMIC-FL, a resource-aware FL framework for efficient onboard learning in LEO satellite constellations. COSMIC-FL introduces two complementary Mixture-of-Experts (MoE) architectures: a Sliced design that shares backbone representations while activating task-specific channel subsets, and a Modular design that employs lightweight gating to route inputs to physically separated expert networks. A semantic class-to-expert mapping enables each satellite to train, update, and communicate only the expert paths relevant to its local data. To further improve efficiency, COSMIC-FL integrates staged optimization with three structured pruning strategies: server-side pruning, client-side fixed-ratio pruning with mean-vote aggregation, and adaptive client-side per-layer pruning based on aggregated importance and a MAD-based gap criterion. Combined with semantic expert routing, these techniques jointly adapt computation and model sparsity to both data semantics and layer importance, yielding a favourable accuracy--efficiency trade-off for heterogeneous space platforms. Experiments on six image classification benchmarks under highly non-i.i.d. settings show that COSMIC-FL maintains competitive accuracy while reducing communication, computation, and energy consumption by up to 80% over SOTA FL methods. We further validate COSMIC-FL on an NVIDIA Jetson AGX Orin, confirming its efficiency gains under realistic embedded deployment constraints.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31932"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.31932",
-    "PDF": "https://arxiv.org/pdf/2609.31932"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.31998",
-   "title": "Type-Balanced Federated Learning for Visual Analog Meter Reading",
-   "authors": [
-    "Weida Zhao",
-    "Logan Bellamy",
-    "Yazhou Tu",
-    "Jiaqi Wang"
-   ],
-   "abstract": "Analog dial meters are widely deployed in industrial applications and utility sites, where environments and meter types vary and inspection data may be sensitive. Currently, automatic meter readers must be individually developed and deployed for each environment and meter type in practice. Deep learning could handle this variability but requires diverse labeled data that are costly to collect and update. In practice, meter images are distributed across independent sites, each with limited labels, while raw images often cannot be pooled because of ownership, governance, or privacy constraints. To address these challenges, we present a federated framework for visual analog meter reading that enables multiple sites to collaboratively train a reading model without sharing their raw images. Our framework consists of a four-stage pipeline: (1) dial localization, (2) thin-structure segmentation trained federatively across clients, (3) polar unwrapping, and (4) tick-counting decoding for final reading. To enable systematic evaluation of this setting, we release MeterFL, a 1,382-image mask-annotated dataset organized into deployment-motivated pseudo-clients derived from visual attributes via deterministic rules, with dHash near-duplicate control between the segmentation train and test splits. We evaluate both segmentation quality and end-to-end reading accuracy. MeterFL is publicly available at https://github.com/weidazhaoooo/Meter-FL.",
-   "published": "2026-09-25",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.31998"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.31998",
-    "PDF": "https://arxiv.org/pdf/2609.31998"
-   },
-   "added": "2026-09-25",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-78063-1",
-   "title": "A structure-informed deep learning framework for modeling TCR-peptide-HLA interactions",
-   "authors": [
-    "Kai Cao",
-    "Rui Li",
-    "Martin Stra\u017ear",
-    "Eric Brown",
-    "Phuong N. U. Nguyen",
-    "Marie\u2010Madlen Pust",
-    "Jihye Park",
-    "Daniel B. Graham",
-    "Orr Ashenberg",
-    "Caroline Uhler",
-    "Ramnik J. Xavier"
-   ],
-   "abstract": "Interactions between T cell receptors (TCRs), peptides, and human leukocyte antigens (HLAs) underlie antigen-specific T cell immunity. Despite substantial advances in prediction methods, accurate modeling of coupled TCR\u2013peptide\u2013HLA recognition remains underdeveloped, limiting applications such as TCR and neoepitope prioritization in cancer and antigen identification in autoimmunity. Here we present StriMap, a unified framework for predicting TCR\u2013peptide\u2013HLA interactions by integrating physicochemical, sequence-context, and structural features at recognition interfaces. StriMap achieves state-of-the-art performance with improved generalizability and enables applications in cancer and autoimmunity. As a case study, we screened 13 million peptides from 43,241 bacterial proteins and identified candidate molecular mimics that were experimentally validated to activate T cells expressing an ankylosing spondylitis (AS)-associated TCR. A top validated peptide was enriched in patients with inflammatory bowel disease (IBD), suggesting potential shared microbial triggers. Overall, StriMap provides a framework for rational immunotherapy design and dissecting antigenic drivers of autoimmunity. Bioinformatics tools can be used for modelling T cell receptor (TCR)-peptide-Human Leukocyte antigen (HLA) interactions since these are important in the initiation of immune responses. Here the authors present StriMap a framework for predicting TCR-peptide-HLA interactions by integrating physicochemical, sequence-context and structural features and show application in an ankylosing spondylitis (AS) case study and experimentally validate predicted peptides.",
-   "published": "2026-09-25",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-78063-1"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-78063-1",
-    "PDF": "https://www.nature.com/articles/s41467-026-78063-1_reference.pdf"
-   },
-   "added": "2026-09-25",
-   "score": 7,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
   },
   {
    "id": "10.1109/tdsc.2026.3737783",
@@ -73672,228 +73571,6 @@
     "Publisher": "https://doi.org/10.1109/tifs.2025.3648540"
    },
    "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tce.2025.3647850",
-   "title": "Federated Explainable AI for Privacy-Preserving Cardiovascular Disease Detection Using Wearable Devices",
-   "authors": [
-    "Saad Alammar",
-    "Hamad Aldawsari",
-    "Abdullah Mohammed Al-Sahly",
-    "Khalid A. AlGhamdi",
-    "Muhammad Attique Khan"
-   ],
-   "abstract": "Consumer electronics such as smartwatches, fitness trackers, and IoT-enabled medical devices are at the forefront of next-generation connected healthcare systems when integrated with Explainable Artificial Intelligence (XAI). These consumer electronics provide transparent, reliable, and patient-centric healthcare when integrated with XAI. Current approaches use centralized AI models that violate data privacy, are non-interpretable, and do not inspire trust in patients. Black-box decision-making further reduces clinical adoption and personalization of interventions in healthcare. In response to these issues, this paper presents a Federated Explainable AI (FedXAI) framework wherein health data is retained on consumer devices and only model updates are shared for collaborative learning. Explainability makes sure that both patients and clinicians understand how AI predictions have been made. The proposed methodology is described for early detection and monitoring of cardiovascular disease using data generated from wearable consumer electronics. Interpretable alerts about irregular heart activity help achieve timely interventions, enhance patient engagement, and support clinical decision-making. Results show FedXAI as an enhancement over existing methods in terms of diagnostic accuracy while keeping data private and increasing trust in an AI-driven healthcare system; thus, it becomes a potential foundation toward future connected healthcare solutions.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Consumer Electronics",
-   "dois": [
-    "10.1109/tce.2025.3647850"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tce.2025.3647850"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tpami.2025.3647762",
-   "title": "Toward Understanding Generalization and Stability Gaps Between Centralized and Decentralized Federated Learning",
-   "authors": [
-    "Yan Sun",
-    "Li Shen",
-    "Dacheng Tao"
-   ],
-   "abstract": "As two mainstream frameworks in federated learning (FL), both centralized and decentralized approaches have shown great application value in practical scenarios. However, existing studies do not provide sufficient evidence and clear guidance for analysis of which performs better in the FL community. Although decentralized methods have been proven to approach the comparable convergence of centralized with less communication, their test performance always falls short of expectations in empirical studies. To comprehensively and fairly compare their efficiency gaps in FL, in this paper, we explore their stability and generalization efficiency. Specifically, we prove that on the general smooth non-convex objectives, 1) centralized FL (CFL) always generalizes better than decentralized FL (DFL); 2) CFL achieves the best performance via adopting partial participation instead of full participation; and, 3) there is a necessary requirement for the topology in DFL to avoid performance collapse as the training scale increases. We also conduct extensive experiments on several common setups in FL to validate that our theoretical analysis is consistent with experimental phenomena and contextually valid in several general and practical scenarios.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-   "dois": [
-    "10.1109/tpami.2025.3647762"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tpami.2025.3647762",
-    "PDF": "https://arxiv.org/pdf/2310.03461"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tii.2025.3636941",
-   "title": "A Parallel PPO-Based Federated Transfer Reinforcement Learning Method for Multiple Home Energy Management via Cross-Domain Adaption",
-   "authors": [
-    "Yiwen Zhang",
-    "Zhen Xing Mei",
-    "Huaiguang Jiang",
-    "Ying Xue",
-    "Wei\u2013Neng Chen",
-    "Jun Jason Zhang",
-    "Wenzhong David Gao"
-   ],
-   "abstract": "The research on home energy management systems (HEMSs) has attracted wide attention because of the development trend of urban smart buildings. However, coordinating various homes is a nontrivial task due to uncertainties regarding renewable energy, user behavior, and the concern of privacy disclosure. The complex properties of household appliances further put forward requirements for the decision-making procedure. To solve these, this article proposes a novel federated transfer framework based on a teacher\u2013student learning paradigm for the energy optimization process. The pretrained model based on an open-source building environment is introduced to assist the learning procedure under a cross-domain adaption mechanism, which avoids the time-consuming learning process from scratch. Considering household appliance discrepancies, a hybrid proximal policy optimization method with discrete-continuous action space is proposed to schedule these devices optimally. Extensive experiments have demonstrated the effectiveness of our proposed method in terms of training performance, cost efficiency, and comfort level.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Industrial Informatics",
-   "dois": [
-    "10.1109/tii.2025.3636941"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tii.2025.3636941"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tmc.2025.3647858",
-   "title": "FedMeld: A Model-Dispersal Federated Learning Framework for Space-Ground Integrated Networks",
-   "authors": [
-    "Qian Chen",
-    "Xianhao Chen",
-    "Kaibin Huang"
-   ],
-   "abstract": "To bridge the digital divide, space-ground integrated networks (SGINs) are expected to deliver artificial intelligence (AI) services to every corner of the world. One key mission of SGINs is to support federated learning (FL) at a global scale. However, existing space-ground integrated FL frameworks involve ground stations or costly inter-satellite links, entailing excessive training latency and communication costs. To overcome these limitations, we propose an infrastructure-freefederated learning framework based on amodeldispersal (FedMeld) strategy, which exploits periodic movement patterns and store-carry-forward capabilities of satellites to enable parameter mixing across large-scale geographical regions. We theoretically show that FedMeld leads to global model convergence and quantify the effects of round interval and mixing ratio between adjacent areas on its learning performance. Based on the theoretical results, we formulate a joint optimization problem to design the staleness control and mixing ratio (SC-MR) for minimizing the training loss. By decomposing the problem into sequential SC and MR subproblems without compromising the optimality, we derive the round interval solution in a closed form and the mixing ratio in a semi-closed form to achieve theoptimallatency-accuracy tradeoff. Experiments using various datasets demonstrate that FedMeld achieves superior model accuracy while significantly reducing communication costs as compared with traditional FL schemes for SGINs.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Mobile Computing",
-   "dois": [
-    "10.1109/tmc.2025.3647858"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmc.2025.3647858",
-    "PDF": "https://arxiv.org/pdf/2412.17231"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/ton.2025.3630314",
-   "title": "Robust and Fair Federated Learning Based on Model-Agnostic Shapley Value",
-   "authors": [
-    "Rui Min Jin",
-    "Jia Wen Hu",
-    "Geyong Min"
-   ],
-   "abstract": "Federated Learning (FL) has emerged as a promising framework for privacy-preserving machine learning. FL enables distributed data owners (clients) to collaboratively train a global model without sharing their local data with a central server. However, FL is inherently vulnerable to free-rider and poisoning attacks, where free riders dissimulate their participation of training by sending counterfeit yet harmless model updates to the central server, while adversarial clients send poisonous model updates to the server to degrade the global model performance. Their distinctive attacking patterns make the simultaneous defense against both attacks very challenging. To address this challenge, we propose a novel model-agnostic Shapley value-based robust and fair federated learning method (SVRFL), which models FL as a cooperative game and leverages Shapley values of model updates to defend against free riders and adversarial clients. Specifically, a client reputation score and a model utility score are computed using the Shapley value. Based on these scores, we ensure the basic fairness within FL by identifying and eliminating free riders, and realize adversarial robustness through discarding poisonous model updates, with theoretical convergence guaranteed. Extensive experiments show that SVRFL can detect typical free-rider attacks with up to full precision and is resistant to poisoning attacks launched by adversarial clients.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Networking",
-   "dois": [
-    "10.1109/ton.2025.3630314"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ton.2025.3630314",
-    "PDF": "https://figshare.com/articles/journal_contribution/Robust_and_fair_Federated_Learning_based_on_model-agnostic_Shapley_value/30768200"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tmc.2025.3647655",
-   "title": "KAFL-HD: Knowledge Alignment in Asynchronous Federated Learning With Heterogeneous Data",
-   "authors": [
-    "Mingjian Zhi",
-    "Yuanguo Bi",
-    "Lin Cai",
-    "Tianao Xiang"
-   ],
-   "abstract": "Asynchronous Federated Learning (AFL) can mitigate the straggler problem due to unbalanced training time of clients in Synchronous Federated Learning (SFL), thereby reducing the aggregation time and improving the training efficiency. However, AFL introduces training bias since different updating frequencies of heterogeneous clients can cause unequal knowledge contributions to the global model. Meanwhile, if the client data are heterogeneous, the local optimum may be drifted from the global one, which exacerbates the training bias problem. In order to solve the above issues, we propose a Knowledge Alignment framework for AFL with Heterogeneous Data, termed as KAFL-HD. Firstly, considering data heterogeneity, a data quality-aware aggregation method is proposed to estimate client contributions precisely, where both model staleness and data quality are utilized in aggregation weights. Secondly, a knowledge distillation method with staleness is designed to supplement more knowledge from slow clients to the global model. Thirdly, an adaptive learning rate adjustment method is proposed to customize the local learning rate based on the aggregation frequency and weight, which aligns the knowledge contributions of clients in the local training process. Furthermore, we provide theoretical analysis under a non-convex setting to show the convergence speed of KAFL-HD. Finally, comprehensive experiments are conducted, and the results show that KAFL-HD achieves the highest accuracy and fairness performance compared to the state-of-the-art baselines.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Mobile Computing",
-   "dois": [
-    "10.1109/tmc.2025.3647655"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmc.2025.3647655"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tifs.2025.3648147",
-   "title": "PDFL: A Privacy-Enhancing and Robust Poisoning Defense Federated Learning Scheme",
-   "authors": [
-    "Gang Wang",
-    "Huiwen Wu",
-    "Qingming Li",
-    "Ziyao Liu",
-    "Jun Zhao",
-    "Kwok\u2010Yan Lam",
-    "Qingkuan Dong",
-    "Yao Yang",
-    "Li Juan Zhou"
-   ],
-   "abstract": "This paper addresses the security and privacy issues of the global models in Federated Learning by proposing a new approach, called PDFL, which tackles the challenges of poisoning attacks and privacy leakage in FL rounds. PDFL is based on secure multi-party computation and performs privacy-preserving cluster analysis on encrypted data from participants in order to identify malicious poisoning attackers. This approach involves a two-server mechanism and integrates four privacy-preserving protocols based on two-party computation (2PC): SecJudge for normalizing gradients, SecCosine for computing the cosine similarity values among gradients, SecClu for countering poisoning attacks, and SecAgg for secure aggregation by the server. These protocols are designed to achieve low computational costs, preserve client data privacy, and mitigate poisoning attacks from the potentially malicious clients. We provide a theoretical proof that our four sub-protocols and the PDFL scheme are both safe and reliable, demonstrating that PDFL can ensure the privacy and security of the participating data. Additionally, we conduct extensive simulation experiments to evaluate the accuracy, efficiency, computational overhead, and communication overhead associated with the PDFL scheme. Experimental results show the potential of the PDFL scheme in significantly enhancing the ability to identify malicious poisoning attackers in federated learning systems accurately and efficiently, hence making PDFL a promising solution for addressing privacy and security concerns in this domain.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Information Forensics and Security",
-   "dois": [
-    "10.1109/tifs.2025.3648147"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tifs.2025.3648147"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tmc.2025.3647623",
-   "title": "FedGSE: Gradient-Based Submodel Extraction for Resource-Constrained Federated Learning",
-   "authors": [
-    "Genlang Chen",
-    "Yabo Jia",
-    "Haozhao Wang",
-    "Chaoyi Pang",
-    "Wenchao Xu"
-   ],
-   "abstract": "Federated Learning (FL) has emerged as a pivotal paradigm for multi-client collaborative learning, primarily due to its inherent capability to safeguard privacy. Nonetheless, the heterogeneity among FL clients, characterized by their disparate resource capabilities and not independent and identical (NonIID) local datasets, presents a significant challenge. Specifically, low-resource clients, such as edge devices, grapple with the inadequacy to accommodate the entire model parameter set for training purposes. To mitigate this issue, preceding research has ventured into devising methodologies that entail extracting sub-models from the overarching global model, tailored to the specific communication, computational, and memory constraints of individual clients. Despite these advancements, prevailing sub-model extraction techniques, which predominantly hinge on pre-established rules, overlook a crucial factor: the impact of NonIID local data on the trajectory of neuron update dynamics. This oversight can amplify discrepancies between the practical local updates inferred by the sub-model and those anticipated via the entire model, thereby undermining overall performance. In this paper, we introduceFedGSE, an innovative Gradient-based Neuron Selection methodology designed explicitly for FL environments. This methodology aims to curate sub-models that significantly reduce discrepancies in local updates, enhancing alignment with the global model's learning trajectory. Central to theFedGSEapproach is a sophisticated algorithm that handpicks critical neurons for sub-model construction. These neurons are identified through their pronounced gradient magnitudes, resulting from the training of the global model on a dataset mirroring the client's data distribution. Consequently, the sub-model's induced local gradient updates closely emulate those derived from directly training the client's data on the full global model, fostering enhanced alignment and performance. Extensive experiments over diverse datasets and tasks demonstrate the superiority ofFedGSEover existing baselines.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Mobile Computing",
-   "dois": [
-    "10.1109/tmc.2025.3647623"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmc.2025.3647623"
-   },
-   "added": "2026-11-16T19:41+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tifs.2025.3648192",
-   "title": "Unfairness Attack and Unified Provable Defense on AI-Powered Internet of Energy",
-   "authors": [
-    "Hua Ma",
-    "Ruoxi Sun",
-    "Xin Yuan",
-    "Minhui Xue",
-    "Yansong Gao",
-    "Surya Nepal",
-    "Xingliang Yuan",
-    "Carsten Rudolph",
-    "Ling Liu"
-   ],
-   "abstract": "The critical energy infrastructure is undergoing two significant transformations: the rapid increase in renewable distributed energy resources (DER) and the digitalization of the energy sector, collectively shaping what is known as the Internet of Energy (IoE). Artificial intelligence (AI) has become a widely adopted tool for effectively allocating energy and managing sector-related resources, where ensuring fairness is essential. While inherent unfairness in AI systems is well acknowledged, little attention has been given to evaluating this unfairness and its real-world implications within the context of the IoE. In this study, we take a first step to elucidate the unfairness in AI-powered IoE systems induced by malicious users. We introduce Unfairness Score (UScore), a novel metric designed to evaluate the unfairness of machine learning models in real-world IoE scenarios. We then extensively evaluate unfairness attacks using three IoE tabular datasets, demonstrating that AI model fairness can be compromised through data poisoning, whether in centralized learning (CL) or federated learning (FL) settings. Notably, such compromises can occur when malicious users tamper with only a small subset of the data they control. Finally, we propose a novel approach that unifies fairness and differential privacy (DP) by leveraging DP as a provable defense mechanism. This approach provides a universally applicable solution to unfairness attacks, regardless of whether the learning tasks are classification or regression, and is effective in both FL and CL settings. Our contributions represent a significant step in addressing unfairness and privacy concerns in AI-powered IoE systems.",
-   "published": "2025-12-24",
-   "venue": "IEEE Transactions on Information Forensics and Security",
-   "dois": [
-    "10.1109/tifs.2025.3648192"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tifs.2025.3648192"
-   },
-   "added": "2026-11-16T19:41+00:00",
    "fl": true,
    "tab": "ieee-tx",
    "graph": false
