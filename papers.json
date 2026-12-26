@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:56+00:00",
+ "updated": "2026-12-26T13:15+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -168,7 +168,7 @@
   "10.1109/tii.2026.3652802": "2026-12-02",
   "10.1109/tccn.2026.3661503": "2026-12-02",
   "10.1109/tcss.2025.3648193": "2026-12-02",
-  "10.1109/tii.2026.3677043": "2026-12-18",
+  "10.1109/tii.2026.3677043": "2026-12-26",
   "10.1109/tce.2026.3689383": "2026-12-02",
   "10.1109/tce.2026.3702941": "2026-11-24",
   "10.1109/tcc.2026.3680955": "2026-11-24",
@@ -177,12 +177,12 @@
   "10.1109/tccn.2026.3661495": "2026-12-02",
   "10.1109/tnsm.2026.3682080": "2026-11-24",
   "10.1109/tnsm.2026.3682129": "2026-11-24",
-  "10.1109/tce.2026.3682624": "2026-12-18",
-  "10.1109/tce.2026.3685994": "2026-12-18",
-  "10.1109/tdsc.2026.3687550": "2026-12-18",
+  "10.1109/tce.2026.3682624": "2026-12-26",
+  "10.1109/tce.2026.3685994": "2026-12-26",
+  "10.1109/tdsc.2026.3687550": "2026-12-26",
   "10.1109/tdsc.2026.3689563": "2026-12-02",
   "10.1109/tmm.2026.3689434": "2026-12-02",
-  "10.1109/tcsvt.2026.3689071": "2026-12-18",
+  "10.1109/tcsvt.2026.3689071": "2026-12-26",
   "10.1109/tvt.2026.3691127": "2026-11-24",
   "10.1109/tce.2026.3691084": "2026-11-24",
   "10.1109/tce.2026.3692584": "2026-11-24",
@@ -190,10 +190,10 @@
   "10.1109/tce.2026.3714278": "2026-11-24",
   "10.1109/tnse.2026.3718246": "2026-11-24",
   "10.1109/tccn.2026.3721525": "2026-11-24",
-  "10.1109/tii.2026.3725687": "2026-12-18",
-  "10.1109/tsc.2026.3746696": "2026-12-18",
-  "10.1109/tnsm.2026.3750310": "2026-12-18",
-  "10.1109/tdsc.2026.3753491": "2026-12-18",
+  "10.1109/tii.2026.3725687": "2026-12-26",
+  "10.1109/tsc.2026.3746696": "2026-12-26",
+  "10.1109/tnsm.2026.3750310": "2026-12-26",
+  "10.1109/tdsc.2026.3753491": "2026-12-26",
   "10.1109/tmc.2026.3688489": "2026-12-02",
   "10.1109/tmc.2026.3656974": "2026-12-02",
   "10.1109/tmc.2026.3656452": "2026-12-02",
@@ -202,7 +202,7 @@
   "10.1109/tifs.2026.3688943": "2026-12-02",
   "10.1109/tmc.2026.3688468": "2026-12-02",
   "10.1109/tkde.2026.3692681": "2026-11-24",
-  "10.1109/tmc.2026.3752824": "2026-12-18",
+  "10.1109/tmc.2026.3752824": "2026-12-26",
   "10.1109/tmc.2026.3683093": "2026-11-24",
   "10.1109/tifs.2026.3675464": "2026-11-24",
   "10.1109/tkde.2026.3689321": "2026-12-02",
@@ -265,8 +265,8 @@
   "10.1145/3799682.3840864": "2026-11-16",
   "10.1145/3799682.3840868": "2026-11-16",
   "10.1145/3799682.3840870": "2026-11-16",
-  "10.1145/3799682.3841141": "2026-12-18",
-  "10.1145/3799682.3841150": "2026-12-18",
+  "10.1145/3799682.3841141": "2026-12-26",
+  "10.1145/3799682.3841150": "2026-12-26",
   "10.1145/3799682.3841156": "2026-11-16",
   "10.1145/3767308.3836338": "2026-11-16",
   "10.1145/3767308.3836577": "2026-11-16",
@@ -283,7 +283,7 @@
   "10.1145/3767308.3835286": "2026-11-16",
   "10.1145/3767308.3835291": "2026-11-16",
   "10.1145/3767308.3835464": "2026-11-16",
-  "10.1145/3767308.3835496": "2026-12-18",
+  "10.1145/3767308.3835496": "2026-12-26",
   "10.1145/3767308.3835427": "2026-11-16",
   "10.1145/3767308.3835608": "2026-11-16",
   "10.1145/3767308.3835615": "2026-11-16",
@@ -292,7 +292,7 @@
   "10.1145/3767308.3835658": "2026-11-16",
   "10.1145/3767308.3835563": "2026-11-16",
   "10.1145/3830454.3846424": "2026-11-16",
-  "10.1145/3830454.3846547": "2026-12-18",
+  "10.1145/3830454.3846547": "2026-12-26",
   "10.1145/3830454.3846666": "2026-11-16",
   "10.1145/3767308.3835560": "2026-11-16",
   "10.1145/3767308.3835918": "2026-12-10",
@@ -1179,7 +1179,9 @@
   "10.1109/tkde.2026.3767843": "2026-12-25",
   "10.1109/tevc.2026.3767253": "2026-12-25",
   "10.1109/tmc.2026.3767687": "2026-12-25",
-  "10.1109/tits.2026.3743263": "2026-12-25"
+  "10.1109/tits.2026.3743263": "2026-12-25",
+  "10.1109/tai.2026.3768119": "2026-12-26",
+  "10.1109/tdsc.2026.3768252": "2026-12-26"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -1298,9 +1300,59 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-25",
+ "crossref_created": "2026-12-26",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1109/tai.2026.3768119",
+   "title": "BLEND: Backdoor Learning via Ambiguity-DrivEN Triggers with Durable Persistence in Federated Learning",
+   "authors": [
+    "Hichem Faraoun",
+    "Kassem Kallas",
+    "Mehdi Ben-Ghali",
+    "Gouenou Coatrieux",
+    "Reda Bellafqira"
+   ],
+   "abstract": "",
+   "published": "2026-12-25",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Artificial Intelligence",
+   "dois": [
+    "10.1109/tai.2026.3768119"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tai.2026.3768119"
+   },
+   "added": "2026-12-26T13:15+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tdsc.2026.3768252",
+   "title": "Classifier-Wise Backdoor Defense Enhanced with Global Knowledge for Model-Heterogeneous Federated Learning",
+   "authors": [
+    "Yifeng Jiang",
+    "Ying Wang",
+    "Weiwen Zhang",
+    "Chan-Tong Lam",
+    "Xiaochen Yuan"
+   ],
+   "abstract": "",
+   "published": "2026-12-25",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Dependable and Secure Computing",
+   "dois": [
+    "10.1109/tdsc.2026.3768252"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tdsc.2026.3768252"
+   },
+   "added": "2026-12-26T13:15+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
   {
    "id": "arxiv:2612.40349",
    "title": "Graphs Gossip: Structural Privacy Leakage in Federated Graph Neural Networks",
@@ -13957,7 +14009,7 @@
     "Zhongyun Hua",
     "Haibo Hu"
    ],
-   "abstract": "",
+   "abstract": "Graphs are widely used in modeling and capturing the relationships among different entities in various applications, and graph neural networks (GNNs) have recently emerged as a powerful tool for graph analytics. In many practical scenarios (like banking systems, healthcare applications, or recommendation systems), federated graphs arise, where a graph is distributed across multiple clients and each client only holds a subgraph of the global graph. Directly collecting these subgraphs for GNN training, however, will compromise the graph data privacy of individual clients. This makes it imperative to bring graph data privacy assurance into the process of training GNNs over federated graphs. In this paper, we present G-Fence, a new system framework for secure, efficient, and differentially private GNN training over federated graphs. At the core of G-Fence is a new utility-preserving and communication-efficient distributed GNN training paradigm, which outperforms existing federated graph learning paradigms by avoiding the frequent sharing of node embeddings in the iterative training process. Under this new paradigm, we develop customized techniques---such as sparsity-aware privacy-preserving subgraph topology sharing and lightweight secure noise sampling---to enable communication-efficient training of GNNs over federated graphs, while protecting individual subgraphs as well as rendering the trained GNN model with edge-level differential privacy (DP) guarantees. We also devise a series of lightweight integrity assurance mechanisms to harden the security of G-Fence, further achieving robustness against a malicious server with marginal overheads. Extensive experiments demonstrate the promising performance of G-Fence. Meanwhile, G-Fence achieves model utility close to that of the state-of-the-art centralized differentially private GNN training framework.",
    "published": "2026-11-14",
    "venue": "CCS",
    "dois": [
@@ -18245,7 +18297,7 @@
     "Jianyong Chen",
     "Laizhong Cui"
    ],
-   "abstract": "",
+   "abstract": "Federated recommendation preserves user privacy by keeping interaction data on local clients, but this decentralization limits direct access to cross-user collaborative signals. Existing graph-based federated recommendation methods attempt to recover such signals by constructing client relation graphs. However, our empirical analysis shows that under a temporally faithful evaluation protocol, in which negative sampling and candidate construction are restricted to information available at the recommendation cutoff, client relations constructed by existing graph-based methods can become increasingly unreliable in practice. Consequently, clients may collaborate with mismatched neighbors, thereby introducing harmful collaborative signals and causing negative transfer. To address this problem, we propose FedTGC , a trajectory-guided graph collaboration framework for reliable federated recommendation. FedTGC represents each client by its local item embedding update trajectory, constructs a dynamic client relation graph from compact trajectory descriptors, and adaptively personalizes the calibration of collaboration strength across clients. This design enables effective knowledge sharing among similar clients. Extensive experiments on five real-world datasets show that FedTGC consistently outperforms representative federated recommendation baselines under the Honest Setting. Further analyses reveal that the commonly adopted Original Setting can substantially overestimate recommendation performance, highlighting the importance of temporally faithful evaluation and validating the effectiveness of trajectory-guided collaboration. The source code is available at https://github.com/Charleston77/FedTGC.",
    "published": "2026-11-06",
    "venue": "CIKM",
    "dois": [
@@ -18272,7 +18324,7 @@
     "Jieyuan Sun",
     "Xianxian Li"
    ],
-   "abstract": "",
+   "abstract": "Multimodal federated prompt learning provides a parameter-efficient pathway for adapting vision-language models in privacy-sensitive scenarios. However, most existing methods assume that client-side labels are reliable, making it difficult to suppress the propagation of noise-corrupted prompt updates during global aggregation and consequently impairing cross-modal semantic alignment and generalization performance. To address this issue, we propose FedRGP, a robust global-consensus prompting framework for federated vision-language adaptation with noisy labels. By taking the global-consensus prompt as a cross-modal semantic anchor, this framework establishes a noise-resistant prompt collaboration mechanism that integrates sample reliability estimation, dual-stream prompt decoupling, and purified aggregation of the clean prompt stream, thereby suppressing the contamination of shared prompts by label noise at both the local optimization and global aggregation levels. Furthermore, to mitigate the risk that the local clean prompt stream drifts toward the local noisy distribution, we further construct a global-consensus alignment constraint mechanism to enhance the consistency between local clean semantics and the globally shared view. In multi-random-seed experiments on seven datasets, FedRGP achieves an average improvement of 2.99 percentage points over the strongest baseline, and further enlarges the average advantage to 5.44 percentage points under the high-noise condition of 60%. The anonymized source code is available at: https://github.com/liaojiangmai/FedRGP.",
    "published": "2026-11-06",
    "venue": "CIKM",
    "dois": [
@@ -31231,154 +31283,6 @@
    "fl": true,
    "tab": "preprint",
    "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.32323",
-   "title": "FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for Depth Super-Resolution",
-   "authors": [
-    "Zhengxue Wang",
-    "Zhiqiang Yan",
-    "Yuan Wu",
-    "Guangwei Gao",
-    "Xiang Li",
-    "Jian Yang"
-   ],
-   "abstract": "We introduce FoundDSR, a generalizable foundation model for robust depth reconstruction across unseen data distributions using RGB-D pairs. FoundDSR begins with a guided 2D Gaussian Splatting strategy to model depth representations with Gaussian primitives. This strategy employs high-resolution RGB as prompts to optimize the Gaussian parameters, thereby encouraging each Gaussian primitive to anisotropically deform along high-frequency structural directions. The resulting Gaussian-upsampled representations are then mapped to high-resolution depth through an effective depth reconstruction branch. Furthermore, to mitigate training instability and bias toward dominant sources caused by distribution gaps in large-scale heterogeneous data, we introduce heterogeneous federated learning that allocates each data source to an independent client for local optimization and global aggregation. This design effectively endows FoundDSR with stable scalability to diverse and large-scale training data. Extensive zero-shot evaluations on synthetic, real-world, arbitrary-scale, and noisy conditions demonstrate that FoundDSR consistently outperforms existing state-of-the-art approaches, confirming its strong robustness and generalization to unknown scenes.",
-   "published": "2026-09-26",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.32323"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.32323",
-    "PDF": "https://arxiv.org/pdf/2609.32323"
-   },
-   "added": "2026-09-26",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.32573",
-   "title": "Trapped by Their Own Rollouts: Understanding Aggregation--Rollout Feedback in Federated On-Policy Distillation",
-   "authors": [
-    "Jinqian Chen",
-    "Jihua Zhu",
-    "Chang Liu"
-   ],
-   "abstract": "On-policy distillation (OPD) is a promising approach to language-model adaptation, aligning teacher supervision with the student's own generated trajectories. When adaptation prompts are distributed across clients, can this process benefit from federated collaboration? We study federated OPD and find that substantial collaboration gains can be obscured by learning-rate sensitivity: FedAvg can perform no better than independent local training at a small learning rate, yet recover a clear advantage at a larger rate. We explain this phenomenon through the student's dual role as learner and generator of future training data. An aggregation-induced optimization lag can delay access to useful teacher supervision, which in turn slows subsequent learning. Our theory establishes this aggregation--rollout feedback in a solvable model with a common optimum and stable updates, and identifies two coupled roles of learning rate: learning from current supervision and reaching future supervision. Guided by this analysis, we propose FedTOPS (Federated Teacher-guided On-Policy Scaling), which reuses teacher feedback on current trajectories to adapt the FedAvg update magnitude under clientwise predictive-change constraints. Across six mathematical reasoning benchmarks, FedTOPS improves macro Avg@8 over FedAvg by 4.56--14.57 percentage points across the evaluated student models and local learning rates.",
-   "published": "2026-09-26",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.32573"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.32573",
-    "PDF": "https://arxiv.org/pdf/2609.32573"
-   },
-   "added": "2026-09-26",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.32239",
-   "title": "Federated Subspace Guided Vision-Language-Action Policy Distillation for Non-IID Multi-Robot Manipulation",
-   "authors": [
-    "Biprodip Pal",
-    "Kaushik Roy",
-    "Yanming Zhu",
-    "Brendan Tidd",
-    "Alan Wee\u2010Chung Liew",
-    "Peyman Moghadam"
-   ],
-   "abstract": "Federated learning offers a natural way for multiple robots to jointly improve manipulation policies without requiring centralized access to training demonstrations. However, non-IID task and environment distributions can induce representation drift and mutually incompatible robot-policy updates, making naive parameter aggregation destructive. We present FedDRMan, a federated subspace-guided distillation framework for heterogeneous robot manipulation. At each communication round, the server model provides a frozen teacher for local behavior cloning, while low-rank multimodal subspace and action-distribution distillation preserve globally useful representation geometry and policy behavior. To address heterogeneous aggregation, FedDRMan groups clients by update compatibility and maintains a persistent model for each cluster. The server then spectrally rebalances each compatible aggregate to mitigate attenuation of weaker task-relevant robot-policy update directions. Extensive experiments on LIBERO across diverse non-IID settings, heterogeneity levels, client participation variation, together with ablations and aggregation analyses, show that FedDRMan substantially improves knowledge transfer and consistently outperforms strong federated baselines achieving a peak mean success rate of 80.7%, 11.6 percentage points above the strongest evaluated federated baseline.",
-   "published": "2026-09-26",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.32239"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.32239",
-    "PDF": "https://arxiv.org/pdf/2609.32239"
-   },
-   "added": "2026-09-26",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.32132",
-   "title": "Latency-Aware Client Assignment for Parallel Split Learning With Global Sampling",
-   "authors": [
-    "Mohammad Kohankhaki",
-    "Valentin Rentschler",
-    "Anke Schmeink"
-   ],
-   "abstract": "In cross-silo split learning, Parallel Split Learning with Global Sampling forms representative pooled batches when class distributions differ across clients, but ignores client delay when several clients can supply the same class. We introduce Latency Budgeted Parallel Split Learning with Global Sampling, which separates each pooled batch's integer class target from the choice of clients that supply its examples. The flow variant formulates this assignment as an integral network-flow problem and minimizes modeled client-side completion time for the current target. The fast variant uses a greedy next-completion rule to reduce schedule-construction cost. Both preserve the target stream and use every local example once per epoch. A planning rule selects between the variants while accounting for the cost of constructing both candidate schedules. On CIFAR-10, the flow variant reduces modeled training time by 6.75%, with a 0.30 percentage-point decrease in final accuracy. On Tiny ImageNet with 20 candidate classes per client, the fast variant reduces modeled time by 16.87% and reaches all four validation targets earlier than the latency-unaware baseline. Across 405 schedule comparisons, the planning rule stays within 2% of the lower realized cost in 96.54% of cases. In our evaluation, latency-aware provider assignment reduces modeled training time without changing the prescribed class targets, while the preferred variant depends on whether assignment savings outweigh schedule-construction overhead.",
-   "published": "2026-09-26",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.32132"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.32132",
-    "PDF": "https://arxiv.org/pdf/2609.32132"
-   },
-   "added": "2026-09-26",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.33004",
-   "title": "On the Usage of Verifiable Credentials in Privacy-Preserving Federated Analytics",
-   "authors": [
-    "Andreea-Elena Dr\u0103gnoiu",
-    "Ruxandra F. Olimid"
-   ],
-   "abstract": "Privacy-Preserving Federated Analytics enables multiple nodes to collaboratively derive statistical insights without exchanging raw data. However, ensuring node authenticity and data validation (avoiding concerns such as identity tracking, data linkage, or data leakage) remain fundamental challenges. This paper offers some insights into the feasibility of defining an authenticated, integrity-preserving data model by coupling FPPA with Verifiable Credentials defined within the Self-Sovereign Identity framework.",
-   "published": "2026-09-26",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.33004"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.33004",
-    "PDF": "https://arxiv.org/pdf/2609.33004"
-   },
-   "added": "2026-09-26",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-77924-z",
-   "title": "SpaCEy links spatial tissue patterns to clinical outcomes using explainable graph neural networks",
-   "authors": [
-    "Ahmet S\u00fcreyya Rifaio\u011flu",
-    "Egle Helene Ervin",
-    "Ahmet Sar\u0131g\u00fcn",
-    "Deniz Germen",
-    "Bernd Bodenmiller",
-    "Jovan Tanevski",
-    "Julio S\u00e1ez-Rodr\u00edguez"
-   ],
-   "abstract": "Abstract Tissues are complex ecosystems organised in space, and alterations in this organisation underpin multiple diseases. Spatial omics enables molecular profiling of tissue organisation, but linking these patterns to clinical outcomes remains challenging. We present SpaCEy ( Spa tial C linical E xplainabilit y ), an explainable graph neural network that identifies tissue patterns predictive of clinical outcomes in spatial proteomics datasets. SpaCEy models tissues as spatial graphs from molecular marker expression, without using predefined cell-type labels or anatomical regions as model inputs. Its embeddings capture intercellular relationships and molecular dependencies for predicting overall survival and disease progression. An integrated explainer identifies recurring spatial patterns and coordinated marker expression relevant to model predictions. Applied to a spatial proteomic lung cancer cohort, SpaCEy identifies spatial and protein-expression patterns associated with disease progression. Across multiple breast cancer proteomic datasets, it stratifies patients by overall survival, both across and within established clinical subtypes, and highlights protein markers underlying this stratification.",
-   "published": "2026-09-26",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-77924-z"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-77924-z",
-    "PDF": "https://www.nature.com/articles/s41467-026-77924-z.pdf"
-   },
-   "added": "2026-09-26",
-   "score": 8,
-   "fl": false,
-   "tab": "nature",
-   "graph": true
   },
   {
    "id": "10.1109/tdsc.2026.3737783",
@@ -73495,82 +73399,6 @@
     "Publisher": "https://doi.org/10.1109/tmi.2025.3648788"
    },
    "added": "2026-11-16T19:41+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tce.2025.3647809",
-   "title": "Federated Blockchain-Based Resilient Identity Management for Securing Consumer Vehicular Networks",
-   "authors": [
-    "Sandeep Srivastava",
-    "Deepshikha Agarwal",
-    "Brijesh Kumar Chaurasia",
-    "Vishal Krishna Singh",
-    "Rajkumar Singh Rathore",
-    "Weiwei Jiang"
-   ],
-   "abstract": "Connected vehicles rely heavily on mobile vehicular networks and centralized cloud infrastructures for data handling. These networks contain not only environmental information but also sensitive data such as passenger identities, routes, origins, and destinations, making them prone to various cyber threats. Existing authentication mechanisms are predominantly centralized and cloud-based, which introduces significant vulnerabilities, including high latency, single points of failure, and exposure to denial-of-service attacks, man-in-the-middle intrusions, and data breaches. Moreover, the real-time nature of vehicular data sharing exacerbates these risks. Conventional centralized architectures typically depend on a single trusted authority for vehicle authentication and data integrity validation, which further increases susceptibility to unauthorized access, data tampering, and system disruption. To address these limitations, this work proposes a novel distributed blockchain-based authentication mechanism for Internet of Vehicles and autonomous vehicles. The proposed approach leverages decentralized identifiers and verifiable credentials to securely authenticate vehicles within a decentralized network. Extensive experimental evaluations assess the system\u2019s performance across multiple parameters, including latency, trust, and resilience to attacks. Comparative analysis demonstrates a significant improvement in trustworthiness and authenticity, validating the effectiveness of the proposed method.",
-   "published": "2025-12-25",
-   "venue": "IEEE Transactions on Consumer Electronics",
-   "dois": [
-    "10.1109/tce.2025.3647809"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tce.2025.3647809",
-    "PDF": "https://repository.essex.ac.uk/42456/1/Final_Version.pdf"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tnsm.2025.3648449",
-   "title": "OptiFog: A Framework to Optimize the Placement of Microservices in Fog Scenarios",
-   "authors": [
-    "Claudia Canali",
-    "Giuseppe Modica",
-    "Francesco Faenza",
-    "Luca Foschini",
-    "Riccardo Lancellotti",
-    "Domenico Scotece"
-   ],
-   "abstract": "The Fog computing paradigm makes use of dispersed, diverse, and resource-limited devices located at the network edge to effectively implement Internet of Things (IoT) application services that demand low latency and substantial bandwidth. At the same time, the adoption of microservice-based architectures in the IoT domain is on the rise due to their ability to align with the swift evolution and deployment demands of highly dynamic IoT applications and to elastically scale to fulfill load demands. In complex environments like Fog federations, characterized by highly heterogeneous computing and networking resources, the effective allocation of microservices to available nodes, while ensuring compliance with required Quality of Service (QoS) constraints, represents a significant challenge. In this paper, we present the design and implementation of OptiFog, a comprehensive framework that enables users to model, simulate, and validate microservice placement solutions within a realistic testbed environment. Compared to state-of-the-art approaches, OptiFog offers developers a controlled environment for experimenting with placement solutions while providing the assurance that the resulting deployments will meet the targeted QoS requirements in real-world scenarios, specifically in terms of service execution time and energy consumption of Fog nodes. To demonstrate the feasibility of the proposed approach, we implemented and evaluated a representative use case, involving both sub-optimal and optimal microservice placement, and utilizing real-world microservices drawn from the IoT domain.",
-   "published": "2025-12-25",
-   "venue": "IEEE Transactions on Network and Service Management",
-   "dois": [
-    "10.1109/tnsm.2025.3648449"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnsm.2025.3648449",
-    "PDF": "https://doi.org/10.1109/tnsm.2025.3648449"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false
-  },
-  {
-   "id": "10.1109/tifs.2025.3648540",
-   "title": "SSAA: Secure Semi-Asynchronous Aggregation for Decentralized Federated Learning on Heterogeneous Devices",
-   "authors": [
-    "Ling Li",
-    "Cheng Guo",
-    "Xinyu Tang",
-    "Kim-Kwang Raymond Choo",
-    "Yining Liu"
-   ],
-   "abstract": "Decentralized federated learning (DFL) has been widely used in edge computing and Internet of Things (IoT) settings with many devices. However, the heterogeneity of devices (e.g., varying computational capacity, stability, security requirements) can impact the performance of DFL applications. Our proposed SSAA, a secure aggregation scheme for DFL on heterogeneous devices, presented in this paper is designed to improve the efficiency of DFL while preserving privacy. Specifically, SSAA accelerates aggregation by synchronously coupling aggregation device-set formation with aggregation computation, and can cope with device availability and performance variability to maintain stable and efficient aggregation. By extending homomorphic encryption to support cross-round ciphertext continuity, SSAA enables reliable and secure decryption under large-scale dropouts in the original aggregation set, making it practical for dynamic DFL environments. In addition, we prove that SSAA is semi-honestly secure and resistant to device collusion attacks \u2013 fundamental security requirements for applications involving heterogeneous devices. We also implement SSAA and comprehensively evaluate its performance to demonstrate its practicability.",
-   "published": "2025-12-25",
-   "venue": "IEEE Transactions on Information Forensics and Security",
-   "dois": [
-    "10.1109/tifs.2025.3648540"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tifs.2025.3648540"
-   },
-   "added": "2026-11-16T19:07+00:00",
    "fl": true,
    "tab": "ieee-tx",
    "graph": false
