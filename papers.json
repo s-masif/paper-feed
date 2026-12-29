@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:49+00:00",
+ "updated": "2026-12-29T01:57+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -1181,7 +1181,10 @@
   "10.1109/tmc.2026.3767687": "2026-12-25",
   "10.1109/tits.2026.3743263": "2026-12-25",
   "10.1109/tai.2026.3768119": "2026-12-26",
-  "10.1109/tdsc.2026.3768252": "2026-12-26"
+  "10.1109/tdsc.2026.3768252": "2026-12-26",
+  "10.1109/tgrs.2026.3768546": "2026-12-29",
+  "10.1109/tpami.2026.3768699": "2026-12-29",
+  "10.1109/tsg.2026.3768873": "2026-12-29"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -1300,9 +1303,85 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-28",
+ "crossref_created": "2026-12-29",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1109/tgrs.2026.3768546",
+   "title": "Cross-Modal Semantic Prototype Refinement Federated Learning for Cross-Regional Multimodal Remote Sensing Classification",
+   "authors": [
+    "Chunhui Tan",
+    "Yu Lei",
+    "Nan Zhang",
+    "Shaohui Mei",
+    "Gwanggil Jeon",
+    "Jiao Shi"
+   ],
+   "abstract": "",
+   "published": "2026-12-28",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "dois": [
+    "10.1109/tgrs.2026.3768546"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tgrs.2026.3768546"
+   },
+   "added": "2026-12-29T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tpami.2026.3768699",
+   "title": "FedToM: Federated Multi-UAV Online Object Detection via Theory-of-Mind Based Reasoning",
+   "authors": [
+    "Tianshu Xiao",
+    "Liu Yang",
+    "Sichang Guo",
+    "Qilong Wang",
+    "Zixuan Qin",
+    "Qinghua Hu"
+   ],
+   "abstract": "",
+   "published": "2026-12-28",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "dois": [
+    "10.1109/tpami.2026.3768699"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tpami.2026.3768699"
+   },
+   "added": "2026-12-29T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tsg.2026.3768873",
+   "title": "Federated Multi-Agent Reinforcement Learning for Grid-Aware Electric Vehicle Charging Coordination",
+   "authors": [
+    "Abdul Malik",
+    "Saeed Mian Qaisar",
+    "Usman Haider",
+    "Fatima Khalid"
+   ],
+   "abstract": "",
+   "published": "2026-12-28",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Smart Grid",
+   "dois": [
+    "10.1109/tsg.2026.3768873"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tsg.2026.3768873"
+   },
+   "added": "2026-12-29T01:57+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
   {
    "id": "10.1109/tai.2026.3768119",
    "title": "BLEND: Backdoor Learning via Ambiguity-DrivEN Triggers with Durable Persistence in Federated Learning",
@@ -30455,240 +30534,6 @@
    "graph": false,
    "date_checked": true,
    "date_q": 2
-  },
-  {
-   "id": "10.48550/arxiv.2609.37033",
-   "title": "FedLAFP: Low-Rank Aggregation Meets Full-Rank Personalization in Federated Fine-Tuning",
-   "authors": [
-    "Mengjun Yi",
-    "\u987e\u6000\u5b89",
-    "Yu Ai",
-    "Furao Shen",
-    "Jian Zhao"
-   ],
-   "abstract": "Federated parameter-efficient fine-tuning enables clients to adapt pre-trained models without sharing raw data or communicating the full model, but statistical heterogeneity makes a single global adapter insufficient for personalized prediction. Existing personalized methods typically use the same low-rank structure for both shared and private adaptation, overlooking their distinct requirements for aggregation and personalization. We propose FedLAFP, a role-aware framework that couples a compact, globally aggregated LoRA branch with a client-private, full-rank-capable RandLoRA branch. The shared branch provides an efficient interface for transferring common knowledge, whereas the private branch combines fixed random low-rank bases with learned scaling coefficients to provide expressive client-specific adaptation without additional communication. Client- and layer-specific mixing coefficients jointly fuse the two branches, and only the shared LoRA parameters are exchanged. A controlled linear study supports this role assignment: LoRA yields more aligned client updates and lower aggregation error, while RandLoRA more accurately recovers client-specific residuals. Experiments across four visual recognition benchmarks show that FedLAFP consistently outperforms local-only and federated LoRA baselines, achieving an average personalized accuracy of $86.93\\%$ and exceeding the best baseline average by $1.30$ percentage points.",
-   "published": "2026-09-29",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.37033"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.37033",
-    "PDF": "https://arxiv.org/pdf/2609.37033"
-   },
-   "added": "2026-09-29",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.37582",
-   "title": "FedSocket: Recipient-Executable Knowledge Exchange for Heterogeneous Multimodal Federated Learning",
-   "authors": [
-    "Xinyuan Zhao"
-   ],
-   "abstract": "Federated knowledge must remain usable by recipients with different modalities, private architectures, and tasks. We present FedSocket, which makes recipient execution a design requirement of the exchanged model. A shared Q combines recipient-computable inputs, task-owned outputs, and ownership-aware aggregation, connecting heterogeneous private models through a common prediction interface. Private models teach local Q copies; the returned Q supports local learning and Joint inference, with only Q parameters and counts exchanged. Across six datasets, FedSocket improves missing-modality recipient accuracy over Local by 14.44 and 15.51 percentage points on MELD and UCF-51. Under matched inference capacity, Joint exceeds independent ensembles by 11.06 points in UCF-51 accuracy and 4.87 points in mean bidirectional Flickr30k R@1. Joint also improves over Q alone on all four heterogeneous endpoints, demonstrating the value of combining local and exchanged predictions. Teacher controls, sharing-path interventions, and component factorials identify the roles of supervision, sharing, and deployment. FedSocket makes exchanged knowledge directly usable from federated training to recipient inference.",
-   "published": "2026-09-29",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.37582"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.37582",
-    "PDF": "https://arxiv.org/pdf/2609.37582"
-   },
-   "added": "2026-09-29",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.36660",
-   "title": "Byzantine-Robust Federated Representation Learning",
-   "authors": [
-    "Leonardo F. Toso",
-    "James Anderson",
-    "Rafa\u00ebl Pinot",
-    "Nirupam Gupta"
-   ],
-   "abstract": "We study federated learning (FL) with adversarial clients, where the goal is to minimize the average loss of the honest (non-adversarial) clients without knowing their identity. Under heterogeneity, a single shared model parameter is statistically inappropriate: it cannot capture the distinct data-generating processes across clients, incurring an irreducible model-heterogeneity bias and severely limiting robustness to adversarial clients (a.k.a. Byzantine-robustness). We address this problem through representation learning, where each client learns a personalized linear head, while collaboratively estimating a shared nonlinear representation through Byzantine-robust aggregation. We demonstrate that the heterogeneity among honest representation gradients is controlled by the representation error and statistical errors that decay either with the number of data samples per client ($\u03c4$) or the number of iterations ($T$). In particular, our non-asymptotic parameter recovery error bound reveals three terms: (i) an initialization-dependent error that goes away with $T$, (ii) finite-sample noise terms that decreases with $\u03c4$ and the number of honest clients, and (iii) a stochastic gradient variance term that also reduces with $T$. Importantly, with no irreducible model-heterogeneity bias in our bounds. We extend the regression analysis to multiclass classification, and empirically validate it on CIFAR-10, FEMNIST, and School Exam Score datasets.",
-   "published": "2026-09-29",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.36660"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.36660",
-    "PDF": "https://arxiv.org/pdf/2609.36660"
-   },
-   "added": "2026-09-29",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.37011",
-   "title": "OPFL: Optimistic Verification of Federated Learning via Empirical Boundary",
-   "authors": [
-    "Hongxu Su",
-    "Jianzhu Yao",
-    "Xuechao Wang",
-    "Pramod Viswanath"
-   ],
-   "abstract": "Federated learning enables multiple clients to collaboratively train models without sharing their private data. However, the lack of visibility into local training makes it difficult to verify whether clients follow the prescribed training procedure or submit malicious updates, such as model poisoning. A natural approach is to replay client training for verification. However, privacy-preserving replay produces numerical results that cannot be directly matched with local client execution because the two run in different environments. We present OPFL, an optimistic verification framework for privacy-preserving federated learning. To protect data privacy, OPFL performs replay inside secure multi-party computation (MPC). Although gradients computed on MPC and local GPUs are not bitwise identical, we observe that their absolute differences are stable and bounded. OPFL therefore calibrates an empirical boundary offline and uses it to distinguish benign numerical deviations from malicious manipulation. To reduce the cost of expensive MPC replay, OPFL adopts optimistic verification by post auditing only sampled training steps. Experiments on LeNet, BERT, and Qwen show that the boundary generalizes across datasets, input lengths, and GPUs, while achieving $0$\\% ASR against model poisoning and PGD-based attacks. On a LeNet workload, at $p=0.01$, OPFL is approximately $98.6\\times$ faster than full MPC-based FL and $625.5\\times$ faster than ZK-based approach.",
-   "published": "2026-09-29",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.37011"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.37011",
-    "PDF": "https://arxiv.org/pdf/2609.37011"
-   },
-   "added": "2026-09-29",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.37367",
-   "title": "Backdoor Mitigation in Decentralized LLM Fine-Tuning",
-   "authors": [
-    "Sayan Biswas",
-    "Jade Garcia Bourr\u00e9e",
-    "Rachid Guerraoui",
-    "Maxime Jacovella",
-    "Anne-Marie Kermarrec",
-    "Sathwika Peechara",
-    "Martijn de Vos",
-    "Milos Vujasinovic"
-   ],
-   "abstract": "Decentralized large language model (LLM) fine-tuning lets organizations collaboratively train a shared LLM on data they cannot pool, without a central coordinator. In every round, each node exchanges a trainable adapter with its neighbors over a communication graph, and then aggregates them. This setting, however, is vulnerable to propagated backdoors, which is a hidden behavior that lets a model perform normally on clean inputs but produce an attacker-chosen output whenever a secret trigger appears. We show that a single node poisoning its own model can backdoor adapters of nodes that have never seen a poisoned example, making them refuse prompts that contain a secret trigger. We present Chorus, a decentralized mechanism that lets each node detect and reject backdoored adapters from its neighbors before aggregation, without requiring shared validation data or any knowledge of the attacker's trigger or target. Chorus judges each adapter by its behavior, using the receiver's own adapter as a trusted reference. Crucially, no node in Chorus judges adapters alone: the receivers of each adapter update probe it independently, pool their findings in the neighborhood, and vote to make a decision. So a backdoor that slips past one receiver is still caught by the others. We evaluate the effectiveness of Chorus using two instruction-tuning datasets and LLM architectures, and against a state-of-the-art baseline. Chorus cuts the average attack success rate (ASR) of the attacker's neighbors from 48-63% to at most 2.2%, within 0.6 percentage points of an omniscient oracle that knows the exact malicious nodes. Even the worst-affected honest node never exceeds 10% ASR, the same bound as the oracle, against up to 78% without defense. This all comes at a negligible communication overhead.",
-   "published": "2026-09-29",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.37367"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.37367",
-    "PDF": "https://arxiv.org/pdf/2609.37367"
-   },
-   "added": "2026-09-29",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.36986",
-   "title": "CF-LoRA: Decoupled Factor Aggregation and Adaptation-Aware Client Clustering for Federated LoRA Fine-Tuning",
-   "authors": [
-    "Mengjun Yi",
-    "Langxing Yang",
-    "Suhan Guo",
-    "Furao Shen",
-    "Jian Zhao"
-   ],
-   "abstract": "Federated LoRA fine-tuning enables parameter-efficient adaptation of pre-trained models without sharing private data, but suffers from two fundamental mismatches under heterogeneous client data: a structural aggregation mismatch caused by independently averaging LoRA factors, and a statistical collaboration mismatch caused by enforcing a single global adapter across divergent clients. To address these issues, we propose CF-LoRA, a clustered federated LoRA fine-tuning framework that combines decoupled factor aggregation with adaptation-aware client clustering. CF-LoRA first learns a globally shared $A$ factor while retaining personalized $B_i$ factors, then identifies clients with similar adaptation patterns based on the cosine similarity of their learned $B_i$ factors, and finally performs intra-cluster $B$-factor aggregation with a frozen $A$ factor. By decoupling LoRA factor aggregation, CF-LoRA preserves the low-rank structure and mitigates the structural aggregation mismatch, while adaptation-aware clustering promotes collaboration among clients with similar adaptation patterns and reduces negative transfer caused by statistical heterogeneity. Experiments on four language tasks and four vision datasets with RoBERTa and ViT show that CF-LoRA achieves the highest average accuracy in both modalities while communicating only one LoRA factor per optimization round.",
-   "published": "2026-09-29",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.36986"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.36986",
-    "PDF": "https://arxiv.org/pdf/2609.36986"
-   },
-   "added": "2026-09-29",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2609.37069",
-   "title": "Windowed and Quantized Group-Based ADMM for Distributed Optimization in Heterogeneous Edge Networks",
-   "authors": [
-    "Gaiguo Wei",
-    "Qingying Zhang",
-    "Heqiang Wang",
-    "Yu Zhang",
-    "Xiaoxiong Zhong"
-   ],
-   "abstract": "Distributed optimization in edge networks is constrained by heterogeneous client computing capabilities and limited communication resources. We propose the Windowed and Quantized Group-Based Alternating Direction Method of Multipliers (WQ-GADMM) to coordinate group updates under limited activation capacity and reduce communication costs. Clients are grouped by estimated computation time. Each window activates a limited number of groups per round, and the cloud updates the global model after all groups have updated once. The method quantizes both downlink and uplink model exchanges to reduce communication costs and allows bounded model staleness and inexact proximal local updates. For smooth nonconvex objectives, we establish an average squared Karush-Kuhn-Tucker residual bound under the stated assumptions and parameter conditions. The bound consists of a term that decreases with the iteration count and a quantization-dependent error term. Experiments on MNIST and CIFAR-10 show that 12-bit communication reduces communication volume and simulated wall-clock time while maintaining test accuracy comparable to full precision. The 12-bit configuration also maintains complete group coverage and achieves shorter mean group inter-completion gaps than the evaluated baselines.",
-   "published": "2026-09-29",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2609.37069"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2609.37069",
-    "PDF": "https://arxiv.org/pdf/2609.37069"
-   },
-   "added": "2026-09-29",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s41467-026-78118-3",
-   "title": "Generative design of high-fidelity microstructures using physics-aware machine learning",
-   "authors": [
-    "Weijie Liao",
-    "Kaidi Li",
-    "Bin Tang",
-    "Jiangkun Fan",
-    "Jun Wang",
-    "Xiangyi Xue",
-    "Jinshan Li",
-    "Ruihao Yuan"
-   ],
-   "abstract": "Generative models are increasingly being applied in materials science to enable materials design. However, generating out-of-distribution microstructures with high fidelity that satisfy multiple target properties remains a major challenge. Here, we present a physics-aware generative-optimization strategy for the inverse design of microstructures, guided by mutually exclusive properties. The approach integrates interfacial and crystallographic information directly into the loss function of surrogate models, together with introducing a latent-space sampling scheme that balances microstructural diversity with physical realizability. We demonstrate the framework using a small yet diverse alloy dataset comprising well-characterized microstructures and tensile stress-strain responses. By targeting strength-ductility synergy, the generated out-of-distribution microstructures exhibit substantially improved fidelity, particularly in their interfacial features. The produced microstructures are validated by crystal plasticity finite element simulations and experiments. We attribute the enhanced mechanical performance to the emergence of a bimodal grain-size morphology absent from the training data. Our results demonstrate a data-efficient strategy for high-fidelity microstructure design that leverages interfacial physics to achieve multiple properties synergy.",
-   "published": "2026-09-29",
-   "venue": "Nature Communications",
-   "dois": [
-    "10.1038/s41467-026-78118-3"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s41467-026-78118-3",
-    "PDF": "https://www.nature.com/articles/s41467-026-78118-3_reference.pdf"
-   },
-   "added": "2026-09-29",
-   "score": 8,
-   "fl": false,
-   "tab": "nature",
-   "graph": false
-  },
-  {
-   "id": "10.1038/s44387-026-00146-7",
-   "title": "L-MTSF: large-scale datasets for re-evaluating long-term multivariate time series forecasting",
-   "authors": [
-    "Hao Niu",
-    "Defu Cao",
-    "Guillaume Habault",
-    "Huy Quang Ung",
-    "Roberto Legaspi",
-    "Wen Ye",
-    "James Enouen",
-    "Masato Taya",
-    "Shinya Wada",
-    "Chihiro Ono",
-    "Atsunori Minamikawa",
-    "Yan Liu"
-   ],
-   "abstract": "Multivariate time series (MTS) are prevalent and play a critical role in sensor networks across diverse domains like transportation, environmental monitoring, and energy. Accurate long-term forecasting of these time series is essential for many tasks, such as resource planning and risk management, attracting increasing attention. Numerous models have been proposed, from Transformer-based architectures to linear models. However, most evaluations rely on widely used benchmark datasets that can be considered small-scale. This constraint may hinder models from revealing their true capabilities, especially for advanced models requiring more training data to capture intricate dependencies. This scarcity of large-scale datasets prevents researchers from comprehensively evaluating models and analyzing performance across different training data sizes. Motivated by this, we curate a collection of large-scale benchmark datasets, including extensions of two popular existing ones, enabling more representative, fair, and scalable evaluations. This paper provides detailed descriptions of our data curation, comprehensive analyses of dataset characteristics, and extensive experiments uncovering insights not observable on small-scale datasets. We believe this work will encourage greater attention toward data-centric perspectives in long-term MTS forecasting and support developing more robust and generalizable models.",
-   "published": "2026-09-29",
-   "venue": "npj Artificial Intelligence",
-   "dois": [
-    "10.1038/s44387-026-00146-7"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1038/s44387-026-00146-7",
-    "PDF": "https://www.nature.com/articles/s44387-026-00146-7_reference.pdf"
-   },
-   "score": 8,
-   "added": "2026-11-13T20:41+00:00",
-   "fl": false,
-   "tab": "nature",
-   "graph": false
   },
   {
    "id": "10.1109/tsp.2026.3738791",
