@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:02+00:00",
+ "updated": "2027-01-02T13:50+00:00",
  "conf_done": [
   "ICLR 2025",
   "ICLR 2026",
@@ -175,13 +175,9 @@
   "10.1109/tccn.2026.3661499": "2026-12-02",
   "10.1109/tits.2026.3655758": "2026-12-02",
   "10.1109/tccn.2026.3661495": "2026-12-02",
-  "10.1109/tnsm.2026.3682080": "2026-11-24",
-  "10.1109/tnsm.2026.3682129": "2026-11-24",
   "10.1109/tce.2026.3682624": "2026-12-26",
   "10.1109/tce.2026.3685994": "2026-12-26",
   "10.1109/tdsc.2026.3687550": "2026-12-26",
-  "10.1109/tdsc.2026.3689563": "2026-12-02",
-  "10.1109/tmm.2026.3689434": "2026-12-02",
   "10.1109/tcsvt.2026.3689071": "2026-12-26",
   "10.1109/tvt.2026.3691127": "2026-11-24",
   "10.1109/tce.2026.3691084": "2026-11-24",
@@ -394,25 +390,25 @@
   "10.1109/tifs.2026.3763661": "2026-12-16",
   "10.1109/tmc.2026.3764284": "2026-12-16",
   "10.1109/tnse.2026.3763675": "2026-12-16",
-  "10.1007/978-3-032-36987-1_34": "2026-12-25",
-  "10.1007/978-3-032-37035-8_18": "2026-12-25",
-  "10.1007/978-3-032-37098-3_15": "2026-12-25",
-  "10.1007/978-3-032-37189-8_18": "2026-12-25",
-  "10.1007/978-3-032-37196-6_17": "2026-12-25",
-  "10.1007/978-3-032-37196-6_8": "2026-12-25",
-  "10.1007/978-3-032-37225-3_33": "2026-12-25",
-  "10.1007/978-3-032-37235-2_27": "2026-12-25",
-  "10.1007/978-3-032-37258-1_12": "2026-12-25",
-  "10.1007/978-3-032-37356-4_13": "2026-12-25",
-  "10.1007/978-3-032-37369-4_10": "2026-12-25",
-  "10.1007/978-3-032-37393-9_9": "2026-12-25",
-  "10.1007/978-3-032-37432-5_26": "2026-12-25",
-  "10.1007/978-3-032-37461-5_18": "2026-12-25",
-  "10.1007/978-3-032-37464-6_34": "2026-12-25",
-  "10.1007/978-3-032-37574-2_17": "2026-12-25",
-  "10.1007/978-3-032-37595-7_14": "2026-12-25",
-  "10.1007/978-3-032-37627-5_17": "2026-12-25",
-  "10.1007/978-3-032-37627-5_7": "2026-12-25",
+  "10.1007/978-3-032-36987-1_34": "2027-01-02",
+  "10.1007/978-3-032-37035-8_18": "2027-01-02",
+  "10.1007/978-3-032-37098-3_15": "2027-01-02",
+  "10.1007/978-3-032-37189-8_18": "2027-01-02",
+  "10.1007/978-3-032-37196-6_17": "2027-01-02",
+  "10.1007/978-3-032-37196-6_8": "2027-01-02",
+  "10.1007/978-3-032-37225-3_33": "2027-01-02",
+  "10.1007/978-3-032-37235-2_27": "2027-01-02",
+  "10.1007/978-3-032-37258-1_12": "2027-01-02",
+  "10.1007/978-3-032-37356-4_13": "2027-01-02",
+  "10.1007/978-3-032-37369-4_10": "2027-01-02",
+  "10.1007/978-3-032-37393-9_9": "2027-01-02",
+  "10.1007/978-3-032-37432-5_26": "2027-01-02",
+  "10.1007/978-3-032-37461-5_18": "2027-01-02",
+  "10.1007/978-3-032-37464-6_34": "2027-01-02",
+  "10.1007/978-3-032-37574-2_17": "2027-01-02",
+  "10.1007/978-3-032-37595-7_14": "2027-01-02",
+  "10.1007/978-3-032-37627-5_17": "2027-01-02",
+  "10.1007/978-3-032-37627-5_7": "2027-01-02",
   "10.1109/icde65706.2026.00033": "2026-12-17",
   "10.1109/icde65706.2026.00044": "2026-12-17",
   "10.1109/icde65706.2026.00070": "2026-12-17",
@@ -462,7 +458,7 @@
   "10.1109/infocom59046.2026.11571665": "2026-12-17",
   "10.1109/infocom59046.2026.11571670": "2026-12-17",
   "10.1109/infocom59046.2026.11571672": "2026-12-17",
-  "10.1109/infocom59046.2026.11571676": "2026-12-25",
+  "10.1109/infocom59046.2026.11571676": "2027-01-02",
   "10.1109/infocom59046.2026.11571698": "2026-12-17",
   "10.1109/infocom59046.2026.11571699": "2026-12-17",
   "10.1109/infocom59046.2026.11571729": "2026-12-17",
@@ -505,7 +501,7 @@
   "10.1145/3770855.3817925": "2026-12-17",
   "10.1145/3770855.3818031": "2026-12-17",
   "10.1145/3770855.3818073": "2026-12-17",
-  "10.1145/3770855.3818124": "2026-12-25",
+  "10.1145/3770855.3818124": "2027-01-02",
   "10.1145/3770855.3818126": "2026-12-17",
   "10.1145/3770855.3818248": "2026-12-17",
   "10.1145/3770855.3818661": "2026-12-17",
@@ -533,24 +529,24 @@
   "10.1145/3774904.3792415": "2026-12-17",
   "10.1145/3774904.3792423": "2026-12-17",
   "10.1145/3774904.3792533": "2026-12-17",
-  "10.1145/3774904.3792546": "2026-12-25",
+  "10.1145/3774904.3792546": "2027-01-02",
   "10.1145/3774904.3792552": "2026-12-17",
   "10.1145/3774904.3792573": "2026-12-17",
   "10.1145/3774904.3792575": "2026-12-17",
   "10.1145/3774904.3792579": "2026-12-17",
-  "10.1145/3774904.3792604": "2026-12-25",
-  "10.1145/3774904.3792619": "2026-12-25",
-  "10.1145/3774904.3792626": "2026-12-25",
-  "10.1145/3774904.3792655": "2026-12-25",
-  "10.1145/3774904.3792663": "2026-12-25",
+  "10.1145/3774904.3792604": "2027-01-02",
+  "10.1145/3774904.3792619": "2027-01-02",
+  "10.1145/3774904.3792626": "2027-01-02",
+  "10.1145/3774904.3792655": "2027-01-02",
+  "10.1145/3774904.3792663": "2027-01-02",
   "10.1145/3774904.3792712": "2026-12-17",
   "10.1145/3774904.3792743": "2026-12-17",
-  "10.1145/3774904.3792897": "2026-12-25",
+  "10.1145/3774904.3792897": "2027-01-02",
   "10.1145/3774904.3792940": "2026-12-17",
   "10.1145/3774904.3792983": "2026-12-17",
   "10.1145/3774904.3792994": "2026-12-17",
   "10.1145/3774904.3793003": "2026-12-17",
-  "10.1145/3774904.3793009": "2026-12-25",
+  "10.1145/3774904.3793009": "2027-01-02",
   "10.1145/3802072": "2026-12-17",
   "10.1145/3802124": "2026-12-17",
   "10.1145/3805712.3808355": "2026-12-17",
@@ -702,7 +698,7 @@
   "10.24963/ijcai.2026/884": "2026-12-17",
   "10.24963/ijcai.2026/937": "2026-12-17",
   "10.1109/tcad.2026.3724455": "2026-12-17",
-  "10.1109/tcad.2026.3725525": "2026-12-25",
+  "10.1109/tcad.2026.3725525": "2027-01-02",
   "10.1109/tce.2026.3764438": "2026-12-17",
   "10.1109/tetc.2026.3762779": "2026-12-17",
   "10.1109/tdsc.2026.3764460": "2026-12-18",
@@ -784,7 +780,10 @@
   "10.1109/tcss.2026.3751696": "2026-12-30",
   "10.1109/tetci.2026.3765387": "2026-12-30",
   "10.1109/tmc.2026.3769564": "2026-12-31",
-  "10.1109/tdsc.2026.3769432": "2026-12-31"
+  "10.1109/tdsc.2026.3769432": "2026-12-31",
+  "10.1109/tsmc.2026.3766946": "2027-01-02",
+  "10.1109/tdsc.2026.3769861": "2027-01-02",
+  "10.1109/tmc.2026.3769894": "2027-01-02"
  },
  "ieee_xplore_checked": "2026-11-16",
  "ieee_swept_ids": [
@@ -903,7 +902,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2027-01-01",
+ "crossref_created": "2027-01-02",
  "crossref_version": 2,
  "papers": [
   {
@@ -928,6 +927,82 @@
    "added": "2027-01-01T15:02+00:00",
    "fl": true,
    "tab": "conf",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tsmc.2026.3766946",
+   "title": "Robust Asynchronous Federated Learning With Nonconvex Client Objective",
+   "authors": [
+    "Ali Forootani",
+    "Raffaele Iervolino"
+   ],
+   "abstract": "",
+   "published": "2027-01-01",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+   "dois": [
+    "10.1109/tsmc.2026.3766946"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tsmc.2026.3766946"
+   },
+   "added": "2027-01-02T13:50+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tdsc.2026.3769861",
+   "title": "Robust Federated Semi-Supervised Learning Against Adversarial Region-Imbalance NonIID With FedBalance",
+   "authors": [
+    "Qian Li",
+    "Di Wu",
+    "Chenhao Lin",
+    "Shuai Liu",
+    "Cong Wang",
+    "Qian Wang",
+    "Chao Shen"
+   ],
+   "abstract": "",
+   "published": "2027-01-01",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Dependable and Secure Computing",
+   "dois": [
+    "10.1109/tdsc.2026.3769861"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tdsc.2026.3769861"
+   },
+   "added": "2027-01-02T13:50+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
+   "graph": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3769894",
+   "title": "Curvature-Aware and Bandwidth-Adaptive Federated Fine-Tuning for Mobile-Edge Vision-Language-Action Models: A Subspace Orthogonalization Approach",
+   "authors": [
+    "Lin Li",
+    "Lixin Li",
+    "Wensheng Lin",
+    "Lechi Zhang",
+    "Luojun Huang",
+    "Wei Chen",
+    "Zhu Han"
+   ],
+   "abstract": "",
+   "published": "2027-01-01",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3769894"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3769894"
+   },
+   "added": "2027-01-02T13:50+00:00",
+   "fl": true,
+   "tab": "ieee-tx",
    "graph": false
   },
   {
@@ -29415,134 +29490,6 @@
     "PDF": "https://arxiv.org/pdf/2610.05279"
    },
    "added": "2026-10-04",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2610.04718",
-   "title": "Learning OTA: A Unified Framework for Edge Sensing, Computation, and Communication",
-   "authors": [
-    "Mehdi Karbalayghareh",
-    "David J. Love",
-    "Christopher G. Brinton"
-   ],
-   "abstract": "Most federated learning (FL) studies implicitly assume that training data is readily available at participating edge devices. In practice, this data must first be acquired through heterogeneous sensors with potentially different measurement modalities, and the quality and cost of this acquisition process can directly affect the learning performance. This dependence creates a coupled relationship among sensing, computation, and communication, necessitating a system model that captures their joint effect on resource efficiency and learning accuracy. This paper develops such a unified treatment for an over-the-air (OTA) FL system in which each device configures its sensing modality, power, resolution, and sample size, with aggregations conducted OTA at the server. We derive models for sensing noise, energy consumption, latency, and OTA aggregation distortion, and establish a non-convex convergence bound quantifying how these factors influence the global model trajectory. Guided by this analysis, we formulate a per-round optimization that balances energy, latency, and learning quality under physical device constraints. The resulting mixed optimization is addressed through an alternating procedure with closed-form and one-dimensional updates for continuous variables and a lightweight discrete search. Numerical experiments corroborate the advantage of jointly optimizing sensing, computation, and communication decisions.",
-   "published": "2026-10-03",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2610.04718"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2610.04718",
-    "PDF": "https://arxiv.org/pdf/2610.04718"
-   },
-   "added": "2026-10-03",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2610.04671",
-   "title": "Asking the Crowd the Right Question: Bias-Cancelling Weights for Federated Learning",
-   "authors": [
-    "Ilya Alekseevich Kuruzov",
-    "Dmitrii Vishovan",
-    "Kirill Novoselov",
-    "Yuriy  V. Dorn",
-    "Darina Dvinskikh",
-    "Alexander  Vladimirovich Gasnikov"
-   ],
-   "abstract": "A federated objective is a weighted sum of client risks, and the weights are almost always fixed in advance. We treat them instead as the only instrument of a wisdom-of-crowds mechanism: clients are noisy views of one truth, each seeing it through an independent distortion that is unbiased across the crowd. That the optimal weights are inversely proportional to the clients' error energies is classical; we begin at the question that answer presupposes, which energies belong there and whether a crowd can recover them from itself. Excess risk on the truth is of the exact order of the aggregate bias energy, so no optimizer can repair a bad weight vector; the truth itself is identifiable only up to a linear tilt, so subtracting estimated client biases provably reproduces uniform weighting. The expected per-client second moments, however, are exactly identified from the law of the crowd's disagreement by a well-conditioned linear inversion, a step random-effects meta-analysis cannot take because a source reports once; their realized counterparts are estimable up to an incoherence floor the algorithm can measure. This yields CROWD, which reads the disagreement off the optimization trajectory at no extra cost and matches a Bayesian minimax lower bound in the same constant: per instance as the horizon grows, and unconditionally as the prior becomes diffuse. For arbitrary distortions it stays competitive with the optimal weights, at a ratio governed by a geometric incoherence the algorithm can measure. On real scans split into sites with their own miscalibrated detectors it attains the oracle excess risk; on a companion federation that pulls bias and noise apart, weighting by noise variance is worse than not weighting at all, and CROWD is not.",
-   "published": "2026-10-03",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2610.04671"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2610.04671",
-    "PDF": "https://arxiv.org/pdf/2610.04671"
-   },
-   "added": "2026-10-03",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2610.04700",
-   "title": "Decouple, Purify and Unite: Semantic-Structural Prototype Learning for Federated Medical Segmentation",
-   "authors": [
-    "Xingyue Zhao",
-    "Wenke Huang",
-    "Linghao Zhuang",
-    "Yanzhou Su",
-    "Zhifeng Wang",
-    "Haoyu Zhao",
-    "Mengfan Li",
-    "Junjun He",
-    "Tao Tan",
-    "Dakai Jin",
-    "Le Lu",
-    "Mang Ye",
-    "Qiang Yang",
-    "Ming Feng"
-   ],
-   "abstract": "Federated learning enables medical institutions to train a global model without sharing data, yet feature heterogeneity from diverse scanners or protocols remains challenging. Existing representation-based methods face two limitations: 1) Incomplete Contextual Representation Learning: single-layer or coupled representations overlook multi-level structural cues and entangle regional semantics with boundary details. 2) Layerwise Style and Aggregation Biases: domain-specific style discrepancies across intermediate layers degrade prototypes, while aggregation that overlooks client distribution shifts can further amplify bias. We propose FedBCS+, federated decoupled contextual alignment with style-purified aggregation. We employ Frequency-domain Style Recalibration (FSR) in prototype construction to decouple content-style representations and extract style-purified prototypes. Built upon these purified features, Decoupled Contextual Prototype Alignment (DCPA) explicitly decouples multi-level features into semantic and structural prototypes and aligns regional semantics and fine-grained anatomical structures separately. Style-purified Semantic Prototype Aggregation (S2PA) measures each client's purified prototype divergence from the global consensus and adaptively reweights aggregation toward under-represented clients to reduce consensus bias. On five heterogeneous medical segmentation benchmarks spanning histopathology, MRI, ultrasound, and colonoscopy, FedBCS+ achieves the highest mean Dice among the compared methods. A convergence analysis further characterizes how aggregation and alignment affect the optimization bound.",
-   "published": "2026-10-03",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2610.04700"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2610.04700",
-    "PDF": "https://arxiv.org/pdf/2610.04700"
-   },
-   "added": "2026-10-03",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2610.04474",
-   "title": "Personalized Federated Vector Autoregression with Personalization Diversity",
-   "authors": [
-    "Zhiyun Fan",
-    "Xiaoyu Zhang",
-    "Guodong Li",
-    "Di Wang"
-   ],
-   "abstract": "Personalized federated learning can improve estimation for high-dimensional time series while preserving client-specific dynamics. However, parameter heterogeneity creates a fundamental ambiguity between shared and personalized structure. We introduce the principle of personalization diversity, under which genuinely personalized effects recur in only a limited fraction of clients. Based on this principle, we propose PerFeCT-VAR, Personalized Federated Vector Autoregression via Frequency-Capped Thresholding, which decomposes each client-specific transition matrix into shared low-rank dynamics, shared sparse links, and personalized sparse departures. A cross-client frequency cap yields a sharp shared--personalized separation threshold and motivates frequency-capped thresholding for federated estimation. Our theory further accounts for heterogeneous client distributions through a distributional compatibility condition and establishes joint linear convergence of the shared and personalized components. Under sufficient personalization diversity, the shared dynamics retain federated total-sample-size gains while the personalized components achieve client-level accuracy. Simulations and an application to multi-store retail revenue data demonstrate the predictive and interpretive benefits of the proposed framework.",
-   "published": "2026-10-03",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2610.04474"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2610.04474",
-    "PDF": "https://arxiv.org/pdf/2610.04474"
-   },
-   "added": "2026-10-03",
-   "fl": true,
-   "tab": "preprint",
-   "graph": false
-  },
-  {
-   "id": "10.48550/arxiv.2610.04163",
-   "title": "Fully Homomorphic Encryption for Statistical Modeling",
-   "authors": [
-    "Balasubramanian Narasimhan"
-   ],
-   "abstract": "Fully homomorphic encryption allows arithmetic to be carried out on encrypted values, so that a party performing a computation need not see the data it operates on. This is useful wherever collaborating parties or sites cannot share data records or computed summaries yet need to do a joint analysis. We demonstrate the protocols needed to perform such analyses reproducibly via two packages in R, a platform widely used for applied statistics. The first, openfhe.R, is an interface to the OpenFHE C++ library, which exposes exact integer arithmetic (BFV, BGV), approximate real-valued arithmetic (CKKS), Boolean circuits, and multiparty key generation. The second is homomorpheR, which builds a small set of master/worker primitives for multi-party protocols on top of the first. Together, the two let an ordinary R statistical routine compose with an encrypted-arithmetic layer at the function-value boundary, provided the quantity crossing that boundary decomposes as a sum over sites. Two validation studies are presented: distributed stratified Cox regression, where stats4::mle() converges through an encrypted channel, and federated Cox-lasso via convex optimization using consensus ADMM, where the cross-site update is the only encrypted step. We also discuss federated similarity retrieval and two-party prediction. Throughout, the parties are assumed honest-but-curious, and threshold key generation removes the assumption that any single party holds a usable secret key.",
-   "published": "2026-10-03",
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2610.04163"
-   ],
-   "links": {
-    "arXiv": "https://arxiv.org/abs/2610.04163",
-    "PDF": "https://arxiv.org/pdf/2610.04163"
-   },
-   "added": "2026-10-03",
    "fl": true,
    "tab": "preprint",
    "graph": false
@@ -64119,1128 +64066,6 @@
    "graph": true
   },
   {
-   "id": "10.1109/tdsc.2026.3733728",
-   "title": "CausShield: Sample Reconstruction-Resilient Vertical FL Via Causal Representation Learning",
-   "authors": [
-    "Yongqi Jiang",
-    "Yansong Gao",
-    "Siguang Chen",
-    "Anmin Fu"
-   ],
-   "abstract": "Vertical federated learning (VFL) is a distributed learning paradigm that leverages vertically partitioned features across isolated parties without sharing raw samples; however, it remains vulnerable to active sample reconstruction attacks. Existing defenses fail to achieve a satisfactory trade-off between model utility and privacy protection, due to either suppressing task-relevant information alongside privacy-sensitive features or relying on end-to-end supervised training to converge the defense module, which exposes the model to early-epoch vulnerability. To address this challenge, we adopt a structural causal model (SCM) insight and construct CausShield. From a task-learning standpoint, causal features within a raw sample are those that are directly relevant and contributory to the learning objective, whereas non-causal features are task-irrelevant but often encode sample-specific private information, thereby facilitating reconstruction. Importantly, we lay a theoretical foundation to prove this insight. CausShield thus decomposes the shared representations between the client and the coordinating server in VFL into task-relevant and task-irrelevant components to ensure full-cycle privacy protection. Nonetheless, the decomposition is inherently challenging due to the dual objectives of preserving model utility while mitigating privacy leakage. We address this via a carefully formulated optimization problem, which is solved through unsupervised representation learning. We further theoretically prove that CausShield preserves the convergence behavior of standard VFL. Extensive experiments compare CausShield against seven SOTAs, including InvL (USENIX Security'25), and evaluate robustness against advanced reconstruction attacks such as URVFL (NDSS'25). Results demonstrate that CausShield consistently outperforms in privacy protection, model utility, and computational efficiency.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3733728"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3733728",
-    "PDF": "https://arxiv.org/pdf/2606.08027"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3704708",
-   "title": "Interference-Resilient Power Allocation for Hierarchical Over-the-Air Federated Learning",
-   "authors": [
-    "Jianping Yao",
-    "Bo Li",
-    "Dashun He",
-    "Jie Xu",
-    "Yi Fang",
-    "Guojun Han",
-    "Tony Q. S. Quek"
-   ],
-   "abstract": "In this paper, we investigate a large-scale Hierarchical over-the-air federated learning (Hierarchical-Air-FL) network comprising a fusion center (FC) and multiple clusters, where each cluster includes a base station (BS) and several edge devices. The FC coordinates the edge devices and BSs to train shared machine learning models. During the model training process, we leverage over-the-air computation (AirComp) for gradient aggregation to facilitate simultaneous transmission from devices to their respective BSs and from the BSs to the FC. To enhance communication efficiency and reduce transmission overhead, we employ a two-stage amplify-and-forward (AF) relaying mechanism. A significant challenge in such systems is inter-cluster interference due to wireless resources sharing among clusters, which can impede model convergence. To address this, we first conduct a comprehensive convergence analysis focusing on the optimality gap, which accounts for misalignment errors, noise-induced errors, and inter-cluster interference. Building upon this analysis, we propose an optimized power allocation strategy based on weighted and regularized channel inversion to minimize the optimality gap. Simulation results demonstrate that the proposed method exhibits significant advantages over baseline schemes in managing interference and accelerating convergence, thereby effectively enhancing the learning performance of the Hierarchical-Air-FL network.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3704708"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3704708",
-    "PDF": "https://doi.org/10.1109/tnse.2026.3704708"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tccn.2026.3704594",
-   "title": "FedSNN-WTR: An Energy-Efficient and Channel-Robust Wireless Technology Recognition Framework for Vehicular Communications",
-   "authors": [
-    "Lifan Hu",
-    "Xue Gang Fu",
-    "Haipeng Chen",
-    "Xin Gu",
-    "Cheng Chang",
-    "Tiantian Tang",
-    "Yun Lin",
-    "Guan Gui"
-   ],
-   "abstract": "Vehicular communications rely on diverse wireless technologies to enhance traffic safety and operational efficiency. However, efficiently recognizing these technologies remains challenging due to the coexistence of multiple wireless systems, the non-independent and identically distributed (Non-IID) characteristic of data, and the constraints of resource-limited devices. Wireless technology recognition (WTR) is crucial for spectrum management and communication optimization by analyzing features extracted from radio signals. To overcome these challenges, we propose federated learning with spiking neural networks (FedSNN), which incorporate spiking neural networks (SNNs) into the federated learning (FL) framework. This approach is designed for WTR in complex vehicular communication scenarios. FedSNN showcases outstanding energy efficiency and generalization capabilities, enabling effective operation in resource-constrained environments. Experimental results demonstrate that FedSNN substantially improves recognition accuracy compared with local learning, while reducing the estimated inference computational energy to 11% of artificial neural networks (ANNs). Furthermore, FedSNN exhibits good robustness to channel distortions, including multipath fading and Doppler effects.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2026.3704594"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2026.3704594",
-    "PDF": "https://doi.org/10.1109/tccn.2026.3704594"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tccn.2026.3704844",
-   "title": "FedHCG: A Byzantine Robust Federated Learning Framework With Hierarchical Confidence Estimation and Geometric Consistency",
-   "authors": [
-    "Xiaoting Sun",
-    "Zhong Li",
-    "Wei-xiang Guo",
-    "Changjun Jiang"
-   ],
-   "abstract": "Federated learning (FL) has become a cornerstone of user-centric intelligence in large-scale Internet of Things (IoT) networks, where heterogeneous devices such as mobile users, sensors, and edge nodes collaboratively train shared models. However, the openness of FL exposes it to Byzantine participants that may upload corrupted updates, thereby degrading global performance. Existing Byzantine defenses fall into two categories: detection and tolerance, but both remain limited. Detection methods typically rely on distance-based heuristics that overlook hierarchical sensitivity and dynamic user trust. While tolerance methods often ignore the low-dimensional manifold structure of user updates, leading to reduced discriminability under complex attacks. To address these challenges, we propose FedHCG, a Byzantine robust FL framework that introduces reliable user selection based hierarchical confidence estimation (HCE) and geometric consistency (GC) based aggregation. The HCE quantifies each user\u2019s hierarchical reliability across temporal and structural layers, enabling adaptive filtering of anomalous participants. The GC embeds user updates into a manifold space and measures their geometric consistency within peer clusters, yielding soft aggregation weights that suppress corrupted updates without complete exclusion. Extensive experiments on the benchmark dataset have shown that our method can improve by 58.86% compared to FedAvg when honest users make up the majority. Even though malicious users dominate, it has improved by 82.1% compared to FedAvg, demonstrating strong robustness. Theoretical analysis further proves its convergence and robustness. Overall, FedHCG provides a principled and scalable foundation for trustworthy, user-centered federated intelligence.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2026.3704844"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2026.3704844",
-    "PDF": "https://doi.org/10.1109/tccn.2026.3704844"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tim.2026.3704134",
-   "title": "Mitigating Observability-Induced Inconsistency via State-Dependent Error Transformation for Underwater Integrated Navigation",
-   "authors": [
-    "Zhongyu Zhang",
-    "Lihui Wang",
-    "Endong Liu",
-    "Ye Li",
-    "Teng Ma"
-   ],
-   "abstract": "Inconsistency induced by observability mismatch remains a fundamental bottleneck in nonlinear filtering for underwater integrated navigation, often leading to severe underestimation of the error covariance and subsequent filter divergence. To address this core challenge, this article proposes a transform-consistent unscented Kalman filter (TCUKF) defined on the$SE_{2}$manifold, integrated within a hierarchical federated architecture. First, the kinematics of the strapdown inertial navigation system (SINS)/Doppler velocity log (DVL)/ long baseline (LBL) system are rigorously modeled on the$SE_{2}$Lie group to preserve geometric integrity. Second, through observability analysis, a state-dependent error transformation matrix$T(\\hat {\\chi })$is derived. We prove that this transformation decouples the unobservable subspace from the state estimates, thereby preserving observability consistency and effectively mitigating the spurious information injection inherent in standard approximations. Furthermore, a hierarchical federated architecture incorporating a manifold-based adaptive Sigma-point reweighting mechanism and state-augmented delay compensation is designed to handle heterogeneous acoustic measurements. Extensive Monte Carlo simulations and field experiments demonstrate that the TCUKF effectively solves the inconsistency problem. Compared with state-of-the-art algorithms such as UKF on manifold (UKF-M), InUKF, and MLAUKF, the proposed method exhibits superior positioning accuracy, heading stability, and consistency, particularly in scenarios with sparse global observations or measurement outliers.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2026.3704134"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2026.3704134",
-    "PDF": "https://doi.org/10.1109/tim.2026.3704134"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tim.2026.3704092",
-   "title": "An Analytical Federated Learning Method for Scalable Nonintrusive Load Monitoring",
-   "authors": [
-    "Wenlong Guo",
-    "Tao Yu",
-    "Qingquan Luo",
-    "Xiaolei Hu",
-    "Yufeng Wu",
-    "Zhenning Pan"
-   ],
-   "abstract": "Nonintrusive load monitoring (NILM) infers appliance-level information from aggregate signals, which is expected to be achieved by federated learning over large-scale decentralized data. However, cross-user heterogeneity in appliance types and operating patterns induces strong nonindependent and identically distributed (non-IID) characteristics. Therefore, existing methods suffer from global\u2013local bias, leading to performance degradation and high computational and communication costs as the number of users increases. To address these challenges, we propose an analytical federated learning method for scalable NILM. We first pretrain a shared feature extractor on simulated data to learn general waveform priors without precollected real-world data. The extractor is then frozen locally and analytically adapted through an update branch. We further derive a closed-form cloud aggregation that is equivalent to centralized learning in a single communication round, thereby avoiding global\u2013local bias. Furthermore, our method is optimized for edge-side computation and communication to reduce resource consumption. Experiments across five datasets demonstrate superior performance, comparable to centralized learning even at 800 users. In addition, deployment on STM32 validates real-world efficiency, completing federated learning within 6.8 min. The code is publicly available at:https://github.com/2771618309/An-Analytical-Federated-Learning-Method-for-Scalable-NILM",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2026.3704092"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2026.3704092",
-    "PDF": "https://doi.org/10.1109/tim.2026.3704092"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tdsc.2026.3703467",
-   "title": "Data Re-valuation in Vertical Federated Learning with Importance Sampling: A Case Study in Blockchain",
-   "authors": [
-    "Yi Wei",
-    "Shanshan Feng",
-    "Xiao Yan",
-    "Hao Wang",
-    "Jiawei Jiang"
-   ],
-   "abstract": "Vertical federated learning (VFL) enables multiple parties with vertically partitioned data to collaboratively train machine learning models while preserving privacy. In blockchain-enabled collaborative learning systems, contribution scores may further be recorded or executed through smart contracts for incentive allocation and governance. A central challenge in such systems is how to fairly and efficiently re-evaluate each client's data contribution when client-side feature data change over time. Moreover, clients may update or withdraw data over time (e.g., data deletion requests under privacy laws or dataset updates for business reasons), creating dynamic changes that complicate accurate contribution assessment. Existing approaches, which typically rely on full retraining or uniform sampling methods, suffer from prohibitively high computational costs and can fail to capture data dynamics accurately. To address these challenges, we propose Data Re-valuation in Vertical Federated Learning with Importance Sampling (WISR, short forWeightedImportanceSampling forRe-valuation), a novel VFL re-valuation algorithm based on weighted sampling under dynamic data updates. WISR introduces two core innovations:mutual-information-driven weightingwhich allocates resources to clients whose data updates most impact the joint model, andweighted importance samplingwhich allocates priority to coalitions that contain more updated clients to improve sampling efficiency. For changed clients estimated through importance sampling, we provide an unbiasedness analysis under the specified proposal distribution, while historical reuse and fusion are used as practical stabilizers under limited budgets. Experiments on six real-world datasets show that WISR reduces estimation error by up to14\u00d7and achieves up to9.17\u00d7speedup over state-of-the-art baselines, while maintaining high-fidelity contribution assessments.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3703467"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3703467"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tmm.2026.3703502",
-   "title": "pFedVIReID: Personalized Federated Learning for VI-ReID With Decoupled Local and Global Tuning",
-   "authors": [
-    "Wentao Gu",
-    "Xinyang Jiang",
-    "Junyao Gao",
-    "Zifan Song",
-    "Yuhao Xue",
-    "Cairong Zhao"
-   ],
-   "abstract": "In Visible-Infrared Person Re-Identification (VIReID) model, centralized training paradigm can cause privacy leakage issues and further significant social impact. Previous federated ReID frameworks for privacy protection struggle with heterogeneity across VI-ReID clients. Therefore, we propose the first personalized federated learning method (pFL) for VI-ReID, which focuses on optimizing the performance under heterogeneous paradigm. Existing general pFL methods cannot fully account for the distinct roles of global and local components in both architectural design and training procedures. To address these challenges, pFedVIReID adopts distinct architectures for the global and personalized parts of the model and introduces a Global-Local Alternating Optimization Strategy (GLAO) for training. pFedVIReID adopts light-weight non-local attentionbased adapters as local components, which are inserted into intermediate layers of large global backbone to select global features relevant to specific local clients. The GLAO strategy decouples the training of local and global components and applies distinct optimization objectives. Specifically, the global model is trained with an additional distribution-alignment regularization term, guided by a teacher model maintained via exponential moving average. Extensive experiments in both modality-complete and modality-heterogeneous settings demonstrate that our method significantly outperforms the leading federated learning ReID (FL-ReID) and personalized Federated Learning (pFL) methods. In particular, pFedVIReID achieves average improvements of 6.76% in Rank-1 accuracy and 7.42% in mAP, respectively. And results from three datasets show that, after fine-tuning, our federated models achieve comparable or even higher accuracy than solely trained models without federated learning (Standalone training), demonstrating that our pFedVIReID is meaningful for clients.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Multimedia",
-   "dois": [
-    "10.1109/tmm.2026.3703502"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmm.2026.3703502"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tdsc.2026.3701717",
-   "title": "Robust and Explainable Federated Learning via Semantic Concept Bottlenecks: A Security-Enhanced Approach",
-   "authors": [
-    "Xiaoyi Tao",
-    "Jiaxin Shen",
-    "Liangzhi Li",
-    "Xin Xie",
-    "Sheng Chen",
-    "Zheng Gong",
-    "Xiulong Liu",
-    "Wenxin Li",
-    "Keqiu Li"
-   ],
-   "abstract": "Federated Learning (FL) enables collaborative model training across decentralized data sources while preserving user privacy. However, its practical deployment is hindered by the opaque black-box nature of deep neural networks and significant vulnerabilities to malicious attacks. Specifically, in Non- Independent and Identically Distributed (Non-IID) scenarios, distinguishing between benign data heterogeneity and malicious model updates remains a critical challenge due to the lack of semantic insight into parameter changes. To address these issues, this paper proposes Explainable Federated Concept Learning (XFedCL), a framework that leverages model interpretability to enhance system robustness. Unlike traditional FL approaches that aggregate opaque gradients, XFedCL employs client-side Bottleneck Concept Learners to extract human-understandable visual concepts. Clients transmit concept-class co-occurrence scores to the server, enabling a semantic-level aggregation process. This transparency allows the server to identify and mitigate malicious outliers based on semantic consistency, effectively defending against poisoning attacks. Extensive experiments on MNIST, CIFAR-10, and CUB200 datasets demonstrate that XFedCL delivers clear explanations for classification decisions and achieves competitive clean-data accuracy while significantly outperforming standard FL baselines under non-adaptive poisoning attacks, offering an explicit trade-off among robustness, interpretability, and communication efficiency.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3701717"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3701717"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tbdata.2026.3702379",
-   "title": "SepFPL: Structural Entropy Enhanced Privacy Preserving Personalized Federated Prompt Learning",
-   "authors": [
-    "Xin Liu",
-    "Yiming Wang",
-    "Jie Chen",
-    "Chunyang Liu",
-    "Shuhai Wang",
-    "Yulong Fang",
-    "Zhifeng Hao"
-   ],
-   "abstract": "The deployment of Multimodal Large Language Models in Federated Learning has accelerated Federated Prompt Learning (FPL) as a parameter-efficient tuning paradigm. However, heterogeneous client data make it difficult to simultaneously achieve personalization, cross-client generalization, and privacy protection under strict privacy and communication constraints. To address this trilemma, we proposeSepFPL, a structural-entropy-enhanced privacy-preserving personalized FPL framework.SepFPLdecomposes prompts into global, cluster-level, and local components to separate common, community-specific, and client-specific knowledge. For local prompts, it adopts a hybrid low-rank-plus-residual parameterization that preserves dominant task semantics while retaining long-tail personalization under privacy noise. At the aggregation level,SepFPLconstructs a dynamic collaboration graph from cluster-level gradient trajectories and applies two-dimensional structural entropy minimization to discover hierarchical communities, enabling structure-aware knowledge routing and bi-level aggregation. For privacy,SepFPLuses on-device Gaussian randomization for client-resident local updates, which are not externally released, and applies centralized differential privacy to shared prompts through client-side clipping and server-side noise injection. A time-adaptive budget scheduler further anneals noise intensity to improve convergence. Theoretical analysis bounds cumulative privacy loss via R\u00e9nyi Differential Privacy. Extensive experiments on multiple visual benchmarks show thatSepFPLconsistently outperforms representative baselines in personalization accuracy, generalization, and privacy robustness under identical or stricter privacy budgets, thereby providing a unified solution to the personalization-generalization-privacy trade-off in federated prompt learning.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Big Data",
-   "dois": [
-    "10.1109/tbdata.2026.3702379"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tbdata.2026.3702379"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tdsc.2026.3701837",
-   "title": "Private Metadata-Driven Retrieval-Augmented Reconstruction for Missing Modalities in Multimodal Federated Learning",
-   "authors": [
-    "Xiaokai Zhou",
-    "Jiayi Wang",
-    "Haoyu Zheng",
-    "Yuxiang Wang",
-    "Tieyun Qian",
-    "Hao Wang",
-    "Xiao Yan",
-    "Jiawei Jiang"
-   ],
-   "abstract": "Multimodal federated learning (MFL) enables clients with distributed multimodal data to collaboratively train models while preserving privacy, and has been widely used in multi-domain IoT and blockchain-enabled applications where clients collect heterogeneous data such as images, text, and sensor signals. A key challenge is missing modalities, i.e., only some samples have all modalities (i.e., aligned) while many samples lack one or more modalities. Existing reconstruction-based methods usually rely on scarce aligned samples or dispersed global semantic cues, but data heterogeneity and privacy constraints make such global cues difficult to retrieve and exploit effectively. We proposePRAR, which decouples learning into metadata prototype retrieval and prototype-augmented reconstruction. For retrieval, each client summarizes local missing-modality embeddings into compact metadata prototypes and perturbs them via the Gaussian mechanism. The noisy prototypes form a differentially private global metadata prototype pool, whose metadata records support access control and semantic top-$K$retrieval. For reconstruction, we train a prototype-augmented reconstructor that combines aligned supervision with retrieved metadata prototypes through a residual structure. We provide privacy and utility guarantees for retrieval, and show that the residual design minimizes the mean squared error (MSE) for missing-modality reconstruction. Experiments on four multimodal datasets against five strong baselines show thatPRARimproves cross-modal retrieval and multimodal classification by an average of 4.77% and 6.07% over the strongest baseline.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3701837"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3701837"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tdsc.2026.3698059",
-   "title": "Structure-Aware Local Differential Privacy for Multimodal Collaborative Inference in Federated Learning Systems",
-   "authors": [
-    "Gao Y",
-    "Yingjie Xia",
-    "Xuejiao Liu",
-    "Oubo Ma",
-    "Shuaifan Jin",
-    "Jia-Nan Liu"
-   ],
-   "abstract": "Cloud-edge collaborative inference (CI) in federated learning systems for multimodal tasks exposes intermediate features to potential reconstruction attacks. Local differential privacy (LDP), as a widely used privacy-preserving paradigm, has emerged as a practical defense for collaborative inference. Nevertheless, most existing LDP-based methods inject uniform noise across modalities, without accounting for differences in task importance and privacy sensitivity, leading to a suboptimal trade off where task-critical dimensions may be over-perturbed while sensitive components remain inadequately protected. To address these issues, we propose Struct-DP, a structure-aware framework featuring two core mechanisms: (i) shared-private representation decoupling, which utilizes cross-modal correlation learning to iso late task-relevant shared semantics; and (ii) structure-aware noise injection, which adaptively distributes the noise budget based on dimension-wise privacy sensitivity and task importance scores. By allocating more noise to high-privacy, low-task subspaces, our scheme achieves a better balance between privacy protection and task utility. Extensive evaluations on two prevailing datasets (CMU-MOSI and CMU-MOSEI) show that Struct-DP retains 98.2% of the peak task utility while increasing the reconstruction error (MSE) by approximately 7\u00d7 over uniform-noise baselines.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3698059"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3698059"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3697196",
-   "title": "Efficient Federated Learning in IoV: Trajectory-Aware Communication Modeling and Incentive Mechanism",
-   "authors": [
-    "C Chen",
-    "Chenyang Cao",
-    "Ji Feng",
-    "Bowen Li",
-    "Quan Shi"
-   ],
-   "abstract": "Federated Learning (FL) in the Internet of Vehicles (IoV) faces key challenges such as high communication overhead, strong node heterogeneity, and highly dynamic path connectivity, which impede model convergence efficiency and system scalability. To address these issues, this paper proposes a trajectory-aware communication modeling and incentive-driven Federated Learning framework (TCM-FL). Specifically, the system extracts multi-dimensional QoS features based on real vehicle trajectories from the LuST dataset, calculates node communication trustworthiness scores using a Random Forest model, constructs a delay-weighted communication graph to support RSU-level path analysis and regional division, and introduces a joint weighting strategy considering communication quality and node contribution in the aggregation stage to enhance model training effectiveness. Additionally, a decentralized reward mechanism implemented via smart contracts encourages high-quality participation, utilizing the Gini coefficient and the standard deviation of regional contributions as fairness evaluation metrics. Experimental results demonstrate that the proposed method outperforms baseline schemes in terms of communication efficiency, model performance, and incentive fairness. Specifically, the classification accuracy reached 0.92, the average path length remained stable, the Gini coefficient dropped to 0.177, and regional contribution differences converged significantly. Ablation studies and baseline comparisons further verify the effectiveness and overall advantages of each core module.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3697196"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3697196"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tccn.2026.3696246",
-   "title": "Prototype Margin-Based Client Selection for Federated Learning",
-   "authors": [
-    "H M Zhang",
-    "Yuan Liu"
-   ],
-   "abstract": "Federated Learning (FL) has gained significant attention as a distributed machine learning paradigm, leveraging edge clients for collaborative training while preserving data privacy. However, statistical heterogeneity, arising from diverse client data distributions, poses a significant challenge to FL performance. In this work, we propose a novel heterogeneity-aware client selection scheme based on prototype margin to mitigate these challenges. By utilizing prototype learning, we capture effective data representations, allowing client selection to better account for both data quality and distribution. The proposed scheme is designed for practical wireless communication networks, where clients are clustered and we select participants based on joint prototype margin and wireless channel. To further optimize the training process, we jointly optimize client selection and bandwidth allocation, accounting for dynamic network conditions and heterogeneous client capabilities. Experimental results demonstrate that our approach significantly improves model accuracy and reduces communication overhead.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2026.3696246"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2026.3696246"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tdsc.2026.3695513",
-   "title": "FedCamo: Secure and Dependable Federated Learning With Model Camouflage",
-   "authors": [
-    "Rong Xie",
-    "Z H Chen",
-    "Yubo Song"
-   ],
-   "abstract": "AI driven applications are entering safety critical domains and increasingly rely on federated learning (FL) to coordinate model training across many devices. Although FL limits raw data exposure, its interactive protocol reveals updated model artifacts to curious observers, which enables gradient inversion and threatens privacy. While existing encryption and perturbation methods protect content and statistical summaries, they exhibit limited compatibility and practical deployability. More importantly, they cannot conceal protocol level behavior during communication. Moreover, current concealment methods either cannot be directly extended to FL, or focus on covert message channels without supporting a hidden model. To address these limitations, we propose a novel federated model camouflage framework that covertly embeds a recoverable secret model while preserving the typical external behavior of public FL, namely, FedCamo. First, to enable content camouflage with faithful recovery, FedCamo allocates a protected parameter subspace to the secret model and records only the minimal side information required for extraction. Second, to address cross round stability under partial parameters participation, a dual track aggregation rule applies presence weighted averaging to secret parameters and a standard average to the remaining unprotected parameter subspace. Finally, to enhance robustness under heterogeneity and auditing, a gradient inversion aware personalization procedure selects each client's stego load to balance public utility, secret recoverability, and undetectability. Experiments demonstrate that FedCamo achieves reliable latent model recovery while maintaining public utility close to the encryption baseline, and it remains compatible with existing FL components, which demonstrates strong robustness.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3695513"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3695513"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3693874",
-   "title": "Efficient Decentralized Federated Generative Adversarial Network Learning Over Multi-Source Heterogeneous Data",
-   "authors": [
-    "Alia Asheralieva",
-    "Xuetao Wei"
-   ],
-   "abstract": "We propose DHetGAN, a decentralized federated generative adversarial network (GAN) learning framework for multi-source heterogeneous data. Unlike standard decentralized federated learning for non-GAN models, DHetGAN requires each node to solve a local minimax GAN game via adversarial training of its discriminator and generator, which are then averaged in a decentralized manner to reach consensus. To address data heterogeneity across nodes, we develop a GAN-intrinsic aggregation strategy that assigns averaging weights using a privacy-preserving divergence proxy quantifying inter-node distributional divergence. The proxy is estimated locally by each node \u2013 without revealing sensitive data \u2013 from coupled discriminator-genera tor values calibrated by the neighborhood-level maximal discrimina tor confidence, specific to the minimax GAN game. To reduce communication overhead, we present a compression method tailored to DHet GAN. We theoretically analyze convergence guarantees of our frame work, demonstrating strong inter-node coupling, contracting gradient magnitudes, and uniformly bounded consensus dynamics for both discriminators and generators. We also establish a sufficient condition for full mode coverage in DHetGAN and identify practical training set tings under which this condition holds. Extensive experiments and comparisons with benchmarks show that DHetGAN achieves superior generative performance, strong stability, diversity of mode coverage, and fast convergence, while substantially reducing communication overhead, even under extreme non-i.i.d. data heterogeneity.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3693874"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3693874"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tdsc.2026.3693786",
-   "title": "FLFaaSPHE: A Lightweight Privacy-Preserving Federated Learning Framework for Serverless Computing Environments",
-   "authors": [
-    "Gardenia Liu",
-    "Lanfang Huang",
-    "Dian He",
-    "Aoli He"
-   ],
-   "abstract": "The Function as a Service (FaaS) paradigm, through abstracting cloud resource management, is regarded as the next-generation cloud computing system. Deploying Federated Learning (FL) on serverless computing platforms alleviates the burden on cloud-native application developers while reducing costs for clients. Unfortunately, due to the short lifespan and stateless nature of serverless functions, model training and aggregation tasks rely on external storage for tracking historical states. Frequent function calls have the potential to result in privacy leakage in the federated learning architecture during transmission and aggregation. Meanwhile, client heterogeneity and latency effects further impact the training efficiency. To address these challenges, this paper introduces a lightweight privacy-preserving FL architecture built on serverless computation, designated as FLFaaSPHE. Specifically, to enhance end-to-end privacy and reduce aggregation latency, FLFaaSPHE adopts Paillier-based packed homomorphic encryption, coupled with random masking and partitioning mechanisms, which enable clients to perform batch-encrypted uploads and incremental ciphertext-domain aggregation. Furthermore, to mitigate the straggler effect and balance privacy protection with convergence performance optimally, FLFaaSPHE incorporates a CountSketch-based client selection mechanism. This mechanism selects representative clients using cluster distance, sketch similarity, and historical latency. Experimental results on Amazon Web Services (AWS) demonstrate that FLFaaSPHE significantly reduces end-to-end training latency and aggregation overhead in heterogeneous and asynchronous environments. Meanwhile, it maintains model accuracy and achieves stable speedup across different datasets.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3693786"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3693786"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnsm.2026.3691659",
-   "title": "Federated Recommendation Model Based on Personalized Attention and Privacy-Preserving Dynamic Graph",
-   "authors": [
-    "Jiale Zhu",
-    "Xiaoyao Zheng",
-    "Shukai Ye",
-    "Ming Zheng",
-    "Liping Sun",
-    "Liangmin Guo",
-    "Qingying Yu",
-    "Yonglong Luo"
-   ],
-   "abstract": "Graph Neural Networks (GNNs) have been widely adopted in recommendation systems. When integrated into a federated learning framework, GNNs can enhance the model\u2019s expressive capability. However, challenges arise in personalized representation and graph expansion due to the heterogeneity and locality of user data in federated recommendation systems. To address these challenges, we propose a federated recommendation model based on personalized attention and privacy-preserving dynamic graphs. The method first matches neighbor users for each selected client. Subsequently, it counts the interaction frequencies of items for both local and neighbor users to construct personalized weights, which captures the unique characteristics of different users. Additionally, we designs a method for constructing privacy-preserving dynamic graphs. In each round of federated training, the selected client adds pseudo-interaction items to its own interaction subgraph, perturbing the real interactions. After completing local training, the noisy interaction subgraph is incorporated into the global graph to capture higher-order connectivity information among users while safeguarding their interaction privacy. We conduct extensive experiments on three benchmark datasets, and the results demonstrate that the proposed PADG method achieves superior performance while effectively protecting privacy.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network and Service Management",
-   "dois": [
-    "10.1109/tnsm.2026.3691659"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnsm.2026.3691659"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": true,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tccn.2026.3690640",
-   "title": "Learning-Enabled Elastic Network Topology for Distributed ISAC Service Provisioning",
-   "authors": [
-    "Jie Chen",
-    "X M. Wang"
-   ],
-   "abstract": "Conventional mobile networks, including both localized cell-centric and cooperative cell-free networks (CCN/CFN), are built upon rigid network topologies. However, neither architecture is adequate to flexibly support distributed integrated sensing and communication (ISAC) services, due to the increasing difficulty of aligning spatiotemporally distributed heterogeneous service demands with available radio resources. In this paper, we propose an elastic network topology (ENT) for distributed ISAC service provisioning, where multiple co-existing localized CCNs can be dynamically aggregated into CFNs with expanded boundaries for federated network operation. This topology elastically orchestrates localized CCN and federated CFN boundaries to balance signaling overhead and distributed resource utilization, thereby enabling efficient ISAC service provisioning. A two-phase operation protocol is then developed. In Phase I, each CCN autonomously classifies ISAC services as either local or federated and partitions its resources into dedicated and shared segments. In Phase II, each CCN employs its dedicated resources for local ISAC services, while the aggregated CFN consolidates shared resources from its constituent CCNs to cooperatively deliver federated services. Furthermore, we design a utility-to-signaling ratio (USR) to quantify the tradeoff between sensing/communication utility and signaling overhead. Consequently, a USR maximization problem is formulated by jointly optimizing the network topology (i.e., service classification and CCN aggregation) and the allocation of dedicated and shared resources. However, this problem is challenging due to its distributed optimization nature and the absence of complete channel state information. To address this problem efficiently, we propose a multi-agent deep reinforcement learning (MADRL) framework with centralized training and decentralized execution.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2026.3690640"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2026.3690640",
-    "PDF": "https://arxiv.org/pdf/2512.20722"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3690657",
-   "title": "Hierarchical Negotiation-Debate Framework for Privacy-Preserving Quality Enhancement in Edge Intelligence Networks",
-   "authors": [
-    "Chengzhuo Han",
-    "Baoling Liu",
-    "Zhengqi Cui",
-    "Xin Sun",
-    "Tingting Yang"
-   ],
-   "abstract": "Deploying high-quality AI services in 6G edge intelligence networks remains challenging due to heterogeneous node capabilities, limited resources, and strict privacy requirements. To address these issues, this paper proposes a Federated Layering Technology (FLT) framework for privacy-preserving collaborative intelligence at the network edge. The framework consists of three tightly coupled components: (1) a hierarchical model decomposition strategy that partitions a monolithic model into lightweight layer groups and assigns them to edge nodes according to their computation, memory, and communication conditions; (2) a negotiation-debate mechanism that enables trust-aware knowledge sharing and consensus formation among distributed models; and (3) a multi-layered security design that combines homomorphic encryption, adaptive differential privacy, commitment-based consistency verification, and reputation-based anomaly detection. Experiments on three benchmark datasets under both IID and non-IID settings show that increasing the collaboration scale consistently improves model accuracy, with five-model collaboration achieving the best performance among the evaluated collaborative settings while approaching the accuracy of a standalone large model at lower per-node resource cost. In our implementation, the measured per-device cumulative privacy loss is reduced by$30.9\\%$under IID and by$32.8\\%$under non-IID when moving from two-model to five-model collaboration. Comparative results with representative anomaly detection methods further indicate that FLT can improve the robustness of collaborative edge learning. These results demonstrate the potential of FLT as an integrated framework for resource-aware and privacy-conscious AI deployment in edge intelligence networks.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3690657"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3690657"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tdsc.2026.3689563",
-   "title": "Federated Unlearning via Representation Misdirection with Adaptive Anchor Generation",
-   "authors": [
-    "Huanghuang Liang",
-    "Wenhan Wu",
-    "\u6b63\u54c9 \u5965\u5bae",
-    "Zhili He",
-    "Yili Gong",
-    "Jiawei Jiang",
-    "Dazhao Cheng"
-   ],
-   "abstract": "Data-protection regulations such as the GDPR grant every participant in a federated system a right to be forgotten. Federated unlearning has therefore emerged as a research frontier, aiming to remove a specific party's contribution from the learned model while preserving the utility of the remaining parties. However, most unlearning techniques focus on Horizontal Federated Learning (HFL), where data are partitioned by samples. In contrast, Vertical Federated Learning (VFL) allows organizations that possess complementary feature spaces to train a joint model without sharing raw data. The resulting feature-partitioned architecture renders HFL-oriented unlearning methods ineffective. In this paper, we proposeReMisVFU, a plug-and-play representation misdirection framework that enables fast, client-level unlearning in splitVFL systems. When a deletion request arrives, the forgetting party collapses its encoder output to a generated anchor on the unit sphere, severing the statistical link between its features and the global model. To maintain utility for the remaining parties, the server jointly optimizes a retention loss and a forgetting loss, aligning their gradients via orthogonal projection to eliminate destructive interference. Evaluations on public benchmarks show thatReMisVFUsuppresses back-door attack success to the natural class-prior level and sacrifices only about 2.5% points of clean accuracy, outperforming state-of-the-art baselines.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3689563"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3689563"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tmm.2026.3689434",
-   "title": "Modality-Incomplete Multimodal Federated Recommendation With Bidirectional Modality Reconstruction",
-   "authors": [
-    "Shanfeng Wang",
-    "Lanyu Yao",
-    "Shanyang Gao",
-    "Zhao Wang",
-    "Ke Pan",
-    "Yu Zhou",
-    "Maoguo Gong"
-   ],
-   "abstract": "The aim of federated multimodal recommendation is to leverage rich multimodal information about items to predict user preferences while protecting user privacy. However, existing federated multimodal recommendation algorithms assume that the multimodal information of items held by clients is complete, whereas in real scenarios, such information is often noisy and incomplete. Traditional federated multimodal recommendation algorithms cannot be directly extended to scenarios where modalities are incomplete. To address this issue, this paper proposes a novel federated multimodal recommendation algorithm for modalities-incomplete scenarios. Specifically, to address the issue of missing modalities, we design a multi-scale residual generation network that is pre-trained on a large public dataset to reconstruct the missing modality information. Furthermore, to mitigate the imbalance in how different modalities influence the fused representation across clients, we propose an additive attention module based on noise-conditioned information entropy to dynamically guide modality fusion. Experiments on both modality-complete and modality-incomplete recommendation scenarios demonstrate the superior performance of the proposed algorithm.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Multimedia",
-   "dois": [
-    "10.1109/tmm.2026.3689434"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmm.2026.3689434"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tdsc.2026.3686696",
-   "title": "TNT: Breaking the Privacy Barrier of Federated Learning via Targeted Neuron Stimulation",
-   "authors": [
-    "Wanqi Zhang",
-    "Kanye Ye Wang",
-    "Xiaobo Zhou"
-   ],
-   "abstract": "Federated learning supports decentralized model training while preserving user privacy, yet shared gradients contain sensitive information that exposes systems to privacy attacks. Among these, data reconstruction attacks, where adversaries recover training samples from gradients, pose critical threats. However, existing methods are often limited to small batch sizes and rely on activation patterns that rarely occur naturally, reducing their practical applicability. To address these challenges, we propose a novel attack framework called Targeted Neuron Stimulation (TNT), which systematically generates adversarial perturbations during training to enforce activation patterns conducive to effective data reconstruction. TNT solves a constrained optimization problem to inject subtle, imperceptible noise into target training batches, enabling an honest-but-curious server to extract sensitive data from client gradients with high fidelity. Through extensive evaluations across five datasets, including facial recognition and medical diagnosis, TNT expands reconstructable batch sizes from 8 to realistic levels and accelerates attack processes by up to 10 times, achieving significantly higher reconstruction fidelity compared to existing methods. By exploring latent vulnerabilities in gradient-sharing mechanisms, this work highlights the privacy risks inherent to federated learning systems and calls for stronger defenses to safeguard sensitive user data.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Dependable and Secure Computing",
-   "dois": [
-    "10.1109/tdsc.2026.3686696"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tdsc.2026.3686696"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tcss.2026.3677495",
-   "title": "Federated Learning With Layer-Wise Gap for Cyber-Physical-Social Systems in Internet of Vehicles",
-   "authors": [
-    "Shenaocheng Zhang",
-    "Jigang Wen",
-    "Yuxiang Chen",
-    "Jiahong Xiao",
-    "Dacheng He",
-    "Naixue N. Xiong",
-    "Wei Liang"
-   ],
-   "abstract": "Cyber\u2013physical\u2013social systems (CPSS) enabled Internet of Vehicles (IoV) couples cyber computation with physical traffic dynamics and social driving behaviors, resulting in geographically distributed and privacy-sensitive data across vehicles and roadside infrastructures. Federated learning (FL) provides a natural paradigm for learning shared models without centralizing raw data. However, deploying FL in CPSS-oriented IoV remains challenging due to highly non-IID and time-varying data across regions and devices, which exacerbates client drift and degrades generalization to unseen traffic conditions. To address these issues, we propose FL based on layer-wise gaps (FLLG). In contrast to conventional model-level aggregation, FLLG decomposes the model into layers and incorporates the layer-wise discrepancies between local and global models into the computation of aggregation weights, enabling more faithful weighting of client contributions under severe heterogeneity. Moreover, FLLG introduces a gap-based regularization term to dynamically adjust client weights across rounds, further improving cross-domain generalization. Extensive experiments show that FLLG consistently improves performance over representative baselines, including FedBN, MOON, and FedDG, with gains of up to 9% in the most favorable settings, while requiring no additional information beyond standard model updates. In addition, FLLG can be combined with these methods as a plug-in aggregation module, yielding further accuracy improvements of approximately 3% to 8%, which supports its applicability to CPSS-enabled IoV scenarios.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Computational Social Systems",
-   "dois": [
-    "10.1109/tcss.2026.3677495"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tcss.2026.3677495"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tccn.2026.3685420",
-   "title": "Energy-Efficient Quantum Federated Learning Over Low-Altitude UAV Networks With Theoretical Guarantees",
-   "authors": [
-    "Shaba Shaon",
-    "Atit Pokharel",
-    "Dinh C. Nguyen"
-   ],
-   "abstract": "This paper studies a novel energy-efficient quantum federated learning (QFL) framework designed for low-altitude quantum-enabled unmanned aerial vehicle (UAV) networks. We develop a novel energy minimization problem by jointly considering UAV\u2019s quantum computing power, computational frequency, transmit power, number of quantum noise measurements, and trajectory. The energy minimization problem we formulate is inherently non-convex and cannot be efficiently solved using conventional convex optimization methods in its original form. To overcome this challenge, we develop an iterative optimization approach that integrates block coordinate descent (BCD) with successive convex approximation (SCA) techniques to effectively find optimal solutions for QFL\u2019s energy optimization. Moreover, we conduct a holistic convergence analysis of federated quantum model training, which reveals the important trade-off between the convergence rate and number of quantum noise measurements. Evaluations under different data settings demonstrate that our theoretical results are consistent with QFL model training simulations, thereby facilitating future QFL algorithm design. Extensive simulation results also show that our optimization methodology significantly improves energy efficiency over baseline methods.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2026.3685420"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2026.3685420"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnsm.2026.3685756",
-   "title": "FedScope\u2014Federated Host Embeddings From Telescope Traffic: Design and Implementation",
-   "authors": [
-    "Kai Huang",
-    "Andrea Sordello",
-    "Rodolfo Valentim",
-    "Luca Vassio",
-    "Id\u00edlio Drago",
-    "Marco Mellia"
-   ],
-   "abstract": "network telescope is a range of IP addresses that host no services. Millions of bots and scanners contact it to look for vulnerable systems, and the traffic it exposes is fundamental to understanding malicious activities. The visibility a telescope offers depends on its size and geolocation, and merging the information from multiple telescopes could help increase visibility and uncover more malicious activities. However, sharing raw telescope data is complicated, calling for solutions that allow one to directly share the knowledge rather than the data obtained from multiple deployments. In this paper, we explore the application of Federated Learning (FL) to create and share such global knowledge from the malicious activities seen in distributed telescopes. For that, we introduce FedScope, an FL-based solution for generatinghost embeddingsin a distributed way. We compare FedScope to local and distributed alternatives in downstream tasks, such as sender classification or coordinated activities detection. We show that FedScope (i) produces embeddings of equal or higher quality than those of a single telescope; (ii) increases coverage, allowing the global model to monitor more malicious actors; (iii) avoids the sharing of the raw data, limiting exchanged data.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network and Service Management",
-   "dois": [
-    "10.1109/tnsm.2026.3685756"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnsm.2026.3685756",
-    "PDF": "https://doi.org/10.1109/tnsm.2026.3685756"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tccn.2026.3685398",
-   "title": "Differentially Private Personalized Federated Learning Based on Parameter Partitioning",
-   "authors": [
-    "Mingyu Pang",
-    "Yongqiang Gao",
-    "Y F Liu",
-    "Hualong Cui"
-   ],
-   "abstract": "Differentially Private Personalized Federated Learning (DP-PFL) aims to address client data heterogeneity while providing formal privacy guarantees; however, most existing methods rely on static parameter partitioning and uniform privacy protection, ignoring parameter-level differences in personalization relevance and sensitivity, which often leads to excessive noise injection, unstable optimization, and degraded performance under heterogeneous (non-IID) data distributions. To overcome these limitations, we propose a posterior-inspired personalized federated learning framework that jointly models parameter uncertainty, personalization structure, and differential privacy. By leveraging temporal parameter dynamics, we construct an uncertainty-aware posterior surrogate that enables dynamic partitioning of model parameters into shared and personalized parameter subsets, without performing explicit Bayesian posterior inference. Based on this partitioning, we further introduce an adaptive clipping mechanism and a differentiated differential privacy strategy that assigns distinct noise levels to shared and personalized parameters under a single client-level privacy budget according to their sensitivity profiles, achieving a fine-grained privacy\u2013utility trade-off. We provide a formal privacy analysis and convergence guarantee, showing that parameter partitioning with differentiated noise allocation under a single client-level privacy budget yields a tighter noise-induced error bound than uniform DP mechanisms. Extensive experiments on FEMNIST, SVHN, MNIST, and CIFAR-10 demonstrate that the proposed approach consistently achieves higher accuracy, faster convergence, and stronger robustness than state-of-the-art DP-PFL baselines, particularly in highly non-IID settings.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2026.3685398"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2026.3685398"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tcomm.2026.3684231",
-   "title": "Toward Efficient Zero-Trust Space\u2013Air\u2013Ground Integrated Networks via Federated Reinforcement Learning With Blockchain",
-   "authors": [
-    "Jie Tang",
-    "Yeguang Qin",
-    "Jingjing Tan",
-    "Linfeng Luo",
-    "Yangfan Li",
-    "Fen Tang",
-    "Feng Zeng",
-    "Ming Zhao",
-    "Nei Kato"
-   ],
-   "abstract": "As global demand for efficient network services increases, the limitations of traditional terrestrial wireless networks are becoming more apparent. Space-air-ground integrated networks (SAGIN) have emerged as a promising solution to advance next-generation network infrastructure. However, SAGIN faces significant security challenges\u2014including the lack of a robust security architecture, trust and data reliability issues in multi-hop transmissions, and the need to enhance network performance without compromising security\u2014rendering traditional boundary-based defenses inadequate. Therefore, we propose SECURELINK, a decentralized zero-trust architecture tailored for SAGIN, which replaces traditional perimeter defenses with a \u201dnever trust, always verify\u201d approach. This approach strengthens network security and flexibility through continuous verification and adherence to the principle of least privilege. SECURELINK integrates blockchain technology to establish a multi-layered security verification and data processing scheme, addressing the dynamic and decentralized features of SAGIN. Additionally, we introduce DFRIO, a zero-trust traffic offloading method based on decentralized federated reinforcement learning and blockchain, designed to enhance network performance within maintaining security. Simulation results demonstrate that our solution significantly enhances SAGIN\u2019s defense capability without compromising network stability, outperforming the two baseline schemes by 18.3% and 42.6%, respectively.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Communications",
-   "dois": [
-    "10.1109/tcomm.2026.3684231"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tcomm.2026.3684231"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3682956",
-   "title": "Designing Federated Learning Marketplaces: Incentives, Network Dynamics, and Decentralized Learning",
-   "authors": [
-    "Sarhad Arisdakessian",
-    "Osama Wehbi",
-    "Omar Abdel Wahab",
-    "Azzam Mourad",
-    "Hadi Otrok",
-    "Mohsen Guizani"
-   ],
-   "abstract": "Federated Learning enables collaborative model training across distributed clients without requiring direct access to their private data. However, effective deployment faces critical challenges, including heterogeneous data quality, unbalanced participation, and the lack of incentives. In this paper, we propose a federated learning network structured as a decentralized marketplace, where clients are financially rewarded based on the quality and utility of their contributions. Our framework enhances client selection through utility-driven mechanisms and offers strong incentives that promote sustained, high-quality participation. It also ensures security and transparency for the Task Owner while maintaining data privacy. The architecture can support a wide range of collaborative scenarios; spanning from healthcare and finance to consumer applications; where data privacy, fairness, and scalability are paramount. We demonstrate the practicality and effectiveness of our approach through experiments, showcasing improved global model accuracy, and equitable participation.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3682956"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3682956"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnsm.2026.3682080",
-   "title": "Communication-Efficient Client Selection for Federated Learning With Unknown Channel State",
-   "authors": [
-    "Jun Xu",
-    "Dejun Yang",
-    "Abdulelah Talea"
-   ],
-   "abstract": "Federated learning (FL) utilizes distributed edge devices for training based on local datasets which preserves data privacy at the cost of frequent communications of model parameters. The channel state between clients and the aggregator affects the successful delivery of model parameters. A client under poor channel state may fail to deliver its local model parameters and thus results in energy waste. Besides, obtaining the channel state takes extra overhead, which may degrade communication efficiency. It motivates us to investigate the client selection problem for FL with unknown channel state. We first derive an upper bound of the convergence for FL, which reflects the effects of the channel state and client selection decisions. We then formulate a client selection problem considering both the convergence and energy consumption. To solve this problem, we further transform it into a restless multi-armed bandit (RMAB) problem. We prove its indexability and propose an index-based client selection algorithm, termed$\\textsf {IDXSel}$, which has low time complexity, is easy to implement, and is proved to be asymptotically optimal. We compare our IDXSel algorithm with the FedAvg, TransP, IS, FedNorm, UCB-based, and$\\epsilon $-greedy-based algorithms on the MNIST and CIFAR-10 datasets. Results show that our algorithm achieves comparable or higher accuracy than the baselines, but wastes more than$5\\times $less energy than the worst of the baselines among all the evaluated scenarios.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network and Service Management",
-   "dois": [
-    "10.1109/tnsm.2026.3682080"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnsm.2026.3682080"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnsm.2026.3682129",
-   "title": "Blockchain-Enabled Incentive Mechanism for Federated Learning: A Multi-Agent Deep Deterministic Policy Gradient Approach",
-   "authors": [
-    "Vibha Jain",
-    "Prabal Verma",
-    "Mohit Kumar",
-    "Aryan Kaushik"
-   ],
-   "abstract": "The expeditious growth of the Internet of Things (IoT) generates massive data, which allows advanced machine learning. However, the traditional approach of centralized model training raises the issue of high bandwidth consumption and privacy. Federated learning (FL) mitigates this by enabling local training on raw data with centralized aggregation to generate the global model. The effectiveness of FL depends upon the active participation of resource-constrained local devices. This article presents a blockchain-enabled incentive mechanism for FL leveraging the Multi-Agent Deep Deterministic Policy Gradient (MA-DDPG) algorithm. Specifically, an incentive scheme is formulated with the MEC (Mobile Edge Computing) server as the leader agent and local devices as learning agents in a cooperative environment. We formalize a two-stage Stackelberg game to establish a Nash equilibrium, which ensures fair and utility-optimized reward distribution for MEC and devices. A Markov Decision Process (MDP) is utilized to solve the equilibrium with incomplete knowledge, and utilities are optimized using the MA-DDPG algorithm. The proposed model considers data quality and device contribution to obtain optimal reward distribution and participation strategies dynamically. The experimental results show an approximate 38% improvement in MEC utility and approx 17% in device utility, with rapid convergence (approximately 300-500 episodes) at a learning rate of 0.0001.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network and Service Management",
-   "dois": [
-    "10.1109/tnsm.2026.3682129"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnsm.2026.3682129"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/taes.2026.3680890",
-   "title": "GOF-Based DMI Integrated Solution to Seamless Navigation for Autonomous Vehicles During GNSS Outages",
-   "authors": [
-    "Wenhui Yang",
-    "Yong Li",
-    "Chris Rizos"
-   ],
-   "abstract": "Autonomous vehicles rely on the integration of inertial navigation system (INS) and global navigation satellite system (GNSS) for most transportation applications. However, GNSS signals are often degraded in challenging environments such as urban canyons and tunnels, etc. To achieve seamless navigation with continuity and safety, it is necessary to deploy an auxiliary or backup navigation system that does not rely on GNSS. This paper proposes a Dual Micro-electro-mechanical INS (DMI) architecture comprising both rotating and fixed inertial measurement units (IMUs), and utilizes vehicle chassis information to aid the INS during GNSS outages. In terms of multi-sensor fusion, traditional optimal multi-sensor fusion takes the Centralized Kalman Filter (CKF) as a global optimal criterion. The Decentralized Kalman Filter (DKF), such as the well-known Federated Kalman Filter (FKF), aims to achieve the same accuracy as a CKF, while reducing the computational load. This paper innovatively applies an improved decentralized filtering method - Global Optimal Filter (GOF), and develops a GOF-based DMI integrated solution. This solution optimizes state estimation by fully utilizing multi-source data through spatial projection and orthogonalization. The field test results have demonstrated the GOF-based DMI integrated solution has significant advantages in most evaluation metrics. Specifically, it achieves accuracy improvements of 29.1% in position, 30% in velocity, 22.2% in attitude, and 58.3% in heading over the CKF-based DMI integrated solution. Compared to the FKF-based DMI integrated solution, the accuracy improvements are even more substantial: 70.4% in position, 36.3% in velocity, 70.5% in horizontal attitude, and 72.5% in heading. In addition, the introduction of extended KITTI evaluation metrics also indicates that the GOF-based DMI integration solution has significant advantages compared to the other two solutions.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-   "dois": [
-    "10.1109/taes.2026.3680890"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/taes.2026.3680890"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnsm.2026.3680350",
-   "title": "Deep Reinforcement Learning-Based Cluster Selection for Network-Layer Performance Guarantee in Federated Learning",
-   "authors": [
-    "Yuchen Wu",
-    "Muyu Mei",
-    "Li Feng",
-    "Jiangtao Wang",
-    "Chunhui Feng",
-    "Xu Bao",
-    "Mingwu Yao"
-   ],
-   "abstract": "Federated learning (FL) is a privacy-preserving technique that enables local model training on devices without raw data sharing. However, a critical challenge in FL lies in the communication requirement of uploading the trained models to servers, which can be hindered by interference from ambient devices, particularly in unreliable wireless environments. To address this, hierarchical FL (HFL) introduces an additional intermediate layer where the edge server performs work aggregation from the devices nearby, aiming at reducing the communication load and improving the efficiency of model training. However, existing approaches suffer from two critical limitations. First, they fail to fully quantify the impact of device competition-induced interference on transmission performance, which leads to unacceptably high upload latency and low success upload probability (SUP). Second, they lack a targeted optimization strategy to balance model accuracy and transmission efficiency under dynamic interference conditions. To address these critical limitations and mitigate their adverse impacts on FL performance, we take these gaps as the core motivation of our work and propose a targeted solution. Specifically, we first model the network as a two-layer binomial point process (BPP), which allows us to analyze the network-layer performance and calculate the SUP for the trained model. Based on this model, we propose optimizing cluster selection to balance accuracy and latency, thereby enhancing overall FL performance. We formulate this optimization as a Markov decision process (MDP) and solve it using a twin-delayed deep deterministic policy gradient (TD3)-based cluster selection algorithm (CS-TD3). In addition, to guarantee network-layer performance and enhance the efficiency of HFL, we employ an experimental exhaustive search algorithm to find the best solution within a limited range. The experimental results show that our algorithm overperforms other commonly-used algorithms in terms of HFL accuracy and model transmission latency, achieving a 10.95% improvement over the other methods.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network and Service Management",
-   "dois": [
-    "10.1109/tnsm.2026.3680350"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnsm.2026.3680350"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tccn.2026.3677200",
-   "title": "Federated Spiking Network Framework for Spectrum Access Prediction in Interweave Cognitive Communications",
-   "authors": [
-    "Md Mehedi Hassan Galib",
-    "Mohamed Younis"
-   ],
-   "abstract": "This paper presents FeSAP, a Federated Spiking Adaptive Prediction framework for opportunistic spectrum access in distributed Cognitive Radio Networks (CRNs). FeSAP integrates a Recurrent Temporal Network (RTN), trained using unsupervised Spike-Timing Dependent Plasticity (STDP), with a Feedforward Spectral Network (FSN), trained locally at each Secondary User (SU) via supervised learning using surrogate gradients with Batch Normalization Through Time (BNTT) and globally aggregated at the Fusion Center (FC) using Federated Averaging (FedAvg). This hybrid spiking architecture enables anticipatory prediction of Primary User (PU) activity while addressing key challenges in federated learning, including data heterogeneity, intermittent SU participation, and privacy constraints. Evaluations on 5G Non-Standalone (NSA) downlink transmission data with Long-Term Evolution (LTE) resource reservations, as well as synthetically constructed non-Independent and Identically Distributed (non-IID) scenarios, demonstrate that FeSAP achieves an F1 score of 87.95%, full utilization of all 13 symbols per subframe, and convergence within 25\u201330 global rounds with only 60\u201380% SU participation. Temporal offset analysis further confirms its robustness when operating with delayed subframe inputs, while its low parameter count and modest computational footprint underscore its suitability for deployment in edge-based CRNs with limited processing resources.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2026.3677200"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2026.3677200",
-    "PDF": "https://doi.org/10.13016/m280eu-cakw"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3677423",
-   "title": "ARRANGE: A Secure Decentralized Federated Learning Framework for Heterogeneous LEO Satellite Constellation",
-   "authors": [
-    "Liang Zhao",
-    "Shenglin Geng",
-    "Ammar Hawbani",
-    "Yunhe Sun",
-    "Tianyu Li",
-    "Ammar Muthanna",
-    "Zhi Liu"
-   ],
-   "abstract": "Low Earth Orbit (LEO) satellite constellations play an increasingly vital role in Earth observation and data-driven applications. However, traditional centralized processing frameworks are hindered by limited downlink bandwidth and high satellite mobility, making real-time and large-scale data transmission inefficient. To tackle these challenges, we propose ARRANGE,AsecuRe and decentRalized FederAted LearNing framework specifically designed for heteroGeneous LEO satellite ConstEllation. ARRANGE enables inter-satellite task offloading and decentralized model aggregation, while incorporating symmetric and asymmetric encryption to ensure data security and integrity during transmission. To address the straggler effect and data heterogeneity, we introduce an improved Genetic Algorithm (GA) that optimizes task scheduling across satellites with varying resources and institutional affiliations. Simulation results on real-world benchmark datasets demonstrate that ARRANGE significantly reduces system delay and improves model accuracy compared to existing FL strategies. This work provides a scalable and secure solution for enabling on-orbit collaborative intelligence in dynamic satellite environments.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3677423"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3677423"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tccn.2026.3677208",
-   "title": "Curated Collaborative AI Edge With Network Data Analytics for B5G/6G Radio Access Networks",
-   "authors": [
-    "Sardar Jaffar Ali",
-    "Syed M. Raza",
-    "Duc-Tai Le",
-    "Rajesh Challa",
-    "Min Young Chung",
-    "Ness B. Shroff",
-    "Hyunseung Choo"
-   ],
-   "abstract": "Despite advancements, Radio Access Networks (RAN) still account for over 50% of the total power consumption in 5G networks. Existing RAN split options do not fully harness data potential, presenting an opportunity to reduce operational expenditures. This paper aims to reduce energy consumption and operational costs in 5G RANs by effectively leveraging network data through two key contributions. First, a Curated Collaborative Learning (CCL) framework that ensures selective collaboration among correlated data sources for accurate traffic and user count forecasting. CCL optimally determines whom, when, and what to collaborate with, significantly outperforming state-of-the-art approaches, including global, federated, personalized federated, and cyclic institutional incremental learnings by 43.9%, 39.1%, 40.8%, and 31.35%, respectively. Second, the Distributed Unit Pooling Scheme (DUPS) is proposed, leveraging deep reinforcement learning and prediction inferences from CCL to reduce the number of active DU servers efficiently. DUPS dynamically redirects traffic from underutilized DU servers to optimize resource utilization. This improves energy efficiency by up to 89% over conventional strategies, where all DU servers remain turned on regardless of load, thereby translating into substantial monetary benefits for operators. By integrating CCL-driven predictions with DUPS, this paper demonstrates a transformative approach for minimizing energy consumption and operational costs in next-generation mobile networks, significantly enhancing efficiency and cost-effectiveness.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2026.3677208"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2026.3677208",
-    "PDF": "https://arxiv.org/pdf/2507.01994"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/taes.2026.3675591",
-   "title": "Differential Privacy Fusion Filtering for Multirate Nonlinear Systems Over SNR-Based Sensor Networks: A Second-Order Center Difference Approach",
-   "authors": [
-    "Shuting Fan",
-    "Jun Feng Hu",
-    "Xiaojian Yi",
-    "Hongxu Zhang",
-    "Jie Li"
-   ],
-   "abstract": "This paper focuses on the differential privacy fusion filtering problem for multi-rate nonlinear systems over sensor networks based on signal-to-noise ratio (SNR), in which a compensation strategy with a single exponential smoothing method is employed to handle the multiple time series stemmed from the multi-rate sampling strategy. Considering the inherent vulnerabilities of the SNR-based sensor networks, packet dropouts and eavesdropping attacks may occur during the measurement transmission between adjacent nodes, where the probability of packet dropouts varies with the SNR. In order to prevent potential eavesdroppers from inferring system states through measurement signals and causing sensitive information leakage, the transmitted measurement signals are disturbed with random noises. On this basis, the differential privacy is introduced as a performance metric to evaluate the protection level, and the perturbation noises are designed with the help of privacy parameters and measurement matrices. Firstly, a second-order center difference approach is exploited to deal with the nonlinear function. Subsequently, the upper bound on the local filtering error covariance is obtained by solving the matrix difference equation, and the local filtering algorithm is designed by minimizing the upper bound. Then, the federated fusion criterion is utilized to further improve the estimation accuracy of local filters, and the filtering performance is analyzed from the perspective of monotonicity. Finally, the effectiveness of the algorithm is illustrated through the simulation of induction machines with comparative experiments.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-   "dois": [
-    "10.1109/taes.2026.3675591"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/taes.2026.3675591"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3675692",
-   "title": "FedAIM: Graph-Driven Scheduling for Concurrent Asynchronous Federated Learning in Computing Power Networks",
-   "authors": [
-    "Guoming Yang",
-    "Shaoyong Guo",
-    "Yitao Xiao",
-    "Xinran Mao",
-    "Sai Huang",
-    "Feng Qi",
-    "Jiakai Hao"
-   ],
-   "abstract": "Asynchronous federated learning (AFL) faces multi-job scheduling challenges in computational power networks (CPNs). In large-scale CPN environments, the decision space is prohibitively large, and it is challenging to extract critical scheduling information. This leads to asynchronous jobs contending for computing and communication resources, which affects the staleness of local models and results in degraded training efficiency.To address these issues, we propose FedAIM, a graph-driven scheduling framework for multi-job AFL in CPNs. FedAIM encodes the system state into computation, communication, and staleness views to capture the interdependence between jobs and computing nodes in resource scheduling and model optimization, and leverages reinforcement learning for job scheduling. It combines two key components: a Mixture-of-Views Router (MoV-R), which applies context-aware gating across multiple graphs to generate lightweight representations that filter redundancy while preserving interference-critical signals; and an asymmetric Actor\u2013Critic scheduler, where the Actor exploits MoV-R features for low-latency job\u2013device allocation and the Critic integrates a global view for long-term evaluation. Experiments on large-scale simulations and a 50-node Raspberry Pi testbed show that FedAIM improves accuracy by 13\u201319%, reduces communication by 43%, and lowers computation cost by 45%, achieving a favorable trade-off between learning quality and system efficiency.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3675692"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3675692"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tmm.2026.3673560",
-   "title": "FLAIR: Federated Learning via Adaptive Influence and Resource Coordination",
-   "authors": [
-    "Koffka Khan",
-    "Wayne S. Goodridge"
-   ],
-   "abstract": "Adaptive video streaming (also known as adaptive bitrate or ABR streaming) must intelligently balance competing Quality of Experience (QoE) factors-video quality, rebuffering, and smooth playback-under widely varying network conditions. Traditional learning-based ABR algorithms struggle to generalize across users' diverse network environments and QoE preferences [21] [22]. Generic federated learning (FL) approaches, on the other hand, often suffer in this setting due to client heterogeneity (network speeds, device capabilities) and multi-faceted QoE objectives that standard FL algorithms do not explicitly optimize. In this work, we propose FLAIR, a Federated Learning-based framework that employs Adaptive Influence and Resource Coordination for video streaming. FLAIR holistically addresses the challenges of training a global ABR policy model across many users without collecting their data. It introduces: (1) QoE-weighted model aggregation to prioritize updates from clients in critical streaming conditions, (2) influence-guided client selection via an influence matrix that identifies clients most impactful to improving global QoE, and (3) entropy-based scheduling of workload to dynamically include clients with novel or changing network conditions. We integrate a new Influence-Entropy-Diversity (IED) metric directly into FLAIR's optimization objective and convergence analysis, proving it can accelerate convergence by reducing gradient variance. Extensive experiments on both real- world streaming traces and large-scale synthetic scenarios demonstrate that FLAIR significantly improves average QoE (e.g., higher video quality and fewer stalls) compared to conventional federated training and state-of-the-art methods. Notably, FLAIR's global model adapts swiftly to network shifts (such as WiFi-to-cellular handoffs) and scales to thousands of clients, indicating its practical deployability for internet-wide adaptive streaming.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Multimedia",
-   "dois": [
-    "10.1109/tmm.2026.3673560"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmm.2026.3673560"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3672152",
-   "title": "Silent-App-Aware Federated Machine Unlearning for Encrypted Network Traffic Classification",
-   "authors": [
-    "Zeyi Li",
-    "Yuna Jiang",
-    "Tianshun Wang",
-    "Pan Wang",
-    "Yimu Ji"
-   ],
-   "abstract": "In recent years, federated learning-based network traffic classification has emerged as a promising Artificial Intelligence (AI) approach for encrypted traffic identification, enabling accurate classification while preserving data privacy. To meet the rising demand for the right to be forgotten, Federated Machine Unlearning (FMU) has been introduced as an AI-driven forget ting paradigm. However, conventional FMU methods overlook silent applications removed due to guideline violations, resulting in reduced classifier stability and limited aggregation scalability. To address these challenges, this paper proposes FedUnSilApp, short for FMU for silent applications, a novel FMU framework that integrates a learning module, a forgetting module, and a scalable aggregation strategy. In particular, the forgetting module prunes neurons associated with silent applications in the classifier, minimizing their residual influence. The scalable aggregation strategy separately processes discriminative layers of clients requesting forgetting and those of other clients, thereby enhancing both stability and scalability of the global model. In addition, FedUnSilApp is applied to the real-world scenario of encrypted network traffic classification, enabling compliance with deletion requests while maintaining robust classification performance. The effectiveness of FedUnSilApp is validated through experiments, which show that FedUnSilApp outperforms state-of-the-art methods, improving accuracy by over 6% on the NJUPT dataset.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3672152"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3672152"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2026.3672237",
-   "title": "Privacy-Preserving and Hierarchically Fair Federated Learning in IoT Based on Compressed Sensing",
-   "authors": [
-    "Hui Huang",
-    "Di Xiao",
-    "Xue Mei Tan",
-    "Zhi Yu"
-   ],
-   "abstract": "Federated Learning (FL) enables a larger number of participants to collaboratively train a global while keeping their local privacy-sensitive data locally. This is achieved by sharing the gradient of each participant with the server. Unfortunately, a malicious attacker can infer the sensitive privacy of local training data from captured gradients. Moreover, most existing FL frameworks overlook an essential aspect of participation: fairness. Specifically, all participants receive the same FL model, regardless of their individual contributions. To address these issues, we propose a privacy-preserving and hierarchical FL framework based on Compressed Sensing (CS), which incorporates privacy and fairness into FL models. Specifically, the CS-based gradient encryption scheme is designed to guarantee privacy and accuracy, and a local contribution quantization mechanism is implemented to ensure fairness. We also conduct a formal analysis, demonstrating that our scheme not only achieves convergence, fairness, low overhead, and gradient security but also perfectly resists anti-collusion attacks launched by multiple malicious entities. Extensive experiments on MNIST and GTSRB datasets demonstrate that the proposed scheme significantly improves privacy and fairness in practice.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2026.3672237"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2026.3672237"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true
-  },
-  {
-   "id": "10.1109/tnse.2025.3650377",
-   "title": "Dynamic Authentication and Granularized Authorization With a Cross-Domain Zero Trust Architecture in Large-Scale IoT Networks",
-   "authors": [
-    "Xiaoyu Ma",
-    "Fang Fang",
-    "Tianlong Liu",
-    "Xianbin Wang"
-   ],
-   "abstract": "With the increasing number of connected devices and complex networks involved, current domain-specific authentication mechanisms become inadequate for the dynamic access demands of large-scale Internet of Things (IoT) systems. Cross-domain authentication and authorization could enhance device interoperability across different security domains. However, they face new challenges including increased authentication latency, non-transferable trust, and excessive authorization computational overhead. To address these issues, in this paper, we propose Dynamic Authentication and Granularized Authorization (DAGA), a cross-domain Zero Trust Architecture (ZTA)-based framework that enables efficient, adaptive, and scalable authentication and authorization for large-scale IoT systems. Rather than relying on full authentication for every request, DAGA introduces a cross-domain pre-authentication phase that estimates device trustworthiness in advance. Specifically, DAGA leverages Federated Learning (FL) and Long Short-Term Memory (LSTM)-based dynamic trust management to minimize unnecessary trust score computations, thereby accelerating cross-domain pre-authentication. At the same time, DAGA employs multi-level and cached fast authorization to achieve adaptive granularized access control, enhancing the accuracy and efficiency. Experimental results demonstrate that DAGA achieves notable reductions in communication and computation overhead compared to ZTA, blockchain-based, and lightweight mechanisms, significantly reducing authentication latency. Despite its efficiency gains, DAGA achieves a superior accuracy\u2013latency trade-off over other baseline approaches, effectively balancing security and efficiency through adaptive optimization.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Network Science and Engineering",
-   "dois": [
-    "10.1109/tnse.2025.3650377"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tnse.2025.3650377",
-    "PDF": "https://arxiv.org/pdf/2501.03601"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true,
-   "date_q": 2
-  },
-  {
-   "id": "10.1109/tifs.2025.3650413",
-   "title": "Building Trust Beyond Update Divergence: Dual-Refined Aggregation for Byzantine-Robust Federated Learning",
-   "authors": [
-    "Heyi Zhang",
-    "Xinlei He",
-    "Jun Wu",
-    "Qian Wang"
-   ],
-   "abstract": "Federated learning (FL) enables collaborative training across distributed clients but remains vulnerable to Byzantine attacks, especially stealthy ones. The threat is even amplified in non-IID settings, where client heterogeneity causes greater divergence in feature distributions and inter-client distances. Existing defenses often rely on strong assumptions or raw update distances, limiting their effectiveness under such heterogeneity. To address this gap, we proposeFedRefiner, a decoupled dual-refined aggregation algorithm designed to mitigate stealthy attacks on heterogeneous data. Our intuition is that the significance distribution of client updates reveals subtle malicious evasion, altering critical features for attack while perturbing unimportant ones, thereby exposing true inter-client distances.FedRefinergoes beyond norm-based filtering by refining both weighted scores and aggregated updates, enabling more accurate distinction between malicious behavior and benign non-IID variation. It first derives significance distribution vectors as refined updates by sparsity, then clusters them to compute weighted similarity scores for group reliability. These clusters then align raw updates into groups for group-wise refinement, yielding robust aggregated updates. We theoretically prove the convergence ofFedRefinerunder Byzantine attacks in non-IID settings. Extensive evaluation on 8 datasets against 10 attacks (including 2 adaptive ones) and 13 defenses shows thatFedRefineroutperforms state-of-the-art defenses, achieving up to a 10% gain in overall accuracy and a 14.8% improvement in worst-case performance under both IID and non-IID settings. Ablation studies further demonstrate its robustness across different hyperparameters, attacker ratios, data heterogeneity, and model/client scales, while incurring low computation and no storage overhead.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Information Forensics and Security",
-   "dois": [
-    "10.1109/tifs.2025.3650413"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tifs.2025.3650413"
-   },
-   "added": "2026-11-16T19:07+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true,
-   "date_q": 2
-  },
-  {
-   "id": "10.1109/tifs.2025.3650379",
-   "title": "Secure Rational Delegation Federated Learning",
-   "authors": [
-    "Mengqian Li",
-    "Youliang Tian",
-    "J. Zhang",
-    "Ze Yang",
-    "Jinbo Xiong",
-    "Jianfeng Ma"
-   ],
-   "abstract": "Federated learning (FL) allows multiple distributed clients with local datasets to train a global model collaboratively. Due to the potential privacy risk of the training process, differential privacy (DP) is introduced into FL to protect clients\u2019 sensitive information by perturbing the model updates. However, the probability density function of the Laplace mechanism has a long-tail effect, which may generate large noise to induce the model to deviate from the normal result. Moreover, as the cloud is not fully trusted, there is no guarantee that the server follows the aggregation protocol correctly. To address these issues, in this paper, we propose a secure rational delegation FL scheme, namely SRDFL, and analyze its protection and convergence performance. Specifically, we first utilize the zero-determinant strategy to construct a FL rational model. It delegates tasks to multiple servers and encourages them to perform correct aggregation. Then, we design a bounded DP protection mechanism to achieve a fixed universe of perturbation outputs in a threshold-constrained manner. Finally, based on Shamir\u2019s secret sharing, we propose a trusted verification algorithm of DP to validate servers for correct aggregation. Detailed theoretical analysis and extensive performance evaluations demonstrate that our proposed scheme is effective. Compared to existing works, SRDFL is able to improve 2.72% - 47.92% model accuracy.",
-   "published": "2026-01-01",
-   "venue": "IEEE Transactions on Information Forensics and Security",
-   "dois": [
-    "10.1109/tifs.2025.3650379"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tifs.2025.3650379"
-   },
-   "added": "2026-11-16T19:41+00:00",
-   "fl": true,
-   "tab": "ieee-tx",
-   "graph": false,
-   "date_checked": true,
-   "date_q": 2
-  },
-  {
    "id": "arxiv:2603.29384",
    "title": "Causality-inspired Federated Learning for Dynamic Spatio-Temporal Graphs",
    "authors": [
@@ -67477,7 +66302,7 @@
     "Chaochao Chen",
     "Jianwei Yin"
    ],
-   "abstract": "",
+   "abstract": "Federated graph learning (FGL) enables collaborative training without sharing raw graph data, but existing methods remain limited when clients perform different types of graph learning tasks. Recent advances in large language models (LLMs) provide new opportunities, where a promising solution is to project graph data into the LLM input space and leverage their generalization ability for prediction. However, directly applying LLMs to FGL raises two key challenges: (1) enhancing LLM interpretation of graphs with limited client data, and (2) obtaining a generalizable graph projector across heterogeneous client tasks. To address these challenges, we propose a LLM-enhanced federated graph learning framework FedLGS, which consists of two modules, i.e., geometry-aware graph projection (GGP) and shared subspace aggregation (SSA). GGP projects graph representations into complementary Riemannian manifolds with Ollivier-Ricci curvature priors, enabling geometryaware and semantically enriched inputs for LLMs. SSA applies curvature-weighted whitening and aggregates updates in a shared subspace to achieve geometry-consistent generalization across heterogeneous tasks. Extensive experiments on six datasets demonstrate the effectiveness of FedLGS.",
    "published": "2026-01-01",
    "venue": "WWW",
    "conf": "WWW 2026",
